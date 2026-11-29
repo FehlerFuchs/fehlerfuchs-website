@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-11-25T04:49:51+01:00",
+  "generiert": "2026-11-29T17:13:28+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "steckbriefe": [
     {
@@ -1977,7 +1977,7 @@
     {
       "slug": "lizenzserver",
       "name": "FehlerFuchs Lizenzserver",
-      "stand": "2026-11-13",
+      "stand": "2026-11-22",
       "geprueft_von": "11_Lizenzserver",
       "fassung": "Adapter mit Schemaschritten 0001 (Zustandsabläufe, live seit 04.11.2026) und 0002 (Zählung der Seitenaufrufe, live seit 10.11.2026), Code-Stand Commit 3155f63; Admin-API 1.0; mit Löschlauf, Wunscherfüller und Löschantrag (live seit 01.10.2026; Weg „nur E-Mail“ und Frist für Ereignis-Kennungen seit 03.10.2026; Datensicherung mit Löschjournal seit 06.10.2026; Roh-Aufrufe nur technische Angaben seit 13.10.2026; Protokollfristen seit 05.11.2026)",
       "lokal_only": false,
@@ -2093,10 +2093,10 @@
         },
         {
           "wohin": "license.fehlerfuchs.eu (eingehend, von den FehlerFuchs-Apps)",
-          "was": "Lizenzschlüssel, Gerätekennung, optional Gerätename und Plattform",
+          "was": "Lizenzschlüssel, Gerätekennung, optional Gerätename, Plattform und die Produktkennung der App (z. B. „haushaltsmanager“). Einzelne Apps senden zusätzlich ihre Programmversion (HaushaltsManager seit 1.1.4 bei Freischalten und Prüfen); der Dienst wertet die Programmversion derzeit nicht aus und speichert sie nicht.",
           "wann": "beim Freischalten, Prüfen und Abmelden einer Lizenz",
           "freiwillig": false,
-          "beleg": "adapter/app/main.py, Endpunkte /v1/activate, /v1/validate, /v1/deactivate"
+          "beleg": "adapter/app/main.py, Endpunkte /v1/activate, /v1/validate, /v1/deactivate (gelesen werden nur key, fingerprint, name, platform, app; Code-Stand 3155f63, geprüft 22.11.2026); Programmversion laut MELDUNG [FF_36] HaushaltsManager 1.1.4 vom 17.11.2026"
         },
         {
           "wohin": "license.fehlerfuchs.eu (eingehend, vom Zahlungsanbieter)",

@@ -83,7 +83,7 @@ meldungen:
   # 'version: 1.1.5' bindet die Meldung an den releases-Eintrag. Auftrag: Wort Matthias 19.11.2026 16:52:28
   # „ja Meldung absetzen“ (Logbuch #10561), Freigabe [FF_00] 19.11.2026 18:30:58. Text aus den von Matthias bestätigten
   # Versionshinweisen des Releases (Quelle: ERGEBNIS [FF_29] 16:31), für Besucher gekürzt, nichts erfunden (P8).
-  # Keine Preis-, Rechts- oder Datenschutzaussagen über den Release-Text hinaus. Facebook-Beitrag nur als Entwurf (Entscheidung [FF_00] 21.11.2026, Logbuch #10659), nicht gepostet; Posten erst auf das Ja von Matthias.
+  # Keine Preis-, Rechts- oder Datenschutzaussagen über den Release-Text hinaus. Facebook-Beitrag GewerbePro 1.1.5 und 1.1.6 am 22.11.2026 17:20 nach dem Ja von Matthias gepostet (Logbuch #10747); Entwurf zuvor: Entscheidung [FF_00] 21.11.2026, Logbuch #10659.
   - id: gewerbepro-1-1-5
     typ: update
     produkt: gewerbepro
