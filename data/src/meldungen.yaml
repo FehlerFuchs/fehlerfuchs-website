@@ -178,6 +178,21 @@ meldungen:
       gewählten Reihenfolge. Beim Speichern einer Kopie kommt kein Fehler mehr. In E-Books steht
       der Titel nicht mehr doppelt am Kapitelanfang.
 
+  # PDFuchs Reader 1.4.1 (versionCode 10). Play-Store-App: kein Release im Modell. Live seit 29.11.2026 21:10
+  # (Console), belegt durch die P5-Meldung von [FF_13] 30.11.2026 07:15. Text nach „Was ist neu“ im Store (fünf
+  # Punkte), nichts erfunden (P8), für Besucher geschrieben (Regel 12), KEINE Buildnummer. Nachgeholt auf Wort
+  # Matthias im Chat 30.11.2026 17:33 („Update-Meldungen nachholen“).
+  - id: pdfuchsreader-1-4-1
+    typ: update
+    produkt: pdfuchsreader
+    datum: "2026-11-29"
+    titel: "PDFuchs Reader 1.4.1: keine schwarze Seite mehr beim Blättern"
+    text: >-
+      PDFuchs Reader 1.4.1 ist im Play Store. Im Seitenweise- und im Buchmodus gibt es keine schwarze Seite
+      mehr nach „Gehe zu Seite“ oder nach dem Wechsel der Blätterart, und im Buchmodus steht die neue Seite
+      direkt nach dem Umblättern da. Dateien, die du über „Öffnen mit“ oder „Teilen“ öffnest, stehen jetzt
+      in „Zuletzt geöffnet“. Dazu kommen Datenschutzhinweise und kleinere Fehlerbehebungen.
+
   # OrgaFuchs 1.13.0: Windows veröffentlicht 30.11.2026 16:47 (P5 von [FF_16]); Android (versionCode 46) im
   # Play Store live laut Matthias im Chat 30.11.2026 16:52 (P5 von [FF_13] steht noch aus). Eine gemeinsame
   # Meldung, an den releases-Eintrag gebunden (Datum 30.11.2026). Text aus „Was ist neu“ (Windows-Release-Seite
