@@ -139,7 +139,7 @@ releases:
       - Neu: Am Hauptgerät öffnet eine Kachel auf der Startseite die Änderungshistorie.
       - Startseite: alle anstehenden Termine und Notizen, scrollbar, der heutige Tag ist markiert.
       - Tagesfenster: Termine und Notizen gut lesbar mit allen Angaben.
-      - Der stille Deinstaller beendet die App selbst und fragt nichts mehr; der Ton-Hinweis nennt unter Windows Windows.
+      - Beim Deinstallieren ohne Rückfragen beendet sich die App jetzt selbst; beim Ton „Standard des Geräts“ verweisen die Einstellungen am PC jetzt auf Windows statt auf Android.
   # 1.12.0 (07.11.2026): Meldung [FF_16] Code Signing P5 (00:29, veröffentlicht auf „push orgafuchs“ von Matthias
   # im Chat von [FF_16] 00:26, Release 00:28, zweistufig signiert). Von [FF_10] gegen GitHub geprüft
   # (gh release view orgafuchs-v1.12.0: kein Entwurf, keine Vorabversion, ein Asset 18.085.296 B,
