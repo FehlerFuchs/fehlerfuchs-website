@@ -1,8 +1,22 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-11-29T17:13:28+01:00",
+  "generiert": "2026-11-30T16:55:23+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
+    {
+      "id": "orgafuchs-1-13-0",
+      "typ": "update",
+      "produkt": "orgafuchs",
+      "version": "1.13.0",
+      "titel": "OrgaFuchs 1.13.0: Notiz und eigene Zeit am Dienst",
+      "text": "OrgaFuchs 1.13.0 ist für Android und Windows da. Zu jedem Dienst lässt sich jetzt eine Notiz eintragen und eine eigene Dienstzeit einstellen; der Dienst zeigt dann ein „*“. Die Terminübersicht kann man allein drucken, für einen Monat, alle folgenden oder ein ganzes Jahr, und Termine und Notizen sind im Tagesfenster besser lesbar.",
+      "datum": "2026-11-30",
+      "datumQuelle": "Release 1.13.0",
+      "wege": {
+        "download": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.13.0/FehlerFuchs_OrgaFuchs_Setup_1.13.0.exe",
+        "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.orgafuchs"
+      }
+    },
     {
       "id": "haushaltsmanager-1-1-6",
       "typ": "update",

@@ -1,6 +1,6 @@
 {
-  "version": "1.12.0",
-  "download_url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.12.0/FehlerFuchs_OrgaFuchs_Setup_1.12.0.exe",
-  "sha256": "05915c798797004f688f43b7380879e807289cdd03b57d846c1977c71945a43a",
-  "notes": "OrgaFuchs 1.12.0 – Erinnerungen mit eigenem Ton\n- Erinnerung und eigener Ton je Termin und je Notiz, jederzeit änderbar: von „zum Beginn“ bis „1 Tag vorher“ oder eine Uhrzeit. Sechs eigene Töne, „Standard“ oder „Stumm“.\n- Notizen lassen sich jetzt bearbeiten.\n- Eigene Benachrichtigungstöne je Art von Meldung und Ton beim manuellen Abgleich.\n- Einrichtungen können an Feiertagen geöffnet sein.\n- Korrekturen: Beschriftung „Benachrichtigungsdienst“, das Hauptgerät legt Personen an.\n- Neues Programmsymbol, auch im Installationsassistenten."
+  "version": "1.13.0",
+  "download_url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.13.0/FehlerFuchs_OrgaFuchs_Setup_1.13.0.exe",
+  "sha256": "31c6fdba5941303a6bdedb904dd1d401ca6b8d6b18900044e642162fd3181e2f",
+  "notes": "OrgaFuchs 1.13.0 – Notiz und eigene Zeit am Dienst\n- Neu: Notiz und eigene Zeit am Dienst. Rechtsklick auf einen Dienst: „Notiz hinzufügen“ oder „Dienstzeit anpassen“. Der Dienst zeigt dann ein „*“, die Anmerkung steht beim Darüberfahren, oben im Menü und im Ausdruck.\n- Neu: Nur die Terminübersicht drucken – für diesen Monat, einen gewählten Monat, alle folgenden, dieses oder nächstes Jahr.\n- Neu: Mit der Übersicht auf der letzten Seite druckt der Monatsausdruck auch die Terminübersicht.\n- Neu: Termine und Notizen wahlweise als schmale Zeile unter dem Tag statt in eigener Spalte.\n- Neu: Am Hauptgerät öffnet eine Kachel auf der Startseite die Änderungshistorie.\n- Startseite: alle anstehenden Termine und Notizen, scrollbar, der heutige Tag ist markiert.\n- Tagesfenster: Termine und Notizen gut lesbar mit allen Angaben.\n- Der stille Deinstaller beendet die App selbst und fragt nichts mehr; der Ton-Hinweis nennt unter Windows Windows."
 }

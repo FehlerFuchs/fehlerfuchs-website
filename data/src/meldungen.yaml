@@ -178,6 +178,21 @@ meldungen:
       gewählten Reihenfolge. Beim Speichern einer Kopie kommt kein Fehler mehr. In E-Books steht
       der Titel nicht mehr doppelt am Kapitelanfang.
 
+  # OrgaFuchs 1.13.0: Windows veröffentlicht 30.11.2026 16:47 (P5 von [FF_16]); Android (versionCode 46) im
+  # Play Store live laut Matthias im Chat 30.11.2026 16:52 (P5 von [FF_13] steht noch aus). Eine gemeinsame
+  # Meldung, an den releases-Eintrag gebunden (Datum 30.11.2026). Text aus „Was ist neu“ (Windows-Release-Seite
+  # [FF_16], Play-Text [FF_32]), nichts erfunden (P8), für Besucher (Regel 12). KEINE Buildnummer.
+  - id: orgafuchs-1-13-0
+    typ: update
+    produkt: orgafuchs
+    version: "1.13.0"
+    titel: "OrgaFuchs 1.13.0: Notiz und eigene Zeit am Dienst"
+    text: >-
+      OrgaFuchs 1.13.0 ist für Android und Windows da. Zu jedem Dienst lässt sich jetzt eine Notiz
+      eintragen und eine eigene Dienstzeit einstellen; der Dienst zeigt dann ein „*“. Die Terminübersicht
+      kann man allein drucken, für einen Monat, alle folgenden oder ein ganzes Jahr, und Termine und
+      Notizen sind im Tagesfenster besser lesbar.
+
   # OrgaFuchs 1.12.0: Android (versionCode 44) im Play Store live seit 06.11.2026 23:06 (P5 von [FF_13]), Windows
   # veröffentlicht 07.11.2026 00:28 (P5 von [FF_16]). Eine gemeinsame Meldung, an den releases-Eintrag gebunden
   # (Datum 07.11.2026). Wortlaut: Entwurf [FF_10], freigegeben von Matthias über [FF_00] (ENTSCHEIDUNG 07.11.2026
