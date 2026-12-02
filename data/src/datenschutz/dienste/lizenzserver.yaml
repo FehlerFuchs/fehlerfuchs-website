@@ -10,6 +10,34 @@ lokal_only: false
 
 # Was der DIENST dauerhaft auf dem Server speichert (Feldname laut Vorlage
 # beibehalten; "Gerät" ist hier der Server).
+#
+# Intern, nicht zur Veröffentlichung: Schutzbedarf je Datenart.
+#   Quelle: D:\Claude-Projekte\FehlerFuchs\11_Lizenzserver\03_Doku\Schutzbedarf_Datenarten_LIZ.md
+#   Stufen von Matthias bestätigt am 05.11.2026 („passt“, beide Tabellen) und am 13.11.2026
+#   (sechs weitere, Klick „A: Vorschlag übernehmen“ im Chat von [FF_00], LogBuch [FF_00] #9907).
+#   Eingetragen 13.11.2026 von [FF_11].
+#   Bestätigt am 05.11.2026:
+#     hoch    Lizenzdaten (Lizenzschlüssel und Lizenzzustand)
+#     hoch    Zugangsschlüssel und Geheimnisse (liegen nicht in der Datenbank, nur in Dienstdateien)
+#     hoch    Sicherungen
+#     hoch    Lösch- und Sperrdaten (Antragsprotokoll, gesperrte Lizenz samt Vormerkung, Löschjournal)
+#     hoch    offene Löschnachweise
+#     normal  Geräte-/Aktivierungsdaten
+#     normal  technische Angaben der Aufrufe des Zahlungsanbieters
+#     normal  Ereignis-Kennungen
+#     normal  Kaufaufträge
+#     normal  Beta-Tester-Registrierungen
+#     normal  Wunscherfüller-Einsendungen
+#     normal  Teilnahme an Aktionen
+#     normal  Schemaversionen
+#     normal  Protokolle (siehe loeschung)
+#   Bestätigt von Matthias am 13.11.2026 (zuvor Vorschlag [FF_11]):
+#     normal  E-Mail-Adresse und Bestellnummer als Angaben zur Lizenz
+#     hoch    intern beobachtete Lizenzschlüssel (enthalten Lizenzschlüssel)
+#     normal  Zustand des Tagesberichts
+#     normal  IP-Adressen als kurzlebige Zählwerte
+#     hoch    offener Löschantrag (Rechtsfolge wie Lösch- und Sperrdaten)
+#     normal  Tageszahlen der Seitenaufrufe (seit 10.11.2026, nach der Bestätigung entstanden)
 auf_dem_geraet:
   - was: Lizenzdaten (Lizenzschlüssel, Lizenz-Kennung, Platzanzahl, Status, Laufzeit/Ablauf)
     wo: Lizenzdatenbank auf dem Server
@@ -102,7 +130,7 @@ uebertragungen:
     freiwillig: false
     beleg: adapter/app/main.py, Endpunkte /v1/providers/digistore24/license und /ipn
   - wohin: license.fehlerfuchs.eu (eingehend, von der Website und aus den FehlerFuchs-Apps)
-    was: Kontakt-/Supportanfragen (Name, E-Mail, Betreff, Nachricht, optionale Anhänge)
+    was: Kontakt-/Supportanfragen (Name, E-Mail, Betreff, Nachricht, optionale Anhänge; beim Anliegen 3D-Druck auch Modelldateien (STL, 3MF) für Angebote und Aufträge)
     wann: wenn ein Kontakt- oder Supportformular abgeschickt wird – auf der Website oder in einer App
     freiwillig: true
     beleg: adapter/app/main.py, Endpunkt /v1/contact; Aufrufer gemessen am 26.09.2026 per git grep – Website (Anfrageformular.astro) und die Kontakt-/Supportdienste von MobileReport, SnapFuchs, OrgaFuchs, PDFuchs, PDFuchs Reader, BelegWerk, CheckInVita, Up2Date und DateiWächter
@@ -155,6 +183,8 @@ fremde_dienste:
   - name: Postfach-/SMTP-Anbieter (IONOS)
     wofuer: Versand aller E-Mails des Dienstes
     wann: bei jedem Mailversand
+  # Intern, nicht zur Veröffentlichung: Tarif IONOS VPS Linux M+, Host license.fehlerfuchs.eu,
+  # der Server wird von FehlerFuchs selbst betrieben. Stand des AVV siehe offene_fragen (1).
   - name: IONOS SE (Hosting, virtueller Server) – Elgendorfer Straße 57, 56410 Montabaur, Deutschland
     wofuer: Betrieb des Servers, auf dem alle genannten Daten liegen; Standort Deutschland (EWR), keine Drittlandübermittlung
     wann: dauerhaft
@@ -211,7 +241,9 @@ loeschung: >-
   dem eigenen NAS aufbewahrt. Gelöschte Daten verschwinden damit spätestens nach 30 Tagen
   auch aus allen Sicherungen. Muss eine Sicherung zurückgespielt werden, werden alle
   Löschungen seit ihrem Zeitpunkt anhand eines Löschjournals sofort erneut ausgeführt;
-  gelöschte Daten kommen so nicht zurück.
+  gelöschte Daten kommen so nicht zurück. Modelldateien: nicht auf dem Server gespeichert
+  (nur Anhang der Mail); im Postfach und auf dem Druck-Rechner spätestens 30 Tage nach
+  Ende des Auftrags oder nach der Absage gelöscht.
 
 besonderheiten: >-
   Der Lizenzserver ist ein Hintergrunddienst, kein Programm für Endnutzer.
