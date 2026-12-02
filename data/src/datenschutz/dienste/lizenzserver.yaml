@@ -1,6 +1,6 @@
 slug: lizenzserver
 name: FehlerFuchs Lizenzserver
-stand: "2026-11-22"
+stand: "2026-12-02"
 geprueft_von: 11_Lizenzserver
 fassung: "Adapter mit Schemaschritten 0001 (Zustandsabläufe, live seit 04.11.2026) und 0002 (Zählung der Seitenaufrufe, live seit 10.11.2026), Code-Stand Commit 3155f63; Admin-API 1.0; mit Löschlauf, Wunscherfüller und Löschantrag (live seit 01.10.2026; Weg „nur E-Mail“ und Frist für Ereignis-Kennungen seit 03.10.2026; Datensicherung mit Löschjournal seit 06.10.2026; Roh-Aufrufe nur technische Angaben seit 13.10.2026; Protokollfristen seit 05.11.2026)"
 
