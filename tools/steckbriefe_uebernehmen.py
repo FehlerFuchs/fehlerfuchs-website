@@ -206,6 +206,23 @@ AUSGENOMMEN = {
 }
 
 
+# Blätter im Unterordner Dienste\, die die Website nicht führt: interne Werkzeuge und Hausverwaltung. Keines war
+# je im Webbestand (git-Verlauf, geprüft 05.12.2026, Logbuch #12257). Ohne diese Liste brach der Gesamtlauf an
+# ihnen ab. Ein NEUER, unbekannter Dienst bricht weiter ab. Wird ein Blatt später veröffentlicht: hier streichen
+# und den Dienst in data/src/dienste.yaml eintragen.
+_INTERN = "internes Werkzeug, braucht keinen Steckbrief (ANWEISUNG_Steckbrief-Umlauf Nr. 6, 19.07.2026)"
+_VERWALTUNG = "Hausverwaltung ohne eigenes Produkt, nie auf der Website"
+DIENSTE_AUSGENOMMEN = {
+    "chefbuero": _INTERN,
+    "logbuch": _INTERN,
+    "code-signing": _INTERN,
+    "google-play-console": _VERWALTUNG,
+    "managed-google-play": _VERWALTUNG,
+    "digistore-vertriebsweg": "Verweisblatt; die Website führt den Dienst 'digistore24' in data/src/dienste.yaml",
+    "fehlerfuchs-eu": "die Website selbst; ihr Datenschutztext steht in den Vorlagen (datenschutz.astro)",
+}
+
+
 def slugs_der_website():
     ordner = WEBSITE / "data" / "src" / "products"
     return {p.stem for p in ordner.glob("*.yaml")}
@@ -282,9 +299,10 @@ def sammle(ordner, erlaubte, unterordner=""):
                              ["Zulieferung, noch nicht eingearbeitet - wird nicht "
                               "uebernommen. Nach dem Einarbeiten nach _erledigt\\ legen."]))
             continue
-        if datei.stem in AUSGENOMMEN:
+        ausgenommen = DIENSTE_AUSGENOMMEN if unterordner == "dienste" else AUSGENOMMEN
+        if datei.stem in ausgenommen:
             ergebnis.append((datei, unterordner, None, [],
-                             ["nicht gespiegelt: " + AUSGENOMMEN[datei.stem]]))
+                             ["nicht gespiegelt: " + ausgenommen[datei.stem]]))
             continue
         text = datei.read_text(encoding="utf-8")
         try:
