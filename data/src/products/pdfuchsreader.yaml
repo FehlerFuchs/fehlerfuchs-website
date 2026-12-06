@@ -128,6 +128,17 @@ features:
 # Bild-Wortmarke. Ist sie gesetzt, ist SIE der sichtbare Titel und die
 # Überschrift steht nur für Screenreader da – sonst stünde der Name doppelt.
 media:
+  # Kurzfilm (Entscheidung Matthias 06.12.2026, Logbuch #12565): Webfassung und Standbild von [FF_01],
+  # byte-gleich uebernommen (SHA-256 in HERKUNFT_Bilder-ohne-Markentreffer_2026-10-06.md). Die Beschreibung ersetzt
+  # Untertitel und beschreibt nur, was im Film vorkommt.
+  film:
+    src: /img/film/pdfuchsreader.mp4
+    poster: /img/film/pdfuchsreader-standbild.jpg
+    width: 720
+    height: 1280
+    dauer: 24
+    alt: "Standbild aus dem Kurzfilm: Markieren und anmerken."
+    beschreibung: "PDF-Dateien und E-Books auf dem Handy lesen, Stellen markieren und anmerken, mit der Textsuche alle Treffer sehen und durchblättern. Ohne Werbung, ohne Konto, kostenlos für Android."
   lockup:
     src: /img/lockups/pdfuchsreader.svg
     alt: PDFuchs Reader – von FehlerFuchs

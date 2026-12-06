@@ -382,6 +382,17 @@ features:
         values: { standard: ja }
 
 media:
+  # Kurzfilm (Entscheidung Matthias 06.12.2026, Logbuch #12565): Webfassung und Standbild von [FF_01],
+  # byte-gleich uebernommen (SHA-256 in HERKUNFT_Bilder-ohne-Markentreffer_2026-10-06.md). Die Beschreibung ersetzt
+  # Untertitel und beschreibt nur, was im Film vorkommt.
+  film:
+    src: /img/film/orgafuchs.mp4
+    poster: /img/film/orgafuchs-standbild.jpg
+    width: 720
+    height: 1280
+    dauer: 36
+    alt: "Standbild aus dem Kurzfilm: Deine Dienste. Euer Überblick."
+    beschreibung: "Nachtdienst, Kita bis 16 Uhr: Dienste und Familienzeiten in einem Plan sehen, auf mehreren Geräten und Ende-zu-Ende verschlüsselt abgeglichen. Ohne Konto, für Windows und Android."
   # OG-Bild fuer geteilte Links (1200x630, OrgaFuchs Dark + Akzent-Orange).
   # Nachgereicht vom OrgaFuchs-Projekt (26.07.2026); ersetzt die Bildmarke als
   # Vorschaubild. Ohne dieses Feld waere das erste Bildschirmfoto das Vorschaubild.

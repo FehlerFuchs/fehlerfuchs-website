@@ -135,6 +135,17 @@ features:
 # Bild-Wortmarke und die sechs freigegebenen Store-Bilder (Entscheidung Matthias 11.10.2026 über [FF_00];
 # Lieferung [FF_01] 11.10.2026, Web-Größe 620×1242, Reihenfolge wie im Play Store).
 media:
+  # Kurzfilm (Entscheidung Matthias 06.12.2026, Logbuch #12565): Webfassung und Standbild von [FF_01],
+  # byte-gleich uebernommen (SHA-256 in HERKUNFT_Bilder-ohne-Markentreffer_2026-10-06.md). Die Beschreibung ersetzt
+  # Untertitel und beschreibt nur, was im Film vorkommt.
+  film:
+    src: /img/film/checkin-vita.mp4
+    poster: /img/film/checkin-vita-standbild.jpg
+    width: 720
+    height: 1280
+    dauer: 26
+    alt: "Standbild aus dem Kurzfilm: Deine Einträge öffnen."
+    beschreibung: "Werte eintragen statt merken, die letzte Woche vergleichen, den Praxisbesuch vorbereiten. CheckInVita dokumentiert und bewertet keine Werte: Es ist kein Medizinprodukt und ersetzt keine ärztliche Beratung, Diagnose oder Therapie. Die Einträge bleiben bei dir."
   lockup:
     src: /img/lockups/checkin-vita.svg
     alt: CheckInVita – von FehlerFuchs

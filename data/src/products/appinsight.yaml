@@ -109,6 +109,17 @@ releases: []
 # Bild-Wortmarke. Ist sie gesetzt, ist SIE der sichtbare Titel und die
 # Überschrift steht nur für Screenreader da – sonst stünde der Name doppelt.
 media:
+  # Kurzfilm (Entscheidung Matthias 06.12.2026, Logbuch #12565): Webfassung und Standbild von [FF_01],
+  # byte-gleich uebernommen (SHA-256 in HERKUNFT_Bilder-ohne-Markentreffer_2026-10-06.md). Die Beschreibung ersetzt
+  # Untertitel und beschreibt nur, was im Film vorkommt.
+  film:
+    src: /img/film/appinsight.mp4
+    poster: /img/film/appinsight-standbild.jpg
+    width: 720
+    height: 1280
+    dauer: 24
+    alt: "Standbild aus dem Kurzfilm: Wer fordert Kamera-Zugriff an?"
+    beschreibung: "Eine Taschenlampen-App will auf die Kamera zugreifen: Warum? AppInsight zeigt in Alltagssprache, welche Rechte eine App hat und wie kritisch sie sind. Es zeigt die Rechte, keinen Live-Mitschnitt, und prüft lokal auf dem Gerät. Die Beispiel-App ist erfunden."
   lockup:
     src: /img/lockups/appinsight.svg
     alt: AppInsight – von FehlerFuchs

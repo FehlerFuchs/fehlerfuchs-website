@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-11-30T20:49:36+01:00",
+  "generiert": "2026-12-06T13:54:14+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "produkte": [
     {
@@ -173,6 +173,15 @@
       ],
       "releases": [],
       "media": {
+        "film": {
+          "src": "/img/film/appinsight.mp4",
+          "poster": "/img/film/appinsight-standbild.jpg",
+          "width": 720,
+          "height": 1280,
+          "dauer": 24,
+          "alt": "Standbild aus dem Kurzfilm: Wer fordert Kamera-Zugriff an?",
+          "beschreibung": "Eine Taschenlampen-App will auf die Kamera zugreifen: Warum? AppInsight zeigt in Alltagssprache, welche Rechte eine App hat und wie kritisch sie sind. Es zeigt die Rechte, keinen Live-Mitschnitt, und prüft lokal auf dem Gerät. Die Beispiel-App ist erfunden."
+        },
         "lockup": {
           "src": "/img/lockups/appinsight.svg",
           "alt": "AppInsight – von FehlerFuchs",
@@ -550,6 +559,15 @@
         }
       ],
       "media": {
+        "film": {
+          "src": "/img/film/checkin-vita.mp4",
+          "poster": "/img/film/checkin-vita-standbild.jpg",
+          "width": 720,
+          "height": 1280,
+          "dauer": 26,
+          "alt": "Standbild aus dem Kurzfilm: Deine Einträge öffnen.",
+          "beschreibung": "Werte eintragen statt merken, die letzte Woche vergleichen, den Praxisbesuch vorbereiten. CheckInVita dokumentiert und bewertet keine Werte: Es ist kein Medizinprodukt und ersetzt keine ärztliche Beratung, Diagnose oder Therapie. Die Einträge bleiben bei dir."
+        },
         "lockup": {
           "src": "/img/lockups/checkin-vita.svg",
           "alt": "CheckInVita – von FehlerFuchs",
@@ -921,6 +939,15 @@
         }
       ],
       "media": {
+        "film": {
+          "src": "/img/film/einzelstueck.mp4",
+          "poster": "/img/film/einzelstueck-standbild.jpg",
+          "width": 720,
+          "height": 1280,
+          "dauer": 37,
+          "alt": "Standbild aus dem Kurzfilm: Ihr eigenes Erfassungswerkzeug.",
+          "beschreibung": "EinzelStück ist eine Dienstleistung: Software passend zu Ihrem Ablauf, für Windows, Web oder Android. Daten einmal erfassen statt mehrfach abtippen, eine Vorversion gemeinsam testen, dann mit Anleitung übergeben. Erste Sichtung und grobe Kostenschätzung sind kostenlos."
+        },
         "lockup": {
           "src": "/img/lockups/einzelstueck.svg",
           "alt": "EinzelStück – von FehlerFuchs",
@@ -1542,6 +1569,15 @@
         }
       ],
       "media": {
+        "film": {
+          "src": "/img/film/gewerbepro.mp4",
+          "poster": "/img/film/gewerbepro-standbild.jpg",
+          "width": 720,
+          "height": 1280,
+          "dauer": 26,
+          "alt": "Standbild aus dem Kurzfilm: Angebote im Blick behalten.",
+          "beschreibung": "Ein Kunde fragt an: Kundendaten festhalten, Angebote im Blick behalten, nach der Leistung die Rechnung schreiben und als PDF speichern, den Betrieb als Ganzes sehen. GewerbePro für Windows arbeitet lokal, ohne Cloud-Zwang und ohne Konto."
+        },
         "lockup": {
           "src": "/img/lockups/gewerbepro.svg",
           "alt": "GewerbePro – von FehlerFuchs",
@@ -1678,6 +1714,15 @@
         "quelle": "29-1_GewerbePro Companion/21_App_Flutter/gewerbepro_companion/lib/ui/ff_tokens.dart"
       },
       "media": {
+        "film": {
+          "src": "/img/film/gewerbepro-companion.mp4",
+          "poster": "/img/film/gewerbepro-companion-standbild.jpg",
+          "width": 720,
+          "height": 1280,
+          "dauer": 34,
+          "alt": "Standbild aus dem Kurzfilm: Quittungen unterwegs.",
+          "beschreibung": "Quittungen unterwegs gleich festhalten und den Beleg als PDF weitergeben: Die Mail-App öffnet sich, du prüfst den Empfänger und sendest selbst. Zurück im Büro gleicht GewerbePro Companion per USB-Kabel oder verschlüsselter Datei mit dem PC ab. Voraussetzung ist eine GewerbePro-Lizenz."
+        },
         "screenshots": [
           {
             "src": "/img/screenshots/gewerbepro-companion/handy-01-start.png",
@@ -2507,6 +2552,15 @@
       ],
       "releases": [],
       "media": {
+        "film": {
+          "src": "/img/film/mobilereport.mp4",
+          "poster": "/img/film/mobilereport-standbild.jpg",
+          "width": 720,
+          "height": 1280,
+          "dauer": 24,
+          "alt": "Standbild aus dem Kurzfilm: Foto + Beschreibung.",
+          "beschreibung": "Eine Tasse ist kaputt: Foto und Beschreibung festhalten, daraus einen PDF-Bericht erzeugen, alle Meldungen im Logbuch wiederfinden. Du prüfst den Bericht und gibst ihn selbst weiter, zum Beispiel per E-Mail."
+        },
         "lockup": {
           "src": "/img/lockups/mobilereport.svg",
           "alt": "MobileReport – von FehlerFuchs",
@@ -2867,6 +2921,15 @@
         }
       ],
       "media": {
+        "film": {
+          "src": "/img/film/mobilereport-enterprise.mp4",
+          "poster": "/img/film/mobilereport-enterprise-standbild.jpg",
+          "width": 720,
+          "height": 1280,
+          "dauer": 24,
+          "alt": "Standbild aus dem Kurzfilm: Foto und Beschreibung festhalten.",
+          "beschreibung": "Eine kaputte Tasse in der Teeküche: Foto und Beschreibung festhalten, Gebäude und Raum zuordnen, Orte vorab anlegen. Die Meldungen stehen im Logbuch des Geräts, PDF und E-Mail werden vorbereitet, du gibst selbst weiter. Kein eigener Server, kein Nutzerkonto."
+        },
         "lockup": {
           "src": "/img/lockups/mobilereport-enterprise.svg",
           "alt": "MobileReport Enterprise – von FehlerFuchs",
@@ -3319,6 +3382,15 @@
         }
       ],
       "media": {
+        "film": {
+          "src": "/img/film/orgafuchs.mp4",
+          "poster": "/img/film/orgafuchs-standbild.jpg",
+          "width": 720,
+          "height": 1280,
+          "dauer": 36,
+          "alt": "Standbild aus dem Kurzfilm: Deine Dienste. Euer Überblick.",
+          "beschreibung": "Nachtdienst, Kita bis 16 Uhr: Dienste und Familienzeiten in einem Plan sehen, auf mehreren Geräten und Ende-zu-Ende verschlüsselt abgeglichen. Ohne Konto, für Windows und Android."
+        },
         "vorschaubild": "/img/og-orgafuchs.png",
         "lockup": {
           "src": "/img/lockups/orgafuchs.svg",
@@ -3729,6 +3801,15 @@
         }
       ],
       "media": {
+        "film": {
+          "src": "/img/film/pdfuchs.mp4",
+          "poster": "/img/film/pdfuchs-standbild.jpg",
+          "width": 720,
+          "height": 1280,
+          "dauer": 23,
+          "alt": "Standbild aus dem Kurzfilm: Die beiden Nummern sollen raus.",
+          "beschreibung": "Den Vertrag erst prüfen, dann weitergeben: sensible Stellen wie Kundennummer und Telefonnummer markieren und bearbeiten, eine Unterschrift ergänzen und als Signatur-Stempel ins Dokument setzen. PDFuchs arbeitet lokal, ohne Konto und ohne Abo, für Windows."
+        },
         "lockup": {
           "src": "/img/lockups/pdfuchs.svg",
           "alt": "PDFuchs – von FehlerFuchs",
@@ -4039,6 +4120,15 @@
         }
       ],
       "media": {
+        "film": {
+          "src": "/img/film/pdfuchsreader.mp4",
+          "poster": "/img/film/pdfuchsreader-standbild.jpg",
+          "width": 720,
+          "height": 1280,
+          "dauer": 24,
+          "alt": "Standbild aus dem Kurzfilm: Markieren und anmerken.",
+          "beschreibung": "PDF-Dateien und E-Books auf dem Handy lesen, Stellen markieren und anmerken, mit der Textsuche alle Treffer sehen und durchblättern. Ohne Werbung, ohne Konto, kostenlos für Android."
+        },
         "lockup": {
           "src": "/img/lockups/pdfuchsreader.svg",
           "alt": "PDFuchs Reader – von FehlerFuchs",
@@ -4512,6 +4602,15 @@
         }
       ],
       "media": {
+        "film": {
+          "src": "/img/film/snapfuchs.mp4",
+          "poster": "/img/film/snapfuchs-standbild.jpg",
+          "width": 720,
+          "height": 1280,
+          "dauer": 25,
+          "alt": "Standbild aus dem Kurzfilm: Schief rein. Gerade raus.",
+          "beschreibung": "Dokument fotografieren, Ecken justieren und entzerren, Text erkennen und kopieren, alles auf dem Gerät, auch im Flugmodus und ohne Konto. Zum Schluss ein Hinweis auf die Pro-Aktion mit Gratiscodes, solange der Vorrat reicht."
+        },
         "lockup": {
           "src": "/img/lockups/snapfuchs.svg",
           "alt": "SnapFuchs – von FehlerFuchs",

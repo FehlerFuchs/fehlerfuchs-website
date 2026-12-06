@@ -204,6 +204,17 @@ faq:
 # heraus, statt daneben zu stehen: Der Verlauf beginnt im Markenbraun. Der Fuchs
 # trägt hier einen Zollstock statt der Lupe – er sucht nicht mehr, er nimmt Maß.
 media:
+  # Kurzfilm (Entscheidung Matthias 06.12.2026, Logbuch #12565): Webfassung und Standbild von [FF_01],
+  # byte-gleich uebernommen (SHA-256 in HERKUNFT_Bilder-ohne-Markentreffer_2026-10-06.md). Die Beschreibung ersetzt
+  # Untertitel und beschreibt nur, was im Film vorkommt.
+  film:
+    src: /img/film/einzelstueck.mp4
+    poster: /img/film/einzelstueck-standbild.jpg
+    width: 720
+    height: 1280
+    dauer: 37
+    alt: "Standbild aus dem Kurzfilm: Ihr eigenes Erfassungswerkzeug."
+    beschreibung: "EinzelStück ist eine Dienstleistung: Software passend zu Ihrem Ablauf, für Windows, Web oder Android. Daten einmal erfassen statt mehrfach abtippen, eine Vorversion gemeinsam testen, dann mit Anleitung übergeben. Erste Sichtung und grobe Kostenschätzung sind kostenlos."
   lockup:
     src: /img/lockups/einzelstueck.svg
     alt: EinzelStück – von FehlerFuchs

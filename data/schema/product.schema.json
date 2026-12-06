@@ -715,6 +715,59 @@
             }
           }
         },
+        "film": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "src",
+            "poster",
+            "width",
+            "height",
+            "dauer",
+            "alt",
+            "beschreibung"
+          ],
+          "description": "Ein Kurzfilm zum Produkt (Entscheidung Matthias 06.12.2026, Kachel in der Galerie; Quelle: Webfassungen von [FF_01], unveraendert uebernommen). Hat das Produkt echte Bildschirmfotos, steht der Film als erste Kachel in der Galerie; sonst als eigener Block 'Kurzfilm' ueber der Galerie. Kein Autostart, Ton nur nach Klick, nichts wird vor dem Klick geladen ausser dem Standbild.",
+          "properties": {
+            "src": {
+              "type": "string",
+              "pattern": "^/img/film/[a-z0-9-]+\\.mp4$",
+              "description": "Der Film (H.264/AAC, MP4, Schnellstart)."
+            },
+            "poster": {
+              "type": "string",
+              "pattern": "^/img/film/[a-z0-9-]+\\.jpg$",
+              "description": "Standbild aus dem Film: Vorschau vor dem Abspielen und Kachelbild."
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Breite von Film UND Standbild in Pixeln; das Standbild wird gegen die Datei geprueft."
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "dauer": {
+              "type": "integer",
+              "minimum": 3,
+              "maximum": 90,
+              "description": "Laenge in ganzen Sekunden (gerundet). Steht vor dem Abspielen bei der Kachel."
+            },
+            "alt": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 210,
+              "description": "Was auf dem Standbild zu sehen ist (Alternativtext des Standbilds)."
+            },
+            "beschreibung": {
+              "type": "string",
+              "minLength": 60,
+              "maxLength": 420,
+              "description": "Was der Film zeigt, in ganzen Saetzen. Steht sichtbar unter dem Film und ersetzt Untertitel (Entscheidung Matthias 06.12.2026): Wer den Ton nicht hoeren kann, liest hier, was gezeigt wird. Nur Dinge, die im Film vorkommen."
+            }
+          }
+        },
         "platzhalter": {
           "type": [
             "integer",

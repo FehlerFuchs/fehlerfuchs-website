@@ -586,6 +586,40 @@ def pruefe_inhalt(p, statuses, alle_slugs, alle_produkte):
         if b.get("geraet") == "desktop" and hoch:
             melde(warnungen, slug, f"{wo}: als 'desktop' gekennzeichnet, ist aber höher als breit")
 
+    # 5k-d. Kurzfilm (media.film, Entscheidung Matthias 06.12.2026): Dateien da, Standbild-Maße echt,
+    #       Größe in Grenzen, Schnellstart (moov vor mdat), sonst lädt der Film erst nach dem Download los.
+    film = medien.get("film")
+    if film:
+        wo = "media.film"
+        mp4 = ROOT / film["src"].lstrip("/")
+        poster = ROOT / film["poster"].lstrip("/")
+        if not poster.exists():
+            melde(fehler, slug, f"{wo}.poster: {film['poster']} gibt es nicht")
+        else:
+            echt = bildmasse(poster)
+            if echt and echt != (film["width"], film["height"]):
+                melde(fehler, slug, f"{wo}: Standbild ist {echt[0]}×{echt[1]}, im Modell steht "
+                                    f"{film['width']}×{film['height']}")
+            if poster.stat().st_size > 400 * 1024:
+                melde(warnungen, slug, f"{wo}.poster ist {poster.stat().st_size // 1024} KB – das Standbild "
+                                       f"lädt vor jedem Klick; über 400 KB ist zu viel")
+        if mp4.exists():
+            groesse = mp4.stat().st_size
+            if groesse > 6 * 1024 * 1024:
+                melde(fehler, slug, f"{wo}.src ist {groesse / 1048576:.1f} MB – über 6 MB wird der Film "
+                                    f"auf dem Handy zur Last. Webfassung bei [FF_01] anfordern.")
+            kopf = mp4.read_bytes()[:2_000_000]
+            moov, mdat = kopf.find(b"moov"), kopf.find(b"mdat")
+            if kopf[4:8] != b"ftyp":
+                melde(fehler, slug, f"{wo}.src ist keine MP4-Datei (kein ftyp-Kasten am Anfang)")
+            elif moov < 0 or (mdat >= 0 and moov > mdat):
+                melde(fehler, slug, f"{wo}.src hat den Schnellstart-Kasten (moov) nicht vorn – der Film "
+                                    f"startet erst, wenn er ganz geladen ist")
+        if film["alt"].strip().lower().startswith("screenshot"):
+            melde(fehler, slug, f"{wo}.alt beschreibt nichts")
+        if not any(film["alt"].endswith(c) for c in ".!?"):
+            melde(warnungen, slug, f"{wo}.alt endet ohne Satzzeichen")
+
     # 5l. Eigene Seitenfarben – der Kontrast wird gerechnet, nicht geschätzt.
     th = p.get("theme")
     if th:

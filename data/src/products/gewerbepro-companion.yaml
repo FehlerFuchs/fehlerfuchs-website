@@ -43,6 +43,17 @@ theme:
 
 # Bildschirmbilder der Companion-App (Stand 1.0.0).
 media:
+  # Kurzfilm (Entscheidung Matthias 06.12.2026, Logbuch #12565): Webfassung und Standbild von [FF_01],
+  # byte-gleich uebernommen (SHA-256 in HERKUNFT_Bilder-ohne-Markentreffer_2026-10-06.md). Die Beschreibung ersetzt
+  # Untertitel und beschreibt nur, was im Film vorkommt.
+  film:
+    src: /img/film/gewerbepro-companion.mp4
+    poster: /img/film/gewerbepro-companion-standbild.jpg
+    width: 720
+    height: 1280
+    dauer: 34
+    alt: "Standbild aus dem Kurzfilm: Quittungen unterwegs."
+    beschreibung: "Quittungen unterwegs gleich festhalten und den Beleg als PDF weitergeben: Die Mail-App öffnet sich, du prüfst den Empfänger und sendest selbst. Zurück im Büro gleicht GewerbePro Companion per USB-Kabel oder verschlüsselter Datei mit dem PC ab. Voraussetzung ist eine GewerbePro-Lizenz."
   # Echte Bildschirmbilder (Werbebilder im Hausstandard von [FF_01], freigegeben von Matthias am 07.10.2026,
   # Lieferung [FF_01] 07.10.2026; Prüfsummen gegen _SHA256.txt der Lieferung nachgerechnet).
   screenshots:

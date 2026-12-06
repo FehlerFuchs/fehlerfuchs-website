@@ -235,6 +235,17 @@ umwege:
 # Seite unter /apps/snapfuchs.html gebraucht.
 
 media:
+  # Kurzfilm (Entscheidung Matthias 06.12.2026, Logbuch #12565): Webfassung und Standbild von [FF_01],
+  # byte-gleich uebernommen (SHA-256 in HERKUNFT_Bilder-ohne-Markentreffer_2026-10-06.md). Die Beschreibung ersetzt
+  # Untertitel und beschreibt nur, was im Film vorkommt.
+  film:
+    src: /img/film/snapfuchs.mp4
+    poster: /img/film/snapfuchs-standbild.jpg
+    width: 720
+    height: 1280
+    dauer: 25
+    alt: "Standbild aus dem Kurzfilm: Schief rein. Gerade raus."
+    beschreibung: "Dokument fotografieren, Ecken justieren und entzerren, Text erkennen und kopieren, alles auf dem Gerät, auch im Flugmodus und ohne Konto. Zum Schluss ein Hinweis auf die Pro-Aktion mit Gratiscodes, solange der Vorrat reicht."
   lockup:
     src: /img/lockups/snapfuchs.svg
     alt: SnapFuchs – von FehlerFuchs

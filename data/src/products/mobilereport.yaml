@@ -141,6 +141,17 @@ releases: []
 # Bild-Wortmarke. Ist sie gesetzt, ist SIE der sichtbare Titel und die
 # Überschrift steht nur für Screenreader da – sonst stünde der Name doppelt.
 media:
+  # Kurzfilm (Entscheidung Matthias 06.12.2026, Logbuch #12565): Webfassung und Standbild von [FF_01],
+  # byte-gleich uebernommen (SHA-256 in HERKUNFT_Bilder-ohne-Markentreffer_2026-10-06.md). Die Beschreibung ersetzt
+  # Untertitel und beschreibt nur, was im Film vorkommt.
+  film:
+    src: /img/film/mobilereport.mp4
+    poster: /img/film/mobilereport-standbild.jpg
+    width: 720
+    height: 1280
+    dauer: 24
+    alt: "Standbild aus dem Kurzfilm: Foto + Beschreibung."
+    beschreibung: "Eine Tasse ist kaputt: Foto und Beschreibung festhalten, daraus einen PDF-Bericht erzeugen, alle Meldungen im Logbuch wiederfinden. Du prüfst den Bericht und gibst ihn selbst weiter, zum Beispiel per E-Mail."
   lockup:
     src: /img/lockups/mobilereport.svg
     alt: MobileReport – von FehlerFuchs
