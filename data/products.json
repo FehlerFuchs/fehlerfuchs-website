@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-06T13:54:14+01:00",
+  "generiert": "2026-12-06T14:09:41+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "produkte": [
     {
@@ -1569,15 +1569,6 @@
         }
       ],
       "media": {
-        "film": {
-          "src": "/img/film/gewerbepro.mp4",
-          "poster": "/img/film/gewerbepro-standbild.jpg",
-          "width": 720,
-          "height": 1280,
-          "dauer": 26,
-          "alt": "Standbild aus dem Kurzfilm: Angebote im Blick behalten.",
-          "beschreibung": "Ein Kunde fragt an: Kundendaten festhalten, Angebote im Blick behalten, nach der Leistung die Rechnung schreiben und als PDF speichern, den Betrieb als Ganzes sehen. GewerbePro für Windows arbeitet lokal, ohne Cloud-Zwang und ohne Konto."
-        },
         "lockup": {
           "src": "/img/lockups/gewerbepro.svg",
           "alt": "GewerbePro – von FehlerFuchs",
