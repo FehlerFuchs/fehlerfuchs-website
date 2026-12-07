@@ -89,9 +89,8 @@ loeschung: >-
   Gerät in der App ab, wird er sofort gelöscht; meldet Google den Token als
   ungültig, wird er automatisch entfernt; wurde er 90 Tage nicht erneuert
   (die App erneuert ihn bei jedem Start), wird er automatisch gelöscht. Es gibt
-  keine identitätsbehafteten Konten und damit keinen personenbezogenen
-  Datenbestand, der auf Antrag einer Person zugeordnet und gelöscht werden
-  könnte.
+  keine Konten. Die gespeicherten Geräte-Einträge und Protokolle kann ich in der
+  Regel keiner Person zuordnen und deshalb nicht auf Antrag einzeln heraussuchen.
 
 besonderheiten: >-
   Das Relais ist bewusst inhaltsblind: Die Nutzdaten werden bereits auf dem
