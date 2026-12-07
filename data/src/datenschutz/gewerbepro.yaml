@@ -252,8 +252,8 @@ besonderheiten: >-
   das der Nutzer selbst versendet. Mit der Begleit-App „GewerbePro Companion“
   tauscht die Anwendung auf Wunsch Daten aus – per USB-Kabel oder über einen vom
   Nutzer gewählten Ordner, verschlüsselt und ohne FehlerFuchs-Server. Ab 1.1.5
-  kann der Nutzer seine Datenbank und seine Sicherungen verschlüsseln und
-  sichert beim Beenden automatisch auf dem eigenen Rechner (optional zusätzlich
+  kann der Nutzer seine Datenbank und seine Sicherungen verschlüsseln; die
+  Anwendung sichert beim Beenden automatisch auf dem eigenen Rechner (optional zusätzlich
   in einen selbst gewählten Ordner); dabei entsteht keine neue Übermittlung, und
   FehlerFuchs erhält weder Schlüssel noch Passwörter noch Sicherungen.
 

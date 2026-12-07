@@ -1,7 +1,8 @@
 slug: orgafuchs
 name: OrgaFuchs
-stand: "2026-12-02"
+stand: "2026-12-07"
 geprueft_von: 32_OrgaFuchs
+# NACHTRAG 07.12.2026 07:27 ([32], Entscheidung Matthias 07:20:12 „A: Alle sechs“, #12677, Befund 6 aus #12636): Weckruf-Anmeldung – nur der Satz unter „wann“ ergänzt: erneut bei jedem Start der App (app.dart:172-174, fcm_dienst.dart:112-113) und beim Wechsel der Push-Kennung (fcm_dienst.dart:107-110). Programm unverändert.
 # NACHTRAG 02.12.2026 ([32], Baufreigabe [FF_00] #11894 nach Vollmacht W2, Bedarf #11885): fassung auf 1.13.0 (46) nachgezogen. Android live seit 30.11.2026 16:35
 # (Meldung [FF_13] 16:53:06), Windows veröffentlicht 30.11.2026 16:47 ([FF_16]); 1.12.1 (45, nur Windows) wurde nie ausgeliefert und ist in 1.13.0 aufgegangen.
 # Gegen 1.13.0 geprüft (Quell-Commit cbc84c2 gegen efbb1e0): Berechtigungen 16, gleich 1.12.0 (aapt2 dump permissions an der APK 1.13.0+46, SHA-256 e62d1af4…63e3,
@@ -280,7 +281,7 @@ uebertragungen:
     beleg: lib/services/fcm_dienst.dart, android/app/google-services.json, android/app/src/main/AndroidManifest.xml
   - wohin: orgafuchs.relais.fehlerfuchs.eu – Weckdienst (nur Android, von FehlerFuchs betrieben)
     was: Anmeldung des Geräts für den Weckruf – eine in der App erzeugte Gerätekennung, die Push-Kennung von Google, ein Prüfwert (SHA-256) der zufällig erzeugten Kennung des Familienplans (kein Kennwort; aus dem Prüfwert lässt sich die Kennung nicht zurückrechnen) und die Kennung des Geräteschlüssels (damit das auslösende Gerät sich nicht selbst weckt); keine Namen, keine Inhalte. Beim Ausschalten der Benachrichtigungen meldet sich das Gerät ab, der Eintrag wird gelöscht
-    wann: nur wenn Benachrichtigungen eingeschaltet sind und das Gerät mit anderen verbunden ist; erneut, wenn Google die Push-Kennung wechselt
+    wann: nur wenn Benachrichtigungen eingeschaltet sind und das Gerät mit anderen verbunden ist; erneut bei jedem Start der App und wenn Google die Push-Kennung wechselt
     freiwillig: true
     beleg: lib/services/fcm_dienst.dart:147-203 (Anmelden/Abmelden), Dienst-Steckbrief relaisserver.yaml (FCM-Weck-Registry)
   - wohin: Google Firebase (firebaseinstallations.googleapis.com, nur Android)

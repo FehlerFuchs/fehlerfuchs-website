@@ -151,7 +151,7 @@ besonderheiten: >-
   ENPAL-Token, Lizenzschlüssel und Offline-Token) liegen ausschließlich verschlüsselt im Datenordner (Schutz durch Windows);
   der Lizenzschlüssel wird nicht protokolliert.
   Kaufabsicherung: Nach einer kostenlosen Testphase von 30 Tagen wird die App mit einem Lizenzschlüssel
-  aktiviert. Dabei verlassen nur Schlüssel, eine anonyme, zufällige Geräte-Kennung, Produktkennung und
+  aktiviert. Dabei verlassen nur Schlüssel, eine anonyme, zufällige Geräte-Kennung, Produktkennung, Programmversion und
   Plattform das Gerät (Ziel: license.fehlerfuchs.eu, EU); es werden keinerlei Haushaltsdaten übertragen. Der
   Server stellt ein Ed25519-signiertes Offline-Token aus, sodass die App anschließend offline
   läuft und nur in größeren Abständen kurz online prüft. Eine Lizenz gilt für bis zu fünf

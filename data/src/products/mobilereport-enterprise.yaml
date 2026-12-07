@@ -330,7 +330,7 @@ media:
     height: 1280
     dauer: 24
     alt: "Standbild aus dem Kurzfilm: Foto und Beschreibung festhalten."
-    beschreibung: "Eine kaputte Tasse in der Teeküche: Foto und Beschreibung festhalten, Gebäude und Raum zuordnen, Orte vorab anlegen. Die Meldungen stehen im Logbuch des Geräts, PDF und E-Mail werden vorbereitet, du gibst selbst weiter. Kein eigener Server, kein Nutzerkonto."
+    beschreibung: "Eine kaputte Tasse in der Teeküche: Foto und Beschreibung festhalten, Gebäude und Raum zuordnen, Orte vorab anlegen. Die Meldungen stehen im Logbuch des Geräts, PDF und E-Mail werden vorbereitet, Sie geben selbst weiter. Kein eigener Server, kein Nutzerkonto."
   lockup:
     src: /img/lockups/mobilereport-enterprise.svg
     alt: MobileReport Enterprise – von FehlerFuchs
