@@ -1,6 +1,6 @@
 slug: belegwerk
 name: BelegWerk
-stand: "2026-10-20"
+stand: "2026-12-08"
 geprueft_von: 28_BelegWerk
 fassung: "0.9.0-rc.20 – lokaler, nicht veröffentlichter Release Candidate"
 
@@ -27,20 +27,23 @@ auf_dem_geraet:
     wo: lokaler Cache-Ordner der Anwendung
     beleg: 05_Engine/belegwerk_core/belegwerk_core/preview/service.py
   - was: Arbeitskopien und optional gestempelte PDFs
-    wo: vom Nutzer gewählter lokaler Arbeitsordner
-    beleg: 05_Engine/belegwerk_core/belegwerk_core/prepare, belegwerk_core/label/stamp.py, belegwerk_core/stamps/service.py
+    wo: gestempelte PDFs neben der bearbeiteten Datei oder im beim Stempeln gewählten Ordner; Arbeitskopien für externe PDF-Werkzeuge im BelegWerk-Datenordner
+    beleg: 05_Engine/belegwerk_core/belegwerk_core/label/stamp.py, belegwerk_core/stamps/service.py, 11_App_Flutter/belegwerk_desktop/lib/views/document_prep.dart, lib/core/external_pdf_tools.dart
   - was: Eigene Stempelvorlagen
     wo: lokale JSON-Datei im Benutzer-Datenordner
     beleg: 05_Engine/belegwerk_core/belegwerk_core/stamps/service.py
-  - was: Belegkopien für Consume, Dateiablage, Prüfung oder Quarantäne
-    wo: ausschließlich vom Nutzer konfigurierte lokale Zielordner
+  - was: Belege für Consume, Dateiablage oder Prüfung
+    wo: vom Nutzer konfigurierte Zielordner; ohne eigene Einstellung ist der Prüfordner „Prüfen“ neben dem Eingang
     beleg: 05_Engine/belegwerk_core/belegwerk_core/routing/service.py, belegwerk_core/filing/service.py, belegwerk_core/review/service.py
+  - was: Belegkopien in Quarantäne
+    wo: Unterordner „quarantine“ im BelegWerk-Datenordner
+    beleg: 05_Engine/belegwerk_core/belegwerk_core/routing/service.py
   - was: optionale Sidecar-Metadaten
     wo: neben dem jeweiligen Eingangs-PDF; nur freigegebene Felder werden gelesen
     beleg: 05_Engine/belegwerk_core/belegwerk_core/intake/sidecar.py
 
 berechtigungen:
-  - name: Lesen und Schreiben in ausdrücklich konfigurierte Ordner
+  - name: Lesen und Schreiben in ausdrücklich konfigurierten Ordnern
     wofuer: Scans lesen, Arbeitskopien erzeugen und bestätigte Ziele beschreiben
     pflicht: true
     beleg: 05_Engine/belegwerk_core/belegwerk_core/scaninput/service.py, belegwerk_core/filing/service.py
@@ -111,22 +114,25 @@ daten_an_dritte_verkauft: false
 
 loeschung: >-
   Die Deinstallation entfernt das Programm, die Benutzerdokumente aber bewusst
-  nicht. Konfiguration, Journal, Aktivitätslog, Zähler, Drucklog,
-  Stempelvorlagen, Vorschau-Cache und Quarantäne können im lokalen
-  BelegWerk-Benutzerordner gelöscht werden. Im Eingang können Belege nach
-  deutlicher Rückfrage samt Sidecars und verknüpften Arbeitskopien dauerhaft
-  gelöscht werden; bereits übergebene Zielkopien und der Journalnachweis
-  bleiben erhalten. Paperless-Tokens werden getrennt in der
-  Windows-Anmeldeinformationsverwaltung entfernt. Arbeitskopien,
-  Consume-Übergaben und Dateiablagen löscht der Nutzer in den von ihm gewählten
-  Zielordnern. Daten in Paperless werden in der jeweiligen Instanz gelöscht.
+  nicht. Konfiguration, Journal, Vorschau-Cache und Stempelvorlagen liegen im
+  BelegWerk-Ordner im Benutzerprofil und können dort gelöscht werden.
+  Aktivitätslog, Zähler, Drucklog, Quarantäne und Arbeitskopien für externe
+  PDF-Werkzeuge liegen im BelegWerk-Datenordner; ohne eigene Einstellung ist
+  das derselbe Ordner. Im Eingang können Belege nach deutlicher Rückfrage samt
+  Sidecars und verknüpften Arbeitskopien dauerhaft gelöscht werden; bereits
+  übergebene Zielkopien und der Journalnachweis bleiben erhalten.
+  Paperless-Tokens werden getrennt in der Windows-Anmeldeinformationsverwaltung
+  entfernt. Gestempelte PDFs, Consume-Übergaben, Dateiablagen und Prüfbelege
+  löscht der Nutzer in den Ordnern, in denen sie liegen. Daten in Paperless
+  werden in der jeweiligen Instanz gelöscht.
 
 besonderheiten: >-
   Originale werden nicht überschrieben. Consume- und Dateiablage verwenden
   kollisionsfreie Namen; die zusätzliche Dateiablage prüft Quelle und Ziel per
   SHA-256. PDF-Stempel und externe PDF-Werkzeuge arbeiten ausschließlich mit
-  neuen Arbeitskopien im lokalen BelegWerk-Datenordner. Paperless und
-  Dateiablage haben getrennte Status- und
+  neuen Kopien: Gestempelte PDFs liegen neben der bearbeiteten Datei oder im
+  beim Stempeln gewählten Ordner, Arbeitskopien für externe PDF-Werkzeuge im
+  BelegWerk-Datenordner. Paperless und Dateiablage haben getrennte Status- und
   Wiederholaktionen. Sidecars sind auf 64 KiB und eine Positivliste
   unkritischer Metadaten begrenzt; unbekannte geheime Felder werden ignoriert.
   Tokens erscheinen weder in UI-Ausgaben noch in Diagnoseberichten. Der
