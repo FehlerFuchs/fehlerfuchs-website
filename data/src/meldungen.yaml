@@ -29,6 +29,22 @@
 
 meldungen:
 
+  # SnapFuchs 1.2.4 (versionCode 13). Play-Store-App: kein Release im Modell. Live seit 08.12.2026 20:42
+  # (Console), P5-Meldung [FF_13] 20:46 (#13170); Store-Seite von [FF_10] am 08.12.2026 gelesen. Text nach „Neu in
+  # 1.2.4“ im Store (sieben Punkte), für Besucher geschrieben, nichts erfunden (P8). KEINE Buildnummer nennen.
+  - id: snapfuchs-1-2-4
+    typ: update
+    produkt: snapfuchs
+    datum: "2026-12-08"
+    titel: "SnapFuchs 1.2.4: Eckwinkel in der Kamera, bessere Texterkennung"
+    text: >-
+      SnapFuchs 1.2.4 ist im Play Store. In der Kamera zeigen vier Eckwinkel, wohin das Blatt gehört. Die
+      Texterkennung kommt besser mit Schatten und Tabellen zurecht, Preise stehen wieder in ihrer Zeile, und
+      beim Tabellenexport fehlen Kopfzeile und erste Zeile nicht mehr. Ein angefangener Scan bleibt erhalten,
+      auch wenn du die Frage „Wiederherstellen?“ nur schließt. Lange Strichcodes werden jetzt auch aus
+      Galerie-Bildern gelesen. Mit Pro ist das Wasserzeichen von Anfang an aus, und die Knöpfe sind für den
+      Bildschirmleser besser benannt.
+
   # Freigegeben: Wort Matthias 25.11.2026 „A: So, Deploy“ (Wortlaut unverändert, über [FF_00], ENTSCHEIDUNG 04:48:49,
   # Logbuch #11281). HaushaltsManager 1.1.6 (Windows-Release 25.11.2026 04:11, signiert, Meldung [FF_16] 04:12:45).
   # 'version: 1.1.6' bindet die Meldung an den releases-Eintrag. Aus den ersten drei Punkten des bestätigten Release-Texts

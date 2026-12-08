@@ -1,8 +1,20 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-11-30T18:13:54+01:00",
+  "generiert": "2026-12-08T20:47:55+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
+    {
+      "id": "snapfuchs-1-2-4",
+      "typ": "update",
+      "produkt": "snapfuchs",
+      "datum": "2026-12-08",
+      "titel": "SnapFuchs 1.2.4: Eckwinkel in der Kamera, bessere Texterkennung",
+      "text": "SnapFuchs 1.2.4 ist im Play Store. In der Kamera zeigen vier Eckwinkel, wohin das Blatt gehört. Die Texterkennung kommt besser mit Schatten und Tabellen zurecht, Preise stehen wieder in ihrer Zeile, und beim Tabellenexport fehlen Kopfzeile und erste Zeile nicht mehr. Ein angefangener Scan bleibt erhalten, auch wenn du die Frage „Wiederherstellen?“ nur schließt. Lange Strichcodes werden jetzt auch aus Galerie-Bildern gelesen. Mit Pro ist das Wasserzeichen von Anfang an aus, und die Knöpfe sind für den Bildschirmleser besser benannt.",
+      "datumQuelle": "eigene Angabe",
+      "wege": {
+        "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.snapfuchs"
+      }
+    },
     {
       "id": "orgafuchs-1-13-0",
       "typ": "update",
