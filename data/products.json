@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-07T07:30:42+01:00",
+  "generiert": "2026-12-09T06:34:29+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "produkte": [
     {
@@ -3097,6 +3097,22 @@
         }
       ],
       "releases": [
+        {
+          "version": "1.14.1",
+          "date": "2026-12-09",
+          "channel": "stable",
+          "os": "windows",
+          "url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.14.1/FehlerFuchs_OrgaFuchs_Setup_1.14.1.exe",
+          "filename": "FehlerFuchs_OrgaFuchs_Setup_1.14.1.exe",
+          "size": {
+            "bytes": 18278240,
+            "label": "17,4 MB",
+            "source": "GitHub-Release-Asset"
+          },
+          "sha256": "8051051400a413d05ab7681d919a6d354ec49d4e96a36bd62de3abd2ba5dbfb9",
+          "signed": true,
+          "notes": "OrgaFuchs 1.14.1 – Viel mehr Farben für deine Dienste\n- Neu: Viel mehr Farben für deine Dienste, für Kachel und Schrift. Über den Farbkreis (Regenbogen-Punkt) wählst du jede beliebige Farbe oder tippst einen Farbcode ein.\n- Korrektur: In der gedruckten Terminübersicht sitzen die Überschriften wieder über ihrem Monat.\n- Korrektur: Auf einem frisch eingerichteten Windows-PC klappen die Suche nach Updates und das Verbinden mit anderen Geräten jetzt sofort.\n- Korrektur: Lässt sich die sichere Verbindung nicht bestätigen, erklärt OrgaFuchs in einem Satz, was du tun kannst."
+        },
         {
           "version": "1.13.0",
           "date": "2026-11-30",

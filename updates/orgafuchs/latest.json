@@ -1,6 +1,6 @@
 {
-  "version": "1.13.0",
-  "download_url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.13.0/FehlerFuchs_OrgaFuchs_Setup_1.13.0.exe",
-  "sha256": "31c6fdba5941303a6bdedb904dd1d401ca6b8d6b18900044e642162fd3181e2f",
-  "notes": "OrgaFuchs 1.13.0 – Notiz und eigene Zeit am Dienst\n- Neu: Notiz und eigene Zeit am Dienst. Rechtsklick auf einen Dienst: „Notiz hinzufügen“ oder „Dienstzeit anpassen“. Der Dienst zeigt dann ein „*“, die Anmerkung steht beim Darüberfahren, oben im Menü und im Ausdruck.\n- Neu: Nur die Terminübersicht drucken – für diesen Monat, einen gewählten Monat, alle folgenden, dieses oder nächstes Jahr.\n- Neu: Mit der Übersicht auf der letzten Seite druckt der Monatsausdruck auch die Terminübersicht.\n- Neu: Termine und Notizen wahlweise als schmale Zeile unter dem Tag statt in eigener Spalte.\n- Neu: Am Hauptgerät öffnet eine Kachel auf der Startseite die Änderungshistorie.\n- Startseite: alle anstehenden Termine und Notizen, scrollbar, der heutige Tag ist markiert.\n- Tagesfenster: Termine und Notizen gut lesbar mit allen Angaben.\n- Beim Deinstallieren ohne Rückfragen beendet sich die App jetzt selbst; beim Ton „Standard des Geräts“ verweisen die Einstellungen am PC jetzt auf Windows statt auf Android."
+  "version": "1.14.1",
+  "download_url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.14.1/FehlerFuchs_OrgaFuchs_Setup_1.14.1.exe",
+  "sha256": "8051051400a413d05ab7681d919a6d354ec49d4e96a36bd62de3abd2ba5dbfb9",
+  "notes": "OrgaFuchs 1.14.1 – Viel mehr Farben für deine Dienste\n- Neu: Viel mehr Farben für deine Dienste, für Kachel und Schrift. Über den Farbkreis (Regenbogen-Punkt) wählst du jede beliebige Farbe oder tippst einen Farbcode ein.\n- Korrektur: In der gedruckten Terminübersicht sitzen die Überschriften wieder über ihrem Monat.\n- Korrektur: Auf einem frisch eingerichteten Windows-PC klappen die Suche nach Updates und das Verbinden mit anderen Geräten jetzt sofort.\n- Korrektur: Lässt sich die sichere Verbindung nicht bestätigen, erklärt OrgaFuchs in einem Satz, was du tun kannst."
 }

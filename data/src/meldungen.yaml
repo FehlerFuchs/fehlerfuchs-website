@@ -29,6 +29,22 @@
 
 meldungen:
 
+  # OrgaFuchs 1.14.1, Windows: veröffentlicht 09.12.2026 06:31 (P5 von [FF_16] 06:33). Android 1.14.0 steht in der
+  # Meldung davor (orgafuchs-1-14-0, unverändert). An den releases-Eintrag gebunden. Text aus „Was ist neu“ der
+  # Release-Seite, für Besucher (Regel 12), nichts erfunden (P8). KEINE Buildnummer.
+  - id: orgafuchs-1-14-1
+    typ: update
+    produkt: orgafuchs
+    version: "1.14.1"
+    titel: "OrgaFuchs 1.14.1 für Windows: viel mehr Farben für deine Dienste"
+    text: >-
+      OrgaFuchs 1.14.1 ist für Windows da. Für Kachel und Schrift deiner Dienste gibt es viel mehr Farben:
+      Über den Farbkreis wählst du jede beliebige Farbe oder tippst einen Farbcode ein. Auf einem frisch
+      eingerichteten Windows-PC klappen die Suche nach Updates und das Verbinden mit anderen Geräten jetzt
+      sofort, und lässt sich die sichere Verbindung nicht bestätigen, erklärt OrgaFuchs in einem Satz, was
+      du tun kannst. Außerdem sitzen in der gedruckten Terminübersicht die Überschriften wieder über ihrem
+      Monat.
+
   # OrgaFuchs 1.14.0 (versionCode 47), nur Android: Windows steht bei 1.13.0, deshalb KEIN 'version:' (kein
   # Release im Modell). Live seit 08.12.2026 22:49 (Console), P5-Meldung [FF_13] 23:01; Store-Seite von [FF_10] am
   # 08.12.2026 23:02 gelesen. Text nach den Neuerungen im Store, für Besucher geschrieben, nichts erfunden (P8).

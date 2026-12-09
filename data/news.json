@@ -1,8 +1,22 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-08T23:03:12+01:00",
+  "generiert": "2026-12-09T06:34:29+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
+    {
+      "id": "orgafuchs-1-14-1",
+      "typ": "update",
+      "produkt": "orgafuchs",
+      "version": "1.14.1",
+      "titel": "OrgaFuchs 1.14.1 für Windows: viel mehr Farben für deine Dienste",
+      "text": "OrgaFuchs 1.14.1 ist für Windows da. Für Kachel und Schrift deiner Dienste gibt es viel mehr Farben: Über den Farbkreis wählst du jede beliebige Farbe oder tippst einen Farbcode ein. Auf einem frisch eingerichteten Windows-PC klappen die Suche nach Updates und das Verbinden mit anderen Geräten jetzt sofort, und lässt sich die sichere Verbindung nicht bestätigen, erklärt OrgaFuchs in einem Satz, was du tun kannst. Außerdem sitzen in der gedruckten Terminübersicht die Überschriften wieder über ihrem Monat.",
+      "datum": "2026-12-09",
+      "datumQuelle": "Release 1.14.1",
+      "wege": {
+        "download": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.14.1/FehlerFuchs_OrgaFuchs_Setup_1.14.1.exe",
+        "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.orgafuchs"
+      }
+    },
     {
       "id": "orgafuchs-1-14-0",
       "typ": "update",
