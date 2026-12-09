@@ -29,6 +29,20 @@
 
 meldungen:
 
+  # OrgaFuchs 1.14.0 (versionCode 47), nur Android: Windows steht bei 1.13.0, deshalb KEIN 'version:' (kein
+  # Release im Modell). Live seit 08.12.2026 22:49 (Console), P5-Meldung [FF_13] 23:01; Store-Seite von [FF_10] am
+  # 08.12.2026 23:02 gelesen. Text nach den Neuerungen im Store, für Besucher geschrieben, nichts erfunden (P8).
+  - id: orgafuchs-1-14-0
+    typ: update
+    produkt: orgafuchs
+    datum: "2026-12-08"
+    titel: "OrgaFuchs 1.14.0 für Android: viel mehr Farben für deine Dienste"
+    text: >-
+      OrgaFuchs 1.14.0 ist im Play Store. Für Kachel und Schrift deiner Dienste gibt es viel mehr Farben:
+      Über den Farbkreis wählst du jede beliebige Farbe oder tippst einen Farbcode ein. In der gedruckten
+      Terminübersicht sitzen die Überschriften wieder über ihrem Monat, und die Symbole der
+      Navigationsleiste sind auch im hellen Design gut zu sehen.
+
   # SnapFuchs 1.2.4 (versionCode 13). Play-Store-App: kein Release im Modell. Live seit 08.12.2026 20:42
   # (Console), P5-Meldung [FF_13] 20:46 (#13170); Store-Seite von [FF_10] am 08.12.2026 gelesen. Text nach „Neu in
   # 1.2.4“ im Store (sieben Punkte), für Besucher geschrieben, nichts erfunden (P8). KEINE Buildnummer nennen.

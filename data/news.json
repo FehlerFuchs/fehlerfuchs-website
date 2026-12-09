@@ -1,8 +1,20 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-08T20:47:55+01:00",
+  "generiert": "2026-12-08T23:03:12+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
+    {
+      "id": "orgafuchs-1-14-0",
+      "typ": "update",
+      "produkt": "orgafuchs",
+      "datum": "2026-12-08",
+      "titel": "OrgaFuchs 1.14.0 für Android: viel mehr Farben für deine Dienste",
+      "text": "OrgaFuchs 1.14.0 ist im Play Store. Für Kachel und Schrift deiner Dienste gibt es viel mehr Farben: Über den Farbkreis wählst du jede beliebige Farbe oder tippst einen Farbcode ein. In der gedruckten Terminübersicht sitzen die Überschriften wieder über ihrem Monat, und die Symbole der Navigationsleiste sind auch im hellen Design gut zu sehen.",
+      "datumQuelle": "eigene Angabe",
+      "wege": {
+        "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.orgafuchs"
+      }
+    },
     {
       "id": "snapfuchs-1-2-4",
       "typ": "update",
