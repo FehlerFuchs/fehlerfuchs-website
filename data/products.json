@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-09T06:34:29+01:00",
+  "generiert": "2026-12-10T18:24:30+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "produkte": [
     {
@@ -3978,14 +3978,13 @@
               "values": {
                 "standard": "ja"
               },
-              "note": "Quer auch als Doppelseite (Beta). Ab Version 1.4.0."
+              "note": "Quer auch als Doppelseite (Beta)."
             },
             {
               "name": "Tippen auf den Seitenrand blättert um",
               "values": {
                 "standard": "ja"
-              },
-              "note": "Ein Wunsch aus dem Support-Formular. Ab Version 1.4.0."
+              }
             }
           ]
         },
@@ -4035,7 +4034,7 @@
               }
             },
             {
-              "name": "Über den Android-Druckdialog ausdrucken",
+              "name": "Über den Android-Druckdialog ausdrucken oder als PDF speichern",
               "values": {
                 "standard": "ja"
               }
@@ -4068,7 +4067,7 @@
               "values": {
                 "standard": "ja"
               },
-              "note": "Die Unterschrift wird gezeichnet. Ab Version 1.4.0."
+              "note": "Die Unterschrift wird gezeichnet."
             },
             {
               "name": "Als Kopie speichern – das Original bleibt unverändert",
@@ -4086,15 +4085,13 @@
               "name": "Die App gibt es auch auf Englisch",
               "values": {
                 "standard": "ja"
-              },
-              "note": "Ab Version 1.4.0."
+              }
             },
             {
               "name": "Handbuch in der App erklärt alle Funktionen",
               "values": {
                 "standard": "ja"
-              },
-              "note": "Ab Version 1.4.0."
+              }
             }
           ]
         },
