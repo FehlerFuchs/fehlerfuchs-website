@@ -1,6 +1,6 @@
 slug: relaisserver
 name: FehlerFuchs Relaisserver (Dienst – Relais und Push)
-stand: "2026-12-08"
+stand: "2026-12-10"
 geprueft_von: Relaisserver
 fassung: "Stand 23.10.2026 – relay-orgafuchs-ofsp1, relay-fcm 0.4, ntfy v2.28.0, relay-admin, relay-sicht-signer, Caddy 2. Das Rückfall-Relay relay-orgafuchs ist am 23.10.2026 abgebaut; relay-dateiwaechter (Relais der beendeten Anwendung DateiWächter) ist am 23.10.2026 stillgelegt (Container gestoppt, nicht gelöscht, nicht mehr über den Reverse-Proxy erreichbar)"
 
@@ -81,7 +81,7 @@ loeschung: >-
   bestehen nur während der Übertragung. Der Epochen-Fence des Gruppen-Sync ist
   bewusst unbefristet: Sein Eintrag je Gruppenlinie wird nie gelöscht, weil er
   verhindert, dass eine fremde Stelle eine Gruppe übernimmt; er enthält nur
-  Kennung, Zahlen, öffentliche Schlüssel und einen Zeitpunkt und lässt sich
+  Kennung, Zahlen, öffentliche Schlüssel, einen Prüfwert und einen Zeitpunkt und lässt sich
   nicht einzeln löschen. Die Monatskopien seiner Sicherung werden ebenfalls
   nicht rotiert. Push-Meldungen verfallen nach spätestens zwölf Stunden,
   Zugriffsprotokolle werden nach Größe durch Rotation überschrieben. Die
@@ -100,7 +100,7 @@ besonderheiten: >-
   pseudonyme Bestände: die FCM-Token-Registry für die Weckfunktion
   (Gerätekennung, FCM-Token, Prüfwert der Gruppenkennung, Plattform, Kennung des Geräteschlüssels, Zeitstempel; höchstens 90 Tage ohne Erneuerung)
   und der Epochen-Fence des Gruppen-Sync (Kennung, Epoche, öffentliche
-  Schlüssel, Zeitpunkt). Auch die FCM-Weckung selbst ist content-blind: an
+  Schlüssel, Prüfwert, Zeitpunkt). Auch die FCM-Weckung selbst ist content-blind: An
   Google geht nur der Anstoß zu synchronisieren, kein Inhalt. Push (ntfy) läuft
   über eine selbst betriebene Instanz. Der Verwaltungszugang für die interne
   Serverübersicht liefert ausschließlich aggregierte Zahlen ohne Personenbezug.

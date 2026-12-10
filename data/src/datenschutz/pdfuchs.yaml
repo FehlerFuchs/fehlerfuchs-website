@@ -144,7 +144,10 @@ loeschung: >-
   Deinstallieren ebenfalls erhalten; Einträge, die älter als sieben Tage sind,
   löscht PDFuchs selbst, der Rest lässt sich jederzeit von Hand löschen.
   Ebenso bleiben die Ordner %APPDATA%\PDFuchs\stempel und
-  %APPDATA%\PDFuchs\sticker mit den eigenen Stempeln und Stickern erhalten.
+  %APPDATA%\PDFuchs\sticker mit den eigenen Stempeln und Stickern,
+  %APPDATA%\PDFuchs\signatur mit dem Bild der Unterschrift und
+  %APPDATA%\PDFuchs\berichte mit den Systemberichten erhalten; sie können von
+  Hand gelöscht werden.
 
 besonderheiten: >-
   PDFuchs verarbeitet Dokumente vollständig auf dem eigenen Rechner. Die

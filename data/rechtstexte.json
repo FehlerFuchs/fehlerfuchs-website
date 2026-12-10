@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-11-29T17:13:28+01:00",
+  "generiert": "2026-12-10T19:06:42+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "rechtstexte": [
     {
@@ -393,7 +393,7 @@
       "slug": "appinsight",
       "produktname": "AppInsight",
       "variante": "nutzungsbedingungen",
-      "stand": "04.11.2026",
+      "stand": "10.12.2026",
       "vollstaendig": true,
       "ausstehend": [],
       "felder": {
@@ -405,7 +405,7 @@
       "slug": "checkin-vita",
       "produktname": "CheckInVita",
       "variante": "nutzungsbedingungen",
-      "stand": "23.11.2026",
+      "stand": "10.12.2026",
       "vollstaendig": true,
       "ausstehend": [],
       "felder": {
@@ -418,7 +418,7 @@
       "slug": "orgafuchs",
       "produktname": "OrgaFuchs",
       "variante": "nutzungsbedingungen",
-      "stand": "04.11.2026",
+      "stand": "10.12.2026",
       "vollstaendig": true,
       "ausstehend": [],
       "felder": {
@@ -430,7 +430,7 @@
       "slug": "pdfuchsreader",
       "produktname": "PDFuchs Reader",
       "variante": "nutzungsbedingungen",
-      "stand": "04.11.2026",
+      "stand": "10.12.2026",
       "vollstaendig": true,
       "ausstehend": [],
       "felder": {
