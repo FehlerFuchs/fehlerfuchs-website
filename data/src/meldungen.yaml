@@ -29,6 +29,23 @@
 
 meldungen:
 
+  # SnapFuchs 1.2.5 (versionCode 14). Play-Store-App: kein Release im Modell. Live seit 10.12.2026 15:59
+  # (Console), P5-Meldung [FF_13] 16:05 (#13403); Store-Seite von [FF_10] am 10.12.2026 16:1x gelesen, „Neuerungen“
+  # wörtlich gleich. Baufreigabe [FF_00] als Vertreter (Wort Matthias 10.12.2026 15:30:51, #13393). Text aus den
+  # sechs Punkten nach „Neu in 1.2.5“, für Besucher geschrieben, nichts erfunden (P8). KEINE Buildnummer.
+  - id: snapfuchs-1-2-5
+    typ: update
+    produkt: snapfuchs
+    datum: "2026-12-10"
+    titel: "SnapFuchs 1.2.5: Stapelscan nimmt wieder von selbst auf"
+    text: >-
+      SnapFuchs 1.2.5 ist im Play Store. Beim Stapelscan nimmt die Kamera nach dem Seitenwechsel wieder von
+      selbst auf. Nimm das Blatt dazu etwa eine Sekunde weg. Bei A4, A5, A6 und Letter löst sie erst aus, wenn
+      das Blatt im Rahmen liegt. Die Kamera bleibt nicht mehr beim Ladekreis stehen, und ein Schatten quer über
+      dem Blatt führt seltener zu einem grünen Rahmen um nur das helle Stück. Bleibt ein dunkles Foto ohne Text,
+      liest die Texterkennung es ein zweites Mal. Bei einem fertigen Scan aus der Galerie schlägt SnapFuchs
+      jetzt das ganze Bild vor.
+
   # OrgaFuchs 1.14.1, Windows: veröffentlicht 09.12.2026 06:31 (P5 von [FF_16] 06:33). Android 1.14.0 steht in der
   # Meldung davor (orgafuchs-1-14-0, unverändert). An den releases-Eintrag gebunden. Text aus „Was ist neu“ der
   # Release-Seite, für Besucher (Regel 12), nichts erfunden (P8). KEINE Buildnummer.

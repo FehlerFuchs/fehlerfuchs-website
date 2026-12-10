@@ -1,8 +1,20 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-09T06:34:29+01:00",
+  "generiert": "2026-12-10T16:18:10+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
+    {
+      "id": "snapfuchs-1-2-5",
+      "typ": "update",
+      "produkt": "snapfuchs",
+      "datum": "2026-12-10",
+      "titel": "SnapFuchs 1.2.5: Stapelscan nimmt wieder von selbst auf",
+      "text": "SnapFuchs 1.2.5 ist im Play Store. Beim Stapelscan nimmt die Kamera nach dem Seitenwechsel wieder von selbst auf. Nimm das Blatt dazu etwa eine Sekunde weg. Bei A4, A5, A6 und Letter löst sie erst aus, wenn das Blatt im Rahmen liegt. Die Kamera bleibt nicht mehr beim Ladekreis stehen, und ein Schatten quer über dem Blatt führt seltener zu einem grünen Rahmen um nur das helle Stück. Bleibt ein dunkles Foto ohne Text, liest die Texterkennung es ein zweites Mal. Bei einem fertigen Scan aus der Galerie schlägt SnapFuchs jetzt das ganze Bild vor.",
+      "datumQuelle": "eigene Angabe",
+      "wege": {
+        "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.snapfuchs"
+      }
+    },
     {
       "id": "orgafuchs-1-14-1",
       "typ": "update",
