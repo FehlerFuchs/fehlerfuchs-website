@@ -2,7 +2,7 @@ slug: checkin-vita
 name: CheckInVita
 stand: "2026-11-22"
 geprueft_von: 23_CheckInVita
-fassung: "Ausgeliefert: Android 1.0.2 (versionCode 6) bei Google Play seit 17.11.2026 (erste öffentliche Fassung 1.0.0 seit 11.10.2026, 05:22). Fassung 1.1.0 (versionCode 7) ist zur Einreichung vorbereitet und noch nicht ausgeliefert; der Text unten gilt ab Version 1.1.0. Windows wird nicht ausgeliefert."
+fassung: "Ausgeliefert: Android 1.1.0 (versionCode 7) bei Google Play seit 23.11.2026, 04:31. Vorher 1.0.2 (versionCode 6) seit 17.11.2026 (erste öffentliche Fassung 1.0.0 seit 11.10.2026, 05:22). Der Text unten gilt ab Version 1.1.0. Windows wird nicht ausgeliefert."
 
 # Ohne aktives Zutun des Nutzers verlässt kein Datum das Gerät.
 # Das Support-Formular sendet auf Wunsch an license.fehlerfuchs.eu; deshalb false

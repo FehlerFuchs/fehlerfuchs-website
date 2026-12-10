@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-10T19:06:42+01:00",
+  "generiert": "2026-12-10T19:17:06+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "steckbriefe": [
     {
@@ -214,7 +214,7 @@
       "name": "CheckInVita",
       "stand": "2026-11-22",
       "geprueft_von": "23_CheckInVita",
-      "fassung": "Ausgeliefert: Android 1.0.2 (versionCode 6) bei Google Play seit 17.11.2026 (erste öffentliche Fassung 1.0.0 seit 11.10.2026, 05:22). Fassung 1.1.0 (versionCode 7) ist zur Einreichung vorbereitet und noch nicht ausgeliefert; der Text unten gilt ab Version 1.1.0. Windows wird nicht ausgeliefert.",
+      "fassung": "Ausgeliefert: Android 1.1.0 (versionCode 7) bei Google Play seit 23.11.2026, 04:31. Vorher 1.0.2 (versionCode 6) seit 17.11.2026 (erste öffentliche Fassung 1.0.0 seit 11.10.2026, 05:22). Der Text unten gilt ab Version 1.1.0. Windows wird nicht ausgeliefert.",
       "lokal_only": false,
       "auf_dem_geraet": [
         {
