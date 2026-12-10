@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-10T18:46:46+01:00",
+  "generiert": "2026-12-10T20:33:20+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "produkte": [
     {
@@ -1102,7 +1102,7 @@
           "sha256": "1bb6026b091ca58ad3224c4ab7e412f840b9015aea283f47a8ccc7d79c280002",
           "signed": true,
           "ohne_meldung": "Update-Dateien, Release-Eintrag und Produktseite auf Baufreigabe FF_00 10.12.2026; eine Aktuelles-Meldung ist nicht beauftragt.",
-          "notes": "Neu in GewerbePro 1.1.6.2\n- Ausgestellte Rechnungen sind geschützt. Zum Korrigieren stornierst du sie: GewerbePro erzeugt eine Stornorechnung mit eigener Nummer. Keine Nummer wird zweimal vergeben.\n- Umsatzsteuer auf neuen Belegen. Bei Regelbesteuerung zeigen Rechnungen, Angebote und Gutschriften Netto, Steuer je Satz und Brutto. Frühere Belege bleiben, wie sie sind.\n- Neu: EÜR als PDF und Termine als Kalenderdatei (ICS).\n- E-Rechnung: Die ZUGFeRD-Datei ist ein gültiges PDF/A-3.\n- Sicherung: Fährt Windows bei offenem Programm herunter, holt der nächste Start die Sicherung nach. Das Wiederherstellungs-Blatt lässt sich beim Zurückspielen einlesen.\n- Aktivierung und Update-Prüfung gehen auch auf frisch eingerichtetem Windows.\n- Viele Korrekturen bei Zahlungen, Mahnungen, E-Mail, Handy-Abgleich und Lizenz.\n\nHinweise: Free und Pro entsprechen jetzt der Webseite, der „Bericht zur Steuer“ gehört zu Pro. Hast du früher Rechnungen gelöscht, kann eine Lücke in den Nummern entstehen. Das ist gewollt."
+          "notes": "Neu in GewerbePro 1.1.6.2\n- Ausgestellte Rechnungen sind geschützt. Zum Korrigieren stornierst du sie: GewerbePro erzeugt eine Stornorechnung mit eigener Nummer. Keine Nummer wird zweimal vergeben.\n- Umsatzsteuer auf neuen Belegen. Bei Regelbesteuerung zeigen Rechnungen, Angebote und Gutschriften Netto, Steuer je Satz und Brutto. Frühere Belege bleiben, wie sie sind.\n- Neu: EÜR als PDF und Termine als Kalenderdatei (ICS).\n- E-Rechnung: Die ZUGFeRD-Datei ist ein gültiges PDF/A-3.\n- Sicherung: Fährt Windows bei offenem Programm herunter, holt der nächste Start die Sicherung nach. Das Wiederherstellungs-Blatt lässt sich beim Zurückspielen einlesen.\n- Aktivierung und Update-Prüfung gehen auch auf frisch eingerichtetem Windows.\n- Viele Korrekturen bei Zahlungen, Mahnungen, E-Mail, Handy-Abgleich und Lizenz.\n\nHinweise: FehlerFuchs Gewerbe und GewerbePro entsprechen jetzt der Webseite, der „Bericht zur Steuer“ gehört zu Pro. Hast du früher Rechnungen gelöscht, kann eine Lücke in den Nummern entstehen. Das ist gewollt."
         },
         {
           "version": "1.1.6",

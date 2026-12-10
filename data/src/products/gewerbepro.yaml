@@ -112,7 +112,7 @@ releases:
       - Aktivierung und Update-Prüfung gehen auch auf frisch eingerichtetem Windows.
       - Viele Korrekturen bei Zahlungen, Mahnungen, E-Mail, Handy-Abgleich und Lizenz.
 
-      Hinweise: Free und Pro entsprechen jetzt der Webseite, der „Bericht zur Steuer“ gehört zu Pro. Hast du früher Rechnungen gelöscht, kann eine Lücke in den Nummern entstehen. Das ist gewollt.
+      Hinweise: FehlerFuchs Gewerbe und GewerbePro entsprechen jetzt der Webseite, der „Bericht zur Steuer“ gehört zu Pro. Hast du früher Rechnungen gelöscht, kann eine Lücke in den Nummern entstehen. Das ist gewollt.
   # 1.1.6 (22.11.2026, App 1.1.6+17, Build 17): Meldung [FF_16] Code Signing (ERGEBNIS 16:59:19, Release gewerbepro-v1.1.6
   # veröffentlicht 16:58:10 auf „push gewerbepro“ von Matthias 16:56:21, Freigabe [FF_00] 16:54:30). AUFTRAG [FF_00] 22.11.2026 17:06
   # nennt latest.json, versions.json und Produktseite ausdrücklich (Wort Matthias „A: Text passt, freigeben“). Von [FF_10] am öffentlichen

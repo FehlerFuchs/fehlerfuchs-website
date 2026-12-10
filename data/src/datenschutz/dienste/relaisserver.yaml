@@ -101,7 +101,7 @@ besonderheiten: >-
   (Gerätekennung, FCM-Token, Prüfwert der Gruppenkennung, Plattform, Kennung des Geräteschlüssels, Zeitstempel; höchstens 90 Tage ohne Erneuerung)
   und der Epochen-Fence des Gruppen-Sync (Kennung, Epoche, öffentliche
   Schlüssel, Prüfwert, Zeitpunkt). Auch die FCM-Weckung selbst ist content-blind: An
-  Google geht nur der Anstoß zu synchronisieren, kein Inhalt. Push (ntfy) läuft
+  Google geht nur der Anstoß, zu synchronisieren, kein Inhalt. Push (ntfy) läuft
   über eine selbst betriebene Instanz. Der Verwaltungszugang für die interne
   Serverübersicht liefert ausschließlich aggregierte Zahlen ohne Personenbezug.
   Die Zugriffsprotokolle enthalten seit dem 31.08.2026 keine Query-Parameter
