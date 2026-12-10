@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "products": [
     {
       "slug": "gewerbepro",
       "name": "FehlerFuchs GewerbePro",
-      "version": "1.1.6",
-      "date": "2026-11-22",
+      "version": "1.1.6.2",
+      "date": "2026-12-10",
       "channel": "stable",
       "os": "windows",
-      "url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/gewerbepro-v1.1.6/FehlerFuchs_GewerbePro_Setup_1.1.6.exe",
-      "filename": "FehlerFuchs_GewerbePro_Setup_1.1.6.exe",
-      "sizeLabel": "110,8 MB",
-      "sha256": "bd377d88473cc39c494dbe2ad223512f9788b58bb976007d30840d93e79d3568",
+      "url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/gewerbepro-v1.1.6.2/FehlerFuchs_GewerbePro_Setup_1.1.6.2.exe",
+      "filename": "FehlerFuchs_GewerbePro_Setup_1.1.6.2.exe",
+      "sizeLabel": "111,6 MB",
+      "sha256": "1bb6026b091ca58ad3224c4ab7e412f840b9015aea283f47a8ccc7d79c280002",
       "signed": true,
       "page": "https://fehlerfuchs.eu/produkte/gewerbepro/",
-      "notes": "Neu in GewerbePro 1.1.6\n- Sicherung zurückspielen: klarere Meldungen. Gibst du ein falsches Passwort ein, sagt GewerbePro jetzt „Das Passwort stimmt nicht“ und nicht mehr etwas zum Wiederherstellungs-Schlüssel. Bei einem falschen Schlüssel sagt es das ebenfalls klar.\n- Nichts bleibt zurück. Misslingt das Zurückspielen, bleibt dein Datenordner unverändert. Eine spätere, richtige Sicherung lässt sich danach wie gewohnt zurückspielen.\n- Rückfrage vor dem Ersetzen. Beim Speichern einer verschlüsselten Sicherung fragt GewerbePro nach, bevor es eine vorhandene Datei mit demselben Namen ersetzt, auch wenn du den Namen ohne Endung getippt hast.\n- Fehlermeldungen bleiben stehen. Meldungen zu Sicherungen bleiben unten sichtbar, bis du sie schließt oder eine neue Meldung kommt.\n- Kundenliste. Kann GewerbePro die Kunden nicht lesen, steht jetzt eine Meldung da und nicht mehr „Noch keine Kunden“.\n\nHinweis: Deine Daten bleiben erhalten; es sind keine neuen Datenfelder nötig.",
+      "notes": "Neu in GewerbePro 1.1.6.2\n- Ausgestellte Rechnungen sind geschützt. Zum Korrigieren stornierst du sie: GewerbePro erzeugt eine Stornorechnung mit eigener Nummer. Keine Nummer wird zweimal vergeben.\n- Umsatzsteuer auf neuen Belegen. Bei Regelbesteuerung zeigen Rechnungen, Angebote und Gutschriften Netto, Steuer je Satz und Brutto. Frühere Belege bleiben, wie sie sind.\n- Neu: EÜR als PDF und Termine als Kalenderdatei (ICS).\n- E-Rechnung: Die ZUGFeRD-Datei ist ein gültiges PDF/A-3.\n- Sicherung: Fährt Windows bei offenem Programm herunter, holt der nächste Start die Sicherung nach. Das Wiederherstellungs-Blatt lässt sich beim Zurückspielen einlesen.\n- Aktivierung und Update-Prüfung gehen auch auf frisch eingerichtetem Windows.\n- Viele Korrekturen bei Zahlungen, Mahnungen, E-Mail, Handy-Abgleich und Lizenz.\n\nHinweise: Free und Pro entsprechen jetzt der Webseite, der „Bericht zur Steuer“ gehört zu Pro. Hast du früher Rechnungen gelöscht, kann eine Lücke in den Nummern entstehen. Das ist gewollt.",
       "windowsDisplayNames": [
         "FehlerFuchs GewerbePro",
         "FehlerFuchs Gewerbe"

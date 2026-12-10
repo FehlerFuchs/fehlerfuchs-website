@@ -452,7 +452,8 @@
         "properties": {
           "version": {
             "type": "string",
-            "pattern": "^\\d+\\.\\d+\\.\\d+$"
+            "pattern": "^\\d+\\.\\d+\\.\\d+(\\.\\d+)?$",
+            "description": "Drei Teile; ein vierter nur bei Korrekturfassungen wie GewerbePro 1.1.6.2 (10.12.2026). Engine, Installer und Up2Date vergleichen stückweise als Zahlen."
           },
           "date": {
             "type": "string",

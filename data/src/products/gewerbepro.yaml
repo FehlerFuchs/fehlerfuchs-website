@@ -83,6 +83,36 @@ editions:
     price: { model: offen }
 
 releases:
+  # 1.1.6.2 (10.12.2026, pubspec 1.1.6+19, Quell-Commit d2d95c4, VERSION 1.1.6.2): P5 [FF_16] (ERGEBNIS 18:23:31, #13448), veröffentlicht
+  # 18:18:31 auf „push GewerbePro“ von Matthias 18:12:40 im Chat von [FF_16]. 1.1.6.1 wurde nie veröffentlicht. Baufreigabe [FF_00] als
+  # Vertreter 18:24 (Manifeste, Release-Eintrag, Produktseite). Von [FF_10] bei GitHub nachgemessen 18:4x: kein Entwurf, keine Vorabversion,
+  # ein Asset 117.014.648 B, GitHub-Digest sha256:1bb6026b…0002 = Angabe [FF_16]. Vierteilige Version: Engine (_ver_tuple), Installer
+  # (AppVersion aus VERSION) und Schema (seit 10.12.2026) vergleichen stückweise. notes: Release-Text wörtlich, ohne Fettdruck-Zeichen.
+  # Keine Aktuelles-Meldung (nicht beauftragt, wie bei 1.1.6). Companion-Mindestfassung unverändert 1.0.1.
+  - version: "1.1.6.2"
+    date: "2026-12-10"
+    channel: stable
+    os: windows
+    url: https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/gewerbepro-v1.1.6.2/FehlerFuchs_GewerbePro_Setup_1.1.6.2.exe
+    filename: FehlerFuchs_GewerbePro_Setup_1.1.6.2.exe
+    size:
+      bytes: 117014648
+      label: "111,6 MB"
+      source: GitHub-Release-Asset
+    sha256: "1bb6026b091ca58ad3224c4ab7e412f840b9015aea283f47a8ccc7d79c280002"
+    signed: true
+    ohne_meldung: "Update-Dateien, Release-Eintrag und Produktseite auf Baufreigabe FF_00 10.12.2026; eine Aktuelles-Meldung ist nicht beauftragt."
+    notes: |-
+      Neu in GewerbePro 1.1.6.2
+      - Ausgestellte Rechnungen sind geschützt. Zum Korrigieren stornierst du sie: GewerbePro erzeugt eine Stornorechnung mit eigener Nummer. Keine Nummer wird zweimal vergeben.
+      - Umsatzsteuer auf neuen Belegen. Bei Regelbesteuerung zeigen Rechnungen, Angebote und Gutschriften Netto, Steuer je Satz und Brutto. Frühere Belege bleiben, wie sie sind.
+      - Neu: EÜR als PDF und Termine als Kalenderdatei (ICS).
+      - E-Rechnung: Die ZUGFeRD-Datei ist ein gültiges PDF/A-3.
+      - Sicherung: Fährt Windows bei offenem Programm herunter, holt der nächste Start die Sicherung nach. Das Wiederherstellungs-Blatt lässt sich beim Zurückspielen einlesen.
+      - Aktivierung und Update-Prüfung gehen auch auf frisch eingerichtetem Windows.
+      - Viele Korrekturen bei Zahlungen, Mahnungen, E-Mail, Handy-Abgleich und Lizenz.
+
+      Hinweise: Free und Pro entsprechen jetzt der Webseite, der „Bericht zur Steuer“ gehört zu Pro. Hast du früher Rechnungen gelöscht, kann eine Lücke in den Nummern entstehen. Das ist gewollt.
   # 1.1.6 (22.11.2026, App 1.1.6+17, Build 17): Meldung [FF_16] Code Signing (ERGEBNIS 16:59:19, Release gewerbepro-v1.1.6
   # veröffentlicht 16:58:10 auf „push gewerbepro“ von Matthias 16:56:21, Freigabe [FF_00] 16:54:30). AUFTRAG [FF_00] 22.11.2026 17:06
   # nennt latest.json, versions.json und Produktseite ausdrücklich (Wort Matthias „A: Text passt, freigeben“). Von [FF_10] am öffentlichen
