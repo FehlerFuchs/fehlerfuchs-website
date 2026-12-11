@@ -1,8 +1,20 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-11T13:26:47+01:00",
+  "generiert": "2026-12-11T17:12:26+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
+    {
+      "id": "orgafuchs-1-14-2-android",
+      "typ": "update",
+      "produkt": "orgafuchs",
+      "datum": "2026-12-11",
+      "titel": "OrgaFuchs 1.14.2 für Android: gut lesbare Dienstkacheln und mehr Korrekturen",
+      "text": "OrgaFuchs 1.14.2 ist im Play Store und bringt Korrekturen. Die Schrift auf Dienstkacheln mit eigener Farbe passt sich der Kachel an und bleibt gut lesbar, auch im Ausdruck. Im Farbkreis markiert das Farbcode-Feld beim Auswählen den ganzen Code, ein neuer Code ersetzt ihn. Ein Dienst ohne Uhrzeit heißt nicht mehr „ganztägig“. Nach einer Neuinstallation erscheint kein Hinweis „Die App wurde aktualisiert“ mehr, und scheitert das Verbinden mit dem Familienplan, bleibt dein Gerät ein Einzelgerät.",
+      "datumQuelle": "eigene Angabe",
+      "wege": {
+        "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.orgafuchs"
+      }
+    },
     {
       "id": "orgafuchs-1-14-2",
       "typ": "update",
