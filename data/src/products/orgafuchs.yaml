@@ -129,7 +129,7 @@ releases:
       source: GitHub-Release-Asset
     sha256: "5b657f03df6d2d1232921427dde392cfaaf9adf987fe095d422cfdb421209388"
     signed: true
-    ohne_meldung: "Update-Dateien, Release-Eintrag und Produktseite auf Baufreigabe FF_00 11.12.2026; eine Aktuelles-Meldung ist nicht beauftragt."
+    # ohne_meldung entfernt 11.12.2026: Meldung orgafuchs-1-14-2 auf Baufreigabe [FF_00] 13:25 (#13584).
     notes: |-
       OrgaFuchs 1.14.2 für Windows
       - Korrektur: Die Schrift auf einer Dienstkachel mit eigener Farbe passt sich der Kachel an und bleibt gut lesbar, auch im Ausdruck.

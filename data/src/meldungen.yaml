@@ -46,6 +46,23 @@ meldungen:
       liest die Texterkennung es ein zweites Mal. Bei einem fertigen Scan aus der Galerie schlägt SnapFuchs
       jetzt das ganze Bild vor.
 
+  # OrgaFuchs 1.14.2, Windows: veröffentlicht 11.12.2026 05:53 (P5 von [FF_16] 05:54, #13557). Baufreigabe [FF_00]
+  # 11.12.2026 13:25 (#13584) nach Befund [FF_00-5] (fehlender Eintrag auf der Startseite). An den releases-Eintrag
+  # gebunden. Text nur aus den Release-Notes von [FF_16], für Besucher (Regel 12), nichts erfunden (P8). Android nicht
+  # genannt (Wort [FF_00]). KEINE Buildnummer.
+  - id: orgafuchs-1-14-2
+    typ: update
+    produkt: orgafuchs
+    version: "1.14.2"
+    titel: "OrgaFuchs 1.14.2 für Windows: gut lesbare Dienstkacheln und mehr Korrekturen"
+    text: >-
+      OrgaFuchs 1.14.2 ist für Windows da und bringt Korrekturen. Die Schrift auf einer Dienstkachel mit eigener
+      Farbe passt sich der Kachel an und bleibt gut lesbar, auch im Ausdruck. Im Farbkreis markiert das
+      Farbcode-Feld beim Auswählen den ganzen Code, ein neuer Code ersetzt ihn. Ein Dienst ohne Uhrzeit heißt in
+      der Dienstliste nicht mehr „ganztägig“. Scheitert das Verbinden mit dem Familienplan, bleibt dein Gerät ein
+      Einzelgerät und wird nicht zum Hauptgerät. Nach einer Neuinstallation erscheint kein Hinweis „Die App wurde
+      aktualisiert“ mehr, und beim Deinstallieren beendet sich ein noch laufendes OrgaFuchs selbst.
+
   # OrgaFuchs 1.14.1, Windows: veröffentlicht 09.12.2026 06:31 (P5 von [FF_16] 06:33). Android 1.14.0 steht in der
   # Meldung davor (orgafuchs-1-14-0, unverändert). An den releases-Eintrag gebunden. Text aus „Was ist neu“ der
   # Release-Seite, für Besucher (Regel 12), nichts erfunden (P8). KEINE Buildnummer.

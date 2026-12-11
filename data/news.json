@@ -1,8 +1,22 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-10T16:18:10+01:00",
+  "generiert": "2026-12-11T13:26:47+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
+    {
+      "id": "orgafuchs-1-14-2",
+      "typ": "update",
+      "produkt": "orgafuchs",
+      "version": "1.14.2",
+      "titel": "OrgaFuchs 1.14.2 für Windows: gut lesbare Dienstkacheln und mehr Korrekturen",
+      "text": "OrgaFuchs 1.14.2 ist für Windows da und bringt Korrekturen. Die Schrift auf einer Dienstkachel mit eigener Farbe passt sich der Kachel an und bleibt gut lesbar, auch im Ausdruck. Im Farbkreis markiert das Farbcode-Feld beim Auswählen den ganzen Code, ein neuer Code ersetzt ihn. Ein Dienst ohne Uhrzeit heißt in der Dienstliste nicht mehr „ganztägig“. Scheitert das Verbinden mit dem Familienplan, bleibt dein Gerät ein Einzelgerät und wird nicht zum Hauptgerät. Nach einer Neuinstallation erscheint kein Hinweis „Die App wurde aktualisiert“ mehr, und beim Deinstallieren beendet sich ein noch laufendes OrgaFuchs selbst.",
+      "datum": "2026-12-11",
+      "datumQuelle": "Release 1.14.2",
+      "wege": {
+        "download": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.14.2/FehlerFuchs_OrgaFuchs_Setup_1.14.2.exe",
+        "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.orgafuchs"
+      }
+    },
     {
       "id": "snapfuchs-1-2-5",
       "typ": "update",
