@@ -112,6 +112,33 @@ editions:
 # (ältere Releases bleiben im Downloads-Repo). sha256/Bytes gegen das GitHub-Asset
 # gegengeprüft (gh: 17.548.488 B, sha256 a068bfbe…d76b).
 releases:
+  # 1.14.2 (11.12.2026): Meldung [FF_16] Code Signing P5 (05:54, veröffentlicht auf „push OrgaFuchs“ von Matthias im
+  # Chat von [FF_16] 05:52:36, Release 05:53:37, zweistufig signiert, #13557). Baufreigabe [FF_00] 11.12.2026 05:56.
+  # Von [FF_10] gegen GitHub geprüft (gh release view orgafuchs-v1.14.2: kein Entwurf, keine Vorabversion, ein Asset
+  # 18.222.152 B, sha256 5b657f03…9388 – stimmen mit der Meldung überein). notes wörtlich aus der Release-Seite, nichts
+  # erfunden (P8). Android bleibt beim bisherigen Stand (Wort [FF_00]).
+  - version: "1.14.2"
+    date: "2026-12-11"
+    channel: stable
+    os: windows
+    url: https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.14.2/FehlerFuchs_OrgaFuchs_Setup_1.14.2.exe
+    filename: FehlerFuchs_OrgaFuchs_Setup_1.14.2.exe
+    size:
+      bytes: 18222152
+      label: "17,4 MB"
+      source: GitHub-Release-Asset
+    sha256: "5b657f03df6d2d1232921427dde392cfaaf9adf987fe095d422cfdb421209388"
+    signed: true
+    ohne_meldung: "Update-Dateien, Release-Eintrag und Produktseite auf Baufreigabe FF_00 11.12.2026; eine Aktuelles-Meldung ist nicht beauftragt."
+    notes: |-
+      OrgaFuchs 1.14.2 für Windows
+      - Korrektur: Die Schrift auf einer Dienstkachel mit eigener Farbe passt sich der Kachel an und bleibt gut lesbar, auch im Ausdruck.
+      - Korrektur: Im Farbkreis markiert das Farbcode-Feld beim Auswählen den ganzen Code, ein neuer Code ersetzt ihn.
+      - Korrektur: Ein Dienst ohne Uhrzeit heißt in der Dienstliste nicht mehr „ganztägig“, und es heißt „1 Dienst“ statt „1 Dienste“.
+      - Korrektur: Nach einer Neuinstallation erscheint kein Hinweis „Die App wurde aktualisiert“ mehr.
+      - Korrektur: Scheitert das Verbinden mit dem Familienplan, bleibt dein Gerät ein Einzelgerät und wird nicht zum Hauptgerät.
+      - Korrektur: Der Installer zeigt in den Dateieigenschaften die richtige Version.
+      - Korrektur: Beim Deinstallieren beendet sich ein noch laufendes OrgaFuchs selbst.
   # 1.14.1 (09.12.2026): Meldung [FF_16] Code Signing P5 (06:33, veröffentlicht auf Matthias' „A: Ja, hochladen“ im
   # Chat von [FF_16] zwischen 06:29 und 06:31, Release 06:31, zweistufig signiert). 1.14.0 gab es für Windows nie.
   # Von [FF_10] gegen GitHub geprüft (gh release view orgafuchs-v1.14.1: kein Entwurf, keine Vorabversion, ein Asset

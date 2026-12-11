@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-10T20:33:20+01:00",
+  "generiert": "2026-12-11T05:56:47+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "produkte": [
     {
@@ -3114,6 +3114,23 @@
         }
       ],
       "releases": [
+        {
+          "version": "1.14.2",
+          "date": "2026-12-11",
+          "channel": "stable",
+          "os": "windows",
+          "url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.14.2/FehlerFuchs_OrgaFuchs_Setup_1.14.2.exe",
+          "filename": "FehlerFuchs_OrgaFuchs_Setup_1.14.2.exe",
+          "size": {
+            "bytes": 18222152,
+            "label": "17,4 MB",
+            "source": "GitHub-Release-Asset"
+          },
+          "sha256": "5b657f03df6d2d1232921427dde392cfaaf9adf987fe095d422cfdb421209388",
+          "signed": true,
+          "ohne_meldung": "Update-Dateien, Release-Eintrag und Produktseite auf Baufreigabe FF_00 11.12.2026; eine Aktuelles-Meldung ist nicht beauftragt.",
+          "notes": "OrgaFuchs 1.14.2 für Windows\n- Korrektur: Die Schrift auf einer Dienstkachel mit eigener Farbe passt sich der Kachel an und bleibt gut lesbar, auch im Ausdruck.\n- Korrektur: Im Farbkreis markiert das Farbcode-Feld beim Auswählen den ganzen Code, ein neuer Code ersetzt ihn.\n- Korrektur: Ein Dienst ohne Uhrzeit heißt in der Dienstliste nicht mehr „ganztägig“, und es heißt „1 Dienst“ statt „1 Dienste“.\n- Korrektur: Nach einer Neuinstallation erscheint kein Hinweis „Die App wurde aktualisiert“ mehr.\n- Korrektur: Scheitert das Verbinden mit dem Familienplan, bleibt dein Gerät ein Einzelgerät und wird nicht zum Hauptgerät.\n- Korrektur: Der Installer zeigt in den Dateieigenschaften die richtige Version.\n- Korrektur: Beim Deinstallieren beendet sich ein noch laufendes OrgaFuchs selbst."
+        },
         {
           "version": "1.14.1",
           "date": "2026-12-09",

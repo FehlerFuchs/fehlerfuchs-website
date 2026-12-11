@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "products": [
     {
       "slug": "gewerbepro",
@@ -57,17 +57,17 @@
     {
       "slug": "orgafuchs",
       "name": "FehlerFuchs OrgaFuchs",
-      "version": "1.14.1",
-      "date": "2026-12-09",
+      "version": "1.14.2",
+      "date": "2026-12-11",
       "channel": "stable",
       "os": "windows",
-      "url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.14.1/FehlerFuchs_OrgaFuchs_Setup_1.14.1.exe",
-      "filename": "FehlerFuchs_OrgaFuchs_Setup_1.14.1.exe",
+      "url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.14.2/FehlerFuchs_OrgaFuchs_Setup_1.14.2.exe",
+      "filename": "FehlerFuchs_OrgaFuchs_Setup_1.14.2.exe",
       "sizeLabel": "17,4 MB",
-      "sha256": "8051051400a413d05ab7681d919a6d354ec49d4e96a36bd62de3abd2ba5dbfb9",
+      "sha256": "5b657f03df6d2d1232921427dde392cfaaf9adf987fe095d422cfdb421209388",
       "signed": true,
       "page": "https://fehlerfuchs.eu/produkte/orgafuchs/",
-      "notes": "OrgaFuchs 1.14.1 – Viel mehr Farben für deine Dienste\n- Neu: Viel mehr Farben für deine Dienste, für Kachel und Schrift. Über den Farbkreis (Regenbogen-Punkt) wählst du jede beliebige Farbe oder tippst einen Farbcode ein.\n- Korrektur: In der gedruckten Terminübersicht sitzen die Überschriften wieder über ihrem Monat.\n- Korrektur: Auf einem frisch eingerichteten Windows-PC klappen die Suche nach Updates und das Verbinden mit anderen Geräten jetzt sofort.\n- Korrektur: Lässt sich die sichere Verbindung nicht bestätigen, erklärt OrgaFuchs in einem Satz, was du tun kannst.",
+      "notes": "OrgaFuchs 1.14.2 für Windows\n- Korrektur: Die Schrift auf einer Dienstkachel mit eigener Farbe passt sich der Kachel an und bleibt gut lesbar, auch im Ausdruck.\n- Korrektur: Im Farbkreis markiert das Farbcode-Feld beim Auswählen den ganzen Code, ein neuer Code ersetzt ihn.\n- Korrektur: Ein Dienst ohne Uhrzeit heißt in der Dienstliste nicht mehr „ganztägig“, und es heißt „1 Dienst“ statt „1 Dienste“.\n- Korrektur: Nach einer Neuinstallation erscheint kein Hinweis „Die App wurde aktualisiert“ mehr.\n- Korrektur: Scheitert das Verbinden mit dem Familienplan, bleibt dein Gerät ein Einzelgerät und wird nicht zum Hauptgerät.\n- Korrektur: Der Installer zeigt in den Dateieigenschaften die richtige Version.\n- Korrektur: Beim Deinstallieren beendet sich ein noch laufendes OrgaFuchs selbst.",
       "windowsDisplayNames": [
         "OrgaFuchs",
         "FehlerFuchs OrgaFuchs"
