@@ -1,8 +1,21 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-13T10:50:51+01:00",
+  "generiert": "2026-12-13T16:42:37+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
+    {
+      "id": "pdfuchs-1-0-1",
+      "typ": "update",
+      "produkt": "pdfuchs",
+      "version": "1.0.1",
+      "titel": "PDFuchs 1.0.1: Sicherheitsupdate und „Nach Updates suchen“",
+      "text": "PDFuchs 1.0.1 bringt ein Sicherheitsupdate: Eine präparierte PDF-Datei konnte PDFuchs hängen lassen oder sehr viel Arbeitsspeicher belegen; die zuständige Bibliothek ist auf eine Fassung ohne diese bekannten Fehler aktualisiert. Neu ist „Nach Updates suchen“ im Menü Hilfe: Auf deinen Klick fragt PDFuchs bei fehlerfuchs.eu nach der neuesten Fassung. Ohne deinen Klick verbindet sich PDFuchs weiterhin mit nichts. Außerdem nennt der Offline-Status alle Wege, auf denen PDFuchs auf deinen Wunsch eine Verbindung herstellt, und ausgewählte Filterknöpfe sind besser lesbar.",
+      "datum": "2026-12-13",
+      "datumQuelle": "Release 1.0.1",
+      "wege": {
+        "download": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/pdfuchs-v1.0.1/FehlerFuchs_PDFuchs_Setup_1.0.1.exe"
+      }
+    },
     {
       "id": "orgafuchs-1-15-0",
       "typ": "update",

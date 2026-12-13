@@ -42,6 +42,29 @@ editions:
     price: { model: kostenlos }
 
 releases:
+  # 1.0.1 (Build 1.0.1+26): GitHub-Release pdfuchs-v1.0.1 am 13.12.2026 16:39:12 auf „push PDFuchs“ von Matthias (Chat [FF_16]),
+  # P5 [FF_16] 16:41 (#14110), P1 bestanden (#14108). Von [FF_10] gegen GitHub geprüft (gh release view: kein Entwurf, keine
+  # Vorabversion, Latest, ein Asset 483.798.600 B, Digest sha256 99275359…5186 = Meldung). notes: freigegebener Text „Was ist neu“
+  # (Wort Matthias #14097, Zeile „Lesbarer“ berichtigt #14100) wörtlich, ohne Fettschrift; Meldung pdfuchs-1-0-1 (#14102).
+  - version: "1.0.1"
+    date: "2026-12-13"
+    channel: stable
+    os: windows
+    url: https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/pdfuchs-v1.0.1/FehlerFuchs_PDFuchs_Setup_1.0.1.exe
+    filename: FehlerFuchs_PDFuchs_Setup_1.0.1.exe
+    size:
+      bytes: 483798600
+      label: "461 MB"
+      source: GitHub-Release-Asset
+    sha256: "99275359542538deba35eb0570e82c2b123502fd3721a42708d88f8eb7fc5186"
+    signed: true
+    notes: |-
+      PDFuchs 1.0.1
+      - Sicherheitsupdate: Eine präparierte PDF-Datei konnte PDFuchs hängen lassen oder sehr viel Arbeitsspeicher belegen. Die zuständige Bibliothek (pypdf) ist auf eine Fassung ohne diese bekannten Fehler aktualisiert.
+      - Nach Updates suchen: Im Menü Hilfe fragt PDFuchs auf deinen Klick bei fehlerfuchs.eu nach der neuesten Fassung und führt dich bei Bedarf auf die Downloadseite. Ohne deinen Klick verbindet sich PDFuchs weiterhin mit nichts, und es lädt nichts selbst herunter.
+      - Aufgeräumt: Ein nie genutzter Programmteil für eine KI-Formularerkennung ist entfernt; die Formularerkennung arbeitet wie bisher.
+      - Offline-Status nennt jetzt alle Wege, auf denen PDFuchs auf deinen Wunsch eine Verbindung herstellt.
+      - Lesbarer: Ausgewählte Filterknöpfe zeigen ihre Schrift jetzt in Weiß, und die Kopfleiste bleibt beim Rollen ruhig weiß.
   # 1.0.0 (Stand +25), Datei im Tag pdfuchs-v1.0.0 ersetzt 31.10.2026 13:32 (Meldung [FF_16] P5 13:33, Logbuch #8722; Entscheidung
   # Matthias „Tag A“ und „Wortlaut A“ über [FF_00], 13:25: [FF_10] ändert Größe, Prüfsumme und Text). Von [FF_10] nachgemessen
   # (öffentliche URL HTTP 200, Content-Length 483.837.480). notes: freigegebene Kurzfassung des Release-Textes plus die zwei

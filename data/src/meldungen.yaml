@@ -29,6 +29,21 @@
 
 meldungen:
 
+  # PDFuchs 1.0.1, Windows: GitHub-Release 13.12.2026 16:39 (P5 [FF_16] #14110). An den releases-Eintrag gebunden.
+  # Entscheidung [FF_00] Neuigkeit A nach Vollmacht #13890 (#14102), Wortlaut der VORLAGE [FF_10] 13.12.2026; Text nur aus
+  # dem freigegebenen „Was ist neu“ (#14097, #14100), nichts erfunden (P8). KEINE Buildnummer.
+  - id: pdfuchs-1-0-1
+    typ: update
+    produkt: pdfuchs
+    version: "1.0.1"
+    titel: "PDFuchs 1.0.1: Sicherheitsupdate und „Nach Updates suchen“"
+    text: >-
+      PDFuchs 1.0.1 bringt ein Sicherheitsupdate: Eine präparierte PDF-Datei konnte PDFuchs hängen lassen oder sehr viel
+      Arbeitsspeicher belegen; die zuständige Bibliothek ist auf eine Fassung ohne diese bekannten Fehler aktualisiert.
+      Neu ist „Nach Updates suchen“ im Menü Hilfe: Auf deinen Klick fragt PDFuchs bei fehlerfuchs.eu nach der neuesten
+      Fassung. Ohne deinen Klick verbindet sich PDFuchs weiterhin mit nichts. Außerdem nennt der Offline-Status alle Wege,
+      auf denen PDFuchs auf deinen Wunsch eine Verbindung herstellt, und ausgewählte Filterknöpfe sind besser lesbar.
+
   # OrgaFuchs 1.15.0, Windows und Android gemeinsam: Windows veröffentlicht 12.12.2026 18:29 (P5 [FF_16] #13810),
   # Android live 12.12.2026 21:41 (P5 [FF_13] #13909). An den Windows-releases-Eintrag gebunden (gleiches Datum).
   # Entscheidung [FF_00] nach Vollmacht #13890 (Neuigkeit A, Wortlaut der VORLAGE [FF_10] 13.12.2026), Deploy auf
