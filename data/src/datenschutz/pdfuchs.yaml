@@ -2,7 +2,8 @@
 slug: pdfuchs
 name: PDFuchs
 # NACHTRAG 27.10.2026 ([FF_26], Entscheidung Matthias über [FF_00], Logbuch #7987, Webseiten-Sichtung L6): Kurzsatz in besonderheiten auf die drei vom Nutzer ausgelösten Verbindungen erweitert (V1); Sprachstelle in der Ansichtswahl „im Lese- und E-Book-Modus“ (V2).
-stand: "2026-11-06"
+# NACHTRAG 13.12.2026 ([FF_26], FF26-D2, Freigabe [FF_00] M4, KS-2026-12-13-01): stand auf das Datum der letzten Prüfung und Änderung (10.12.2026, #13460) nachgezogen; sonst unverändert.
+stand: "2026-12-10"
 geprueft_von: 26_PDFuchs
 fassung: "1.0.0 (veröffentlicht am 20.10.2026)"
 # 0.2.0: Ergänzungen im Wortlaut freigegeben von Matthias am 15.10.2026, 20:59:23
