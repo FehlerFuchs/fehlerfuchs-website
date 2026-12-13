@@ -112,6 +112,38 @@ editions:
 # (ältere Releases bleiben im Downloads-Repo). sha256/Bytes gegen das GitHub-Asset
 # gegengeprüft (gh: 17.548.488 B, sha256 a068bfbe…d76b).
 releases:
+  # 1.15.0 (12.12.2026, Windows Build 57, Quellstand 63b386f): Meldung [FF_16] Code Signing P5 (18:29:53, #13810), veröffentlicht
+  # auf „push OrgaFuchs“ von Matthias im Chat von [FF_16] (#13803) nach P1 bestanden (#13807), Release 18:29:01, zweistufig
+  # signiert. Freigabe [FF_00] #13800. Von [FF_10] gegen GitHub geprüft (gh release view orgafuchs-v1.15.0: kein Entwurf,
+  # keine Vorabversion, ein Asset 18.279.472 B, sha256 056c28d9…5310 – stimmen mit der Meldung überein). notes wörtlich aus
+  # der Release-Seite, nichts erfunden (P8); gekürzt auf 1.112 Zeichen (Schemagrenze 1200): drei Korrektur-Zeilen (PDF-Fußzeile,
+  # Datenschutzseite Deinstallation, Fenster/Kachel Familienplan) weggelassen, Rest wörtlich – Entscheidung [FF_00] M1 A,
+  # KS-2026-12-13-01. Android bleibt beim bisherigen Stand, bis [FF_13] meldet.
+  - version: "1.15.0"
+    date: "2026-12-12"
+    channel: stable
+    os: windows
+    url: https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.15.0/FehlerFuchs_OrgaFuchs_Setup_1.15.0.exe
+    filename: FehlerFuchs_OrgaFuchs_Setup_1.15.0.exe
+    size:
+      bytes: 18279472
+      label: "17,4 MB"
+      source: GitHub-Release-Asset
+    sha256: "056c28d99d283097689b3ead16ca107672df7cec468c0740580ed7d526d15310"
+    signed: true
+    # ohne_meldung entfernt 13.12.2026: gemeinsame Meldung orgafuchs-1-15-0 (Windows und Android), Entscheidung [FF_00] Neuigkeit A, Wort Matthias #13957.
+    notes: |-
+      OrgaFuchs 1.15.0
+      Neu
+      - Termine und Notizen bekommen ein eigenes Kennzeichen – eine Farbe für das Symbol oder ein Emoji, zum Beispiel 🦷 für den Zahnarzt.
+      - Fixtermin: Wichtige Termine werden bei der Dienstplanung beachtet. Wer an dem Tag einen Dienst einträgt, sieht vorher einen Hinweis; überschneidet sich der Dienst mit dem Termin, kommt eine deutliche Warnung – eintragen geht trotzdem.
+      - Die Marke „Konflikt“ zeigt im Kalender die Tage, an denen ein Dienst einen Fixtermin überschneidet.
+      - Farbwahl in zwei Teilen – Farbkreis und Farben nach Gruppen – für Dienste (Hintergrund und Schrift) und Bereiche.
+      Korrekturen
+      - Termine, Notizen und Dienste stehen auf allen Geräten am richtigen Tag, auch in einer anderen Zeitzone.
+      - „Personen hinzufügen oder ändern“ behält eigene Dienstzeiten und Farben und weiß weiter, wem das Gerät gehört.
+      - Der Kalender zeigt den Namen des Familienplans gleich nach dem Verbinden, ohne Neustart; die Startseite zeigt sofort den richtigen Haushalt.
+      - Im Schnelleintrag ist bei nur einer Person diese gleich ausgewählt; lange Dienstnamen werden nicht mehr mitten im Wort getrennt.
   # 1.14.2 (11.12.2026): Meldung [FF_16] Code Signing P5 (05:54, veröffentlicht auf „push OrgaFuchs“ von Matthias im
   # Chat von [FF_16] 05:52:36, Release 05:53:37, zweistufig signiert, #13557). Baufreigabe [FF_00] 11.12.2026 05:56.
   # Von [FF_10] gegen GitHub geprüft (gh release view orgafuchs-v1.14.2: kein Entwurf, keine Vorabversion, ein Asset

@@ -1,8 +1,22 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-11T17:12:26+01:00",
+  "generiert": "2026-12-13T10:50:51+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
+    {
+      "id": "orgafuchs-1-15-0",
+      "typ": "update",
+      "produkt": "orgafuchs",
+      "version": "1.15.0",
+      "titel": "OrgaFuchs 1.15.0: eigene Kennzeichen, Fixtermine und neue Farbwahl",
+      "text": "OrgaFuchs 1.15.0 ist für Windows und im Play Store für Android da. Termine und Notizen bekommen ein eigenes Kennzeichen, eine Farbe oder ein Emoji. Fixtermine werden bei der Dienstplanung beachtet: Wer an dem Tag einen Dienst einträgt, sieht vorher einen Hinweis, bei Überschneidung eine Warnung; die Marke „Konflikt“ zeigt solche Tage im Kalender. Dazu kommt eine neue Farbwahl für Dienste und Bereiche. Einträge stehen auf allen Geräten am richtigen Tag, auch in anderen Zeitzonen.",
+      "datum": "2026-12-12",
+      "datumQuelle": "Release 1.15.0",
+      "wege": {
+        "download": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.15.0/FehlerFuchs_OrgaFuchs_Setup_1.15.0.exe",
+        "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.orgafuchs"
+      }
+    },
     {
       "id": "orgafuchs-1-14-2-android",
       "typ": "update",

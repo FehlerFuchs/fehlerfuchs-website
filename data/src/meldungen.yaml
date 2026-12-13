@@ -29,6 +29,22 @@
 
 meldungen:
 
+  # OrgaFuchs 1.15.0, Windows und Android gemeinsam: Windows veröffentlicht 12.12.2026 18:29 (P5 [FF_16] #13810),
+  # Android live 12.12.2026 21:41 (P5 [FF_13] #13909). An den Windows-releases-Eintrag gebunden (gleiches Datum).
+  # Entscheidung [FF_00] nach Vollmacht #13890 (Neuigkeit A, Wortlaut der VORLAGE [FF_10] 13.12.2026), Deploy auf
+  # Wort Matthias #13957. Text nur aus Release-Notiz [FF_16] und Store-Text [FF_13], nichts erfunden (P8). KEINE Buildnummer.
+  - id: orgafuchs-1-15-0
+    typ: update
+    produkt: orgafuchs
+    version: "1.15.0"
+    titel: "OrgaFuchs 1.15.0: eigene Kennzeichen, Fixtermine und neue Farbwahl"
+    text: >-
+      OrgaFuchs 1.15.0 ist für Windows und im Play Store für Android da. Termine und Notizen bekommen ein eigenes
+      Kennzeichen, eine Farbe oder ein Emoji. Fixtermine werden bei der Dienstplanung beachtet: Wer an dem Tag einen
+      Dienst einträgt, sieht vorher einen Hinweis, bei Überschneidung eine Warnung; die Marke „Konflikt“ zeigt solche
+      Tage im Kalender. Dazu kommt eine neue Farbwahl für Dienste und Bereiche. Einträge stehen auf allen Geräten am
+      richtigen Tag, auch in anderen Zeitzonen.
+
   # SnapFuchs 1.2.5 (versionCode 14). Play-Store-App: kein Release im Modell. Live seit 10.12.2026 15:59
   # (Console), P5-Meldung [FF_13] 16:05 (#13403); Store-Seite von [FF_10] am 10.12.2026 16:1x gelesen, „Neuerungen“
   # wörtlich gleich. Baufreigabe [FF_00] als Vertreter (Wort Matthias 10.12.2026 15:30:51, #13393). Text aus den
