@@ -58,6 +58,11 @@ UPDATE_FEEDS = {
     # HaushaltsManager Windows-Updater (12.08.2026, Freigabe Matze): die HM-App
     # fragt beim Start nach Updates -> updates/haushaltsmanager/latest.json.
     "haushaltsmanager": {"channel": "stable", "os": "windows"},
+    # PDFuchs Windows (13.12.2026, AUFTRAG [FF_00] #14069 nach VORLAGE [FF_26] H-a):
+    # 1.0.1 fragt über Hilfe > „Nach Updates suchen“ updates/pdfuchs/latest.json ab.
+    # Zuerst mit dem Stand 1.0.0 (veröffentlicht, GitHub-Digest gegengeprüft);
+    # 1.0.1 erst nach Matthias' Wort zur Veröffentlichung.
+    "pdfuchs": {"channel": "stable", "os": "windows"},
     # MobileReport Enterprise ruft laut Prüfbericht F-004 auch
     # /updates/mobilereport-enterprise/latest.json ab (neben dem fest
     # verdrahteten /enterprise/latest.json). Beide werden jetzt erzeugt.
