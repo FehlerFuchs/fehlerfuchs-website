@@ -31,8 +31,11 @@ platforms:
 privacy: [inhalte-lokal, keine-cloud, kein-konto, kein-tracking, werbefrei, offline-faehig]
 
 # Registry-Anzeigename des Installers, am installierten Programm gemessen ([FF_26] 20.10.2026).
+# windowsDisplayNames 14.12.2026: gemessen von [FF_26] im P1-Lauf 13.12.2026 (#14105, Registry Uninstall DisplayName;
+# ANTWORT [FF_26] 14.12. 08:49): Muster „PDFuchs <Version>+<Build>“ aus installer_flutter.iss. Vorher stand ungemessen „PDFuchs 1.0.0“.
 windowsDisplayNames:
-  - PDFuchs 1.0.0
+  - PDFuchs 1.0.1+26
+  - PDFuchs 1.0.0+25
 
 editions:
   - id: standard

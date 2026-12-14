@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-13T16:42:37+01:00",
+  "generiert": "2026-12-14T08:58:48+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "produkte": [
     {
@@ -3620,7 +3620,8 @@
         "offline-faehig"
       ],
       "windowsDisplayNames": [
-        "PDFuchs 1.0.0"
+        "PDFuchs 1.0.1+26",
+        "PDFuchs 1.0.0+25"
       ],
       "editions": [
         {

@@ -3,9 +3,10 @@ slug: pdfuchs
 name: PDFuchs
 # NACHTRAG 27.10.2026 ([FF_26], Entscheidung Matthias über [FF_00], Logbuch #7987, Webseiten-Sichtung L6): Kurzsatz in besonderheiten auf die drei vom Nutzer ausgelösten Verbindungen erweitert (V1); Sprachstelle in der Ansichtswahl „im Lese- und E-Book-Modus“ (V2).
 # NACHTRAG 13.12.2026 ([FF_26], FF26-D2, Freigabe [FF_00] M4, KS-2026-12-13-01): stand auf das Datum der letzten Prüfung und Änderung (10.12.2026, #13460) nachgezogen; sonst unverändert.
-stand: "2026-12-10"
+# NACHTRAG 14.12.2026 ([FF_26], Entscheidung Matthias E3 A über [FF_00], Logbuch #14069, Baufreigabe #14136): Fassung 1.0.1 (GitHub-Release 13.12.2026, Webseite 14.12.2026); neue Übertragung „Nach Updates suchen“; besonderheiten um diesen Weg ergänzt; stand und fassung nachgezogen. Sicherung: pdfuchs.yaml.vor-Aenderung_2026-12-14.
+stand: "2026-12-14"
 geprueft_von: 26_PDFuchs
-fassung: "1.0.0 (veröffentlicht am 20.10.2026)"
+fassung: "1.0.1 (veröffentlicht am 13.12.2026)"
 # 0.2.0: Ergänzungen im Wortlaut freigegeben von Matthias am 15.10.2026, 20:59:23
 # (Vorlage „Offene Fragen 0.2.0“, Frage 4 „ok“), siehe vorhandener_text.
 
@@ -101,6 +102,15 @@ uebertragungen:
     wann: ausschließlich, wenn der Nutzer „Per E-Mail“ wählt und im E-Mail-Programm
       selbst auf Senden klickt
     beleg: 05_Engine/pdfuchs_core/pdfuchs_core/mail.py (Simple MAPI, sonst Ordner und Zwischenablage), 11_App_Flutter/pdfuchs_desktop/lib/reader/mail_dialog.dart
+  # 1.0.1 (Baufreigabe #13994, H1): Knopf „Nach Updates suchen“
+  - was: Abruf der Versionsdatei – PDFuchs sendet keine Angaben über Nutzer, Rechner
+      oder Dokumente; die Versionsnummer wird auf dem Rechner verglichen. Beim Server
+      fallen technisch Zugriffsdaten an (IP-Adresse, Zeitpunkt, angefragte Datei)
+    wohin: https://fehlerfuchs.eu/updates/pdfuchs/latest.json per HTTPS (ausgeliefert
+      über GitHub Pages, GitHub, Inc., USA)
+    wann: ausschließlich, wenn der Nutzer im Menü Hilfe „Nach Updates suchen“ wählt;
+      PDFuchs lädt nichts herunter und installiert nichts
+    beleg: 11_App_Flutter/pdfuchs_desktop/lib/support/update_pruefung.dart
 
 # Laufen alle lokal auf dem Gerät. Sie sehen den Dokumentinhalt, weil sie ihn
 # verarbeiten; sie geben nichts weiter.
@@ -158,15 +168,17 @@ besonderheiten: >-
   Nachricht, die dort eingegebenen freiwilligen Angaben sowie App-Version,
   Ausgabe und Windows-Version per HTTPS an die FehlerFuchs-Kontakt-Bridge,
   license.fehlerfuchs.eu, EU/IONOS), beim Werkzeug „Webseite in PDF“ (Microsoft
-  Edge lädt die eingegebene Adresse) und beim Signieren mit einer eingetragenen
-  Zeitstempelstelle (nur ein Prüfwert, kein Dokument). Was dabei wohin geht,
+  Edge lädt die eingegebene Adresse), beim Signieren mit einer eingetragenen
+  Zeitstempelstelle (nur ein Prüfwert, kein Dokument) und bei „Nach Updates
+  suchen“ im Menü Hilfe (Abruf der Versionsdatei von fehlerfuchs.eu, ohne Angaben
+  über den Nutzer). Was dabei wohin geht,
   steht oben unter „Was das Gerät verlässt“. Ein Konto oder eine Anmeldung gibt es
   nicht. PDFuchs ist kostenlos und zählt nichts. Die Links „Unterstützen“ und
   „Per PayPal unterstützen“ sowie die Quell-Links der Open-Source-Seite öffnen
   erst auf Klick den Browser; PDFuchs sendet dabei nichts.
   Wird ein Scanner benutzt, werden Angaben zum
   angeschlossenen Gerät lokal gespeichert, damit die Scanprofile dazu passen.
-  Der beschriebene Stand ist die veröffentlichte Fassung 1.0.0. Für die Anzeige „Offline-Status“ prüft PDFuchs nur auf dem Rechner
+  Der beschriebene Stand ist die veröffentlichte Fassung 1.0.1. Für die Anzeige „Offline-Status“ prüft PDFuchs nur auf dem Rechner
   mit dem Windows-Befehl netstat, ob PDFuchs selbst Verbindungen offen hat;
   dabei wird nichts übertragen.
 

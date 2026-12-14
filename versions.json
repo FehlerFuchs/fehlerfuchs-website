@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "products": [
     {
       "slug": "gewerbepro",
@@ -88,7 +88,8 @@
       "page": "https://fehlerfuchs.eu/produkte/pdfuchs/",
       "notes": "PDFuchs 1.0.1\n- Sicherheitsupdate: Eine präparierte PDF-Datei konnte PDFuchs hängen lassen oder sehr viel Arbeitsspeicher belegen. Die zuständige Bibliothek (pypdf) ist auf eine Fassung ohne diese bekannten Fehler aktualisiert.\n- Nach Updates suchen: Im Menü Hilfe fragt PDFuchs auf deinen Klick bei fehlerfuchs.eu nach der neuesten Fassung und führt dich bei Bedarf auf die Downloadseite. Ohne deinen Klick verbindet sich PDFuchs weiterhin mit nichts, und es lädt nichts selbst herunter.\n- Aufgeräumt: Ein nie genutzter Programmteil für eine KI-Formularerkennung ist entfernt; die Formularerkennung arbeitet wie bisher.\n- Offline-Status nennt jetzt alle Wege, auf denen PDFuchs auf deinen Wunsch eine Verbindung herstellt.\n- Lesbarer: Ausgewählte Filterknöpfe zeigen ihre Schrift jetzt in Weiß, und die Kopfleiste bleibt beim Rollen ruhig weiß.",
       "windowsDisplayNames": [
-        "PDFuchs 1.0.0"
+        "PDFuchs 1.0.1+26",
+        "PDFuchs 1.0.0+25"
       ]
     }
   ]
