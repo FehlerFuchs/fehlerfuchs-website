@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-14T08:58:48+01:00",
+  "generiert": "2026-12-14T10:17:00+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "produkte": [
     {
@@ -3590,7 +3590,7 @@
       ],
       "kind": "produkt",
       "tagline": "Das kostenlose PDF-Programm für Windows – mehr als 60 Werkzeuge, lokal, ohne Konto und ohne Abo.",
-      "description": "PDFuchs ist ein PDF-Programm für Windows: lesen, kommentieren, Formulare ausfüllen, Seiten ordnen, schwärzen, schützen und umwandeln – mit mehr als 60 Werkzeugen. Es arbeitet auf deinem Rechner und baut von sich aus keine Verbindung ins Internet auf. PDFuchs 1.0.0 ist komplett kostenlos, ohne Konto und ohne Abo. Wer mag, tut dem Fuchs freiwillig was Gutes.",
+      "description": "PDFuchs ist ein PDF-Programm für Windows: lesen, kommentieren, Formulare ausfüllen, Seiten ordnen, schwärzen, schützen und umwandeln – mit mehr als 60 Werkzeugen. Es arbeitet auf deinem Rechner und baut von sich aus keine Verbindung ins Internet auf. PDFuchs ist komplett kostenlos, ohne Konto und ohne Abo. Wer mag, tut dem Fuchs freiwillig was Gutes.",
       "audience": [
         "privat",
         "selbststaendige",
@@ -3607,7 +3607,7 @@
           "since": "2026-10-20",
           "hinweis": {
             "wenn": "verfuegbar",
-            "text": "Wer PDFuchs 1.0.0 vor dem 31.10.2026 geladen hat, lädt die neue Fassung (Stand 25) und installiert sie darüber."
+            "text": "Wer schon PDFuchs 1.0.0 nutzt, lädt 1.0.1 und installiert es darüber."
           }
         }
       ],
@@ -3964,7 +3964,7 @@
         "alt_html": "/apps/pdfuchs.html",
         "contact": "/kontakt.html?app=PDFuchs&topic=interesse"
       },
-      "notes": "Teile des PDFuchs-Funktionsumfangs sind auch in GewerbePro enthalten (QR-Code-Generator, Scannen, Ausgabeordner). PDFuchs 1.0.0 hat keine Updateprüfung und baut von sich aus keine Verbindung auf; das Kontaktfenster in der App öffnet das Mailprogramm. Quelle: ANTWORT [FF_26] vom 20.10.2026."
+      "notes": "Teile des PDFuchs-Funktionsumfangs sind auch in GewerbePro enthalten (QR-Code-Generator, Scannen, Ausgabeordner). PDFuchs baut von sich aus keine Verbindung auf; seit 1.0.1 fragt es nur auf Klick („Nach Updates suchen“) updates/pdfuchs/latest.json ab; das Kontaktfenster in der App öffnet das Mailprogramm. Quelle: ANTWORT [FF_26] vom 20.10.2026."
     },
     {
       "slug": "pdfuchsreader",
