@@ -84,6 +84,12 @@ auf_dem_geraet:
   - was: IP-Adressen von Anmeldeversuchen am Wartungszugang des Servers (SSH), je Tag eine Liste der Adressen mit Fehlversuchen oder abgebrochenen Anmeldungen, dazu ein Vermerk, welche Adresse schon als Wiederkehrer gemeldet wurde; keine Besucher der Website und keine Nutzer der Apps
     wo: auf dem Server außerhalb der Datenbank, nur für root lesbar; jede Tagesliste wird nach 31 Tagen gelöscht, der Vermerk fällt weg, sobald die Adresse in keiner Tagesliste mehr steht
     beleg: monitoring/zugang.sh (LISTEN_TAGE, WK_GEMELDET; Ordner /var/lib/ff-zugang/tage); Beschluss Matthias 10.12.2026 (E-FF_11-1796914793245255-236a32), eingespielt 14.12.2026
+  - was: Tagesauszug des Wartungszugangs (Zahl der Fehlversuche, Sperren und gelungenen Anmeldungen; häufigste Adressen mit Fehlversuchen; häufigste versuchte Benutzernamen; gelungene Anmeldungen mit Benutzername und Adresse; gesperrte Adressen; neue Wiederkehrer; auffällige Netze); keine Besucher der Website und keine Nutzer der Apps
+    wo: auf dem Server außerhalb der Datenbank, eine Datei je Tag, nur für root lesbar; jede Datei wird nach 12 Monaten gelöscht
+    beleg: monitoring/zugang.sh (Modus tag, AUSZUG_TAGE; Ordner /var/log/ff-zugang); Wort Matthias 15.12.2026 (LogBuch [FF_00] #14260), eingespielt 15.12.2026 (ausz.cmd, ENDE OK, LogBuch [FF_00] #14335)
+  - was: Monatsdaten des Berichts über die Anmeldeversuche am Wartungszugang (je Verbindung Tag, Stunde, Art, versuchter Benutzername und IP-Adresse mit Zahl; Sperren mit Adresse); keine Besucher der Website und keine Nutzer der Apps
+    wo: auf dem Server außerhalb der Datenbank, eine Datei je Monat, nur für root lesbar; jede Monatsdatei wird nach 24 Monaten gelöscht
+    beleg: ipstat.py des Monatsberichts (MONATE_BEHALTEN, speichern; auf dem Server /usr/local/lib/ff-ipbericht, Daten in /var/lib/ff-ipbericht); Freigabe Matthias 08.12.2026; Wort Matthias 15.12.2026 „A 24 Monate, im Steckbrief nennen“ (LogBuch [FF_00] #14282)
   - was: offener Löschantrag (hinterlegte E-Mail-Adresse, Kennung der betroffenen Lizenz, zufällige Antragskennung; beim Weg „nur E-Mail“ die eingegebene Adresse, die Liste der gefundenen Daten und ggf. die Kennung einer Beta-Tester-Lizenz) – der eingegebene Lizenzschlüssel wird nie gespeichert
     wo: Zwischenspeicher auf dem Server, nie in der Datenbank; automatische Löschung nach 48 Stunden, beim Ersatzweg ohne Schlüssel (zusätzlich Bestellnummer) nach höchstens 30 Tagen
     beleg: Redis; adapter/app/dsgvo.py, _link_senden, _ersatz_vormerken und _antrag_nur_email
@@ -241,7 +247,10 @@ loeschung: >-
   Besucher-IP-Adressen. Die Protokolle des Wartungszugangs und der Datensicherung werden
   12 Monate aufbewahrt, die des Aufräumlaufs und des Tagesberichts 8 Wochen; das
   Systemprotokoll des Servers ist auf 500 MB begrenzt. Die Tageslisten der Adressen mit
-  Anmeldeversuchen am Wartungszugang werden nach 31 Tagen gelöscht. Lizenzdaten und Geräte-/Aktivierungseinträge bleiben
+  Anmeldeversuchen am Wartungszugang werden nach 31 Tagen gelöscht, der tägliche Auszug des
+  Wartungszugangs (häufigste Adressen, gelungene Anmeldungen mit Adresse, Sperren) nach
+  12 Monaten, die Monatsdaten des Berichts über die Anmeldeversuche (mit Adressen) nach
+  24 Monaten. Lizenzdaten und Geräte-/Aktivierungseinträge bleiben
   bestehen, solange die Lizenz gilt – sonst würde das Produkt nicht mehr funktionieren;
   sie lassen sich jederzeit gezielt endgültig löschen, einzelne Plätze auch freigeben.
   Auf Antrag (Löschformular der Website, bestätigt über einen Link an die beim Kauf
