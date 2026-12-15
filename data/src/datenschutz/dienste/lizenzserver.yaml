@@ -1,8 +1,8 @@
 slug: lizenzserver
 name: FehlerFuchs Lizenzserver
-stand: "2026-12-02"
+stand: "2026-12-15"
 geprueft_von: 11_Lizenzserver
-fassung: "Adapter mit Schemaschritten 0001 (Zustandsabläufe, live seit 04.11.2026) und 0002 (Zählung der Seitenaufrufe, live seit 10.11.2026), Code-Stand Commit 3155f63; Admin-API 1.0; mit Löschlauf, Wunscherfüller und Löschantrag (live seit 01.10.2026; Weg „nur E-Mail“ und Frist für Ereignis-Kennungen seit 03.10.2026; Datensicherung mit Löschjournal seit 06.10.2026; Roh-Aufrufe nur technische Angaben seit 13.10.2026; Protokollfristen seit 05.11.2026)"
+fassung: "Adapter mit Schemaschritten 0001 (Zustandsabläufe, live seit 04.11.2026) und 0002 (Zählung der Seitenaufrufe, live seit 10.11.2026), Code-Stand Commit 984d91f (eingespielt 14.12.2026); Admin-API 1.0; mit Löschlauf, Wunscherfüller und Löschantrag (live seit 01.10.2026; Weg „nur E-Mail“ und Frist für Ereignis-Kennungen seit 03.10.2026; Datensicherung mit Löschjournal seit 06.10.2026; Roh-Aufrufe nur technische Angaben seit 13.10.2026; Protokollfristen seit 05.11.2026; Beta-Anmeldungen nach 90 Tagen ganz gelöscht und Zugangsmeldungen mit Herkunft, Commit 3472ed7, beides seit 14.12.2026)"
 
 # Kein Endnutzer-Programm, sondern ein Server-Dienst. Daten verlassen das Gerät
 # des Nutzers zwangsläufig, sobald eine App den Dienst anspricht.
@@ -58,8 +58,8 @@ auf_dem_geraet:
     wo: Datenbank auf dem Server; Löschung 90 Tage nach der letzten Änderung, ein noch nicht zugestellter Mailversand bleibt bis zur Erledigung; beim Löschantrag zur Lizenz sofort
     beleg: Tabelle kauf_auftraege; adapter/migrations/0001_w2b_zustandsablaeufe.up.sql; adapter/app/db.py, kauf_reservieren, kauf_mail_setzen, cleanup und dsgvo_interne_daten_loeschen
   - was: Beta-Tester-Registrierungen (Name, E-Mail, Kundenbereich, Freitext-Beschreibung, Einwilligung, Lizenzbezug, IP-Adresse, Zeitpunkt)
-    wo: Datenbank auf dem Server; IP-Adresse nach 7 Tagen entfernt, übrige Angaben nach 90 Tagen gelöscht bzw. die E-Mail durch eine gesalzene Einweg-Kennung ersetzt (pseudonym, nicht anonym)
-    beleg: Tabelle tester_registrations; adapter/app/db.py, record_tester und cleanup; adapter/app/main.py, tester_gewerbepro
+    wo: Datenbank auf dem Server; IP-Adresse nach 7 Tagen entfernt, nach 90 Tagen die ganze Anmeldung gelöscht, es bleibt auch keine Kennung der E-Mail-Adresse (seit 14.12.2026; vorher wurde die E-Mail durch eine gesalzene Einweg-Kennung ersetzt)
+    beleg: Tabelle tester_registrations; adapter/app/db.py, record_tester und cleanup (Schritt 3); adapter/app/main.py, tester_gewerbepro; Entscheidung Matthias 08.12.2026 (LogBuch #12989, #13046), eingespielt 14.12.2026 (#13051)
   - was: intern beobachtete Lizenzschlüssel samt Melde-Adresse (Hinweis bei Freischaltung)
     wo: Datenbank auf dem Server
     beleg: Tabelle watched_keys; adapter/app/db.py, add_watch
@@ -81,6 +81,9 @@ auf_dem_geraet:
   - was: IP-Adressen als kurzlebige Zählwerte gegen Missbrauch (Kontaktformular, Wunscherfüller, Aktion, Tester-Registrierung, Löschantrag)
     wo: Zwischenspeicher auf dem Server, automatische Löschung nach 1 Stunde bzw. 24 Stunden
     beleg: Redis; adapter/app/mailer.py, rate_ok und tester_rate_ok; adapter/app/dsgvo.py, _rate_ok
+  - was: IP-Adressen von Anmeldeversuchen am Wartungszugang des Servers (SSH), je Tag eine Liste der Adressen mit Fehlversuchen oder abgebrochenen Anmeldungen, dazu ein Vermerk, welche Adresse schon als Wiederkehrer gemeldet wurde; keine Besucher der Website und keine Nutzer der Apps
+    wo: auf dem Server außerhalb der Datenbank, nur für root lesbar; jede Tagesliste wird nach 31 Tagen gelöscht, der Vermerk fällt weg, sobald die Adresse in keiner Tagesliste mehr steht
+    beleg: monitoring/zugang.sh (LISTEN_TAGE, WK_GEMELDET; Ordner /var/lib/ff-zugang/tage); Beschluss Matthias 10.12.2026 (E-FF_11-1796914793245255-236a32), eingespielt 14.12.2026
   - was: offener Löschantrag (hinterlegte E-Mail-Adresse, Kennung der betroffenen Lizenz, zufällige Antragskennung; beim Weg „nur E-Mail“ die eingegebene Adresse, die Liste der gefundenen Daten und ggf. die Kennung einer Beta-Tester-Lizenz) – der eingegebene Lizenzschlüssel wird nie gespeichert
     wo: Zwischenspeicher auf dem Server, nie in der Datenbank; automatische Löschung nach 48 Stunden, beim Ersatzweg ohne Schlüssel (zusätzlich Bestellnummer) nach höchstens 30 Tagen
     beleg: Redis; adapter/app/dsgvo.py, _link_senden, _ersatz_vormerken und _antrag_nur_email
@@ -169,6 +172,22 @@ uebertragungen:
     wann: bei jedem Mailversand des Dienstes
     freiwillig: false
     beleg: adapter/app/mailer.py (aiosmtplib), adapter/requirements.txt
+  - wohin: eigener Benachrichtigungsdienst (Gotify) im Heimnetz von FehlerFuchs (ausgehend, über das private, verschlüsselte Netz des Hauses)
+    was: >-
+      Meldungen an den Betreiber. Zugangsmeldungen zum Wartungszugang des Servers: IP-Adressen von Anmeldeversuchen
+      mit Land und Netzbetreiber (seit 14.12.2026), Zahl der Fehlversuche und Sperren, Wiederkehrer und auffällige Netze.
+      Land und Netzbetreiber werden nur auf dem Server in den heruntergeladenen Dateien nachgeschlagen; keine Adresse
+      geht dafür an einen fremden Dienst. Störungsmeldungen der Überwachung ohne Angaben zu Personen.
+    wann: "Zugang: Sammelmeldung täglich 07:00 Uhr, sofort bei einer Anmeldung von einer neuen Adresse, bei einer Häufung von Fehlversuchen oder einer Sperre mit echtem Benutzernamen. Störung: bei Bedarf"
+    freiwillig: false
+    beleg: monitoring/zugang.sh (Kopf, Modi wache und tag, Herkunft); monitoring/gotify_monitor.sh
+  - wohin: download.db-ip.com (ausgehend, einmal im Monat)
+    was: >-
+      Abruf der freien Dateien „DB-IP Lite“ (Land und Netzbetreiber je Adressbereich). Es wird keine Adresse nachgefragt;
+      der Anbieter sieht nur den Abruf des Servers selbst.
+    wann: beim monatlichen Bericht über die Anmeldeversuche
+    freiwillig: false
+    beleg: herkunft.py des Monatsberichts (Paket 09_Releases/2026-12-08_Fenster-Monatsbericht, auf dem Server /usr/local/lib/ff-ipbericht); Freigabe Matthias 08.12.2026
   - wohin: keine weiteren ausgehenden Verbindungen
     was: keine Update-Prüfung, keine Statistik, keine Schriften/Skripte aus fremden Netzen
     wann: —
@@ -188,6 +207,9 @@ fremde_dienste:
   - name: IONOS SE (Hosting, virtueller Server) – Elgendorfer Straße 57, 56410 Montabaur, Deutschland
     wofuer: Betrieb des Servers, auf dem alle genannten Daten liegen; Standort Deutschland (EWR), keine Drittlandübermittlung
     wann: dauerhaft
+  - name: DB-IP (db-ip.com) – Quelle der Herkunftsdateien
+    wofuer: Land und Netzbetreiber zu Adressen in den Zugangsmeldungen und im Monatsbericht; nachgeschlagen wird nur auf dem Server
+    wann: einmal im Monat beim Abruf der Dateien; DB-IP sieht keine Adressen Dritter
   - name: Keygen CE – KEIN fremder Dienst
     wofuer: Lizenzverwaltung; selbst betriebene Software auf dem eigenen Server, es gehen keine Daten an den Hersteller
     wann: —
@@ -206,12 +228,10 @@ loeschung: >-
   Vorgangsnummer) werden nach 90 Tagen gelöscht, ebenso die Kaufaufträge (Produkt,
   Bestellnummer, Bearbeitungsstand) 90 Tage nach ihrer letzten Änderung; ein noch nicht
   zugestellter Mailversand bleibt bis zur Erledigung stehen. Bei Tester-Registrierungen
-  wird die IP-Adresse bereits nach 7 Tagen entfernt; nach 90 Tagen werden Name,
-  Kundenbereich, Freitext und der Bezug zur Lizenz gelöscht und die E-Mail-Adresse durch
-  eine gesalzene Einweg-Kennung ersetzt. Das Salz ist ein Zufallsgeheimnis, das
-  ausschließlich auf dem Server liegt; ohne dieses Geheimnis ist die Kennung nicht
-  zurückrechenbar. Es handelt sich damit um eine Pseudonymisierung, nicht um eine
-  Anonymisierung – die Sperre gegen doppelte Gratislizenzen funktioniert weiter.
+  wird die IP-Adresse bereits nach 7 Tagen entfernt; nach 90 Tagen wird die ganze
+  Registrierung gelöscht, auch die E-Mail-Adresse, ohne eine Kennung zurückzulassen
+  (seit 14.12.2026; vorher blieb eine gesalzene Einweg-Kennung der E-Mail). Die Sperre
+  gegen doppelte Gratislizenzen kennt damit nur die Anmeldungen der letzten 90 Tage.
   Einsendungen aus dem Wunscherfüller werden nach 90 Tagen gelöscht; bei der Teilnahme
   an Aktionen werden Anzeigename und E-Mail-Adresse 90 Tage nach der Vergabe entfernt,
   der Code bleibt nur noch als „vergeben“ vermerkt. Die
@@ -220,7 +240,8 @@ loeschung: >-
   je Dienst begrenzt und werden danach überschrieben; sie enthalten keine
   Besucher-IP-Adressen. Die Protokolle des Wartungszugangs und der Datensicherung werden
   12 Monate aufbewahrt, die des Aufräumlaufs und des Tagesberichts 8 Wochen; das
-  Systemprotokoll des Servers ist auf 500 MB begrenzt. Lizenzdaten und Geräte-/Aktivierungseinträge bleiben
+  Systemprotokoll des Servers ist auf 500 MB begrenzt. Die Tageslisten der Adressen mit
+  Anmeldeversuchen am Wartungszugang werden nach 31 Tagen gelöscht. Lizenzdaten und Geräte-/Aktivierungseinträge bleiben
   bestehen, solange die Lizenz gilt – sonst würde das Produkt nicht mehr funktionieren;
   sie lassen sich jederzeit gezielt endgültig löschen, einzelne Plätze auch freigeben.
   Auf Antrag (Löschformular der Website, bestätigt über einen Link an die beim Kauf
@@ -260,7 +281,7 @@ besonderheiten: >-
   verdeckten Platzhalter anzeigen kann. Im Wortlaut sind Einsendungen ausschließlich über
   die durch ein Zugangsgeheimnis geschützte Verwaltung abrufbar. Ob ein Wunsch veröffentlicht wird, entscheidet ein
   Mensch, und der Text wird dafür von Hand übertragen – der Server veröffentlicht nichts
-  selbsttätig. Wichtig zur Einordnung der Fristen: Die Pseudonymisierung nach 90 Tagen
+  selbsttätig. Wichtig zur Einordnung der Fristen: Die Löschung nach 90 Tagen
   betrifft die Tester-Registrierung. E-Mail-Adresse und Bestellnummer, die als
   Metadaten an der Lizenz selbst hängen, bleiben davon unberührt, solange die Lizenz
   besteht – Lizenzdaten sind von der Fristenlöschung ausdrücklich ausgenommen. Auf
