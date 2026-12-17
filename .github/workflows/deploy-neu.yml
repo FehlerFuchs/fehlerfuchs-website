@@ -16,6 +16,7 @@ name: Website 2.0 bauen und deployen
 #   3. Alle Oberflaechenpruefungen. Auch sie duerfen den Bau anhalten. Nach dem Bauen misst eine Browserpruefung
 #      die fertigen Seiten in Chrome (Ueberlauf, Kontrast).
 #   4. Bauen und das Ergebnis zu GitHub Pages hochladen.
+#   5. Eigener Job 'deployen': liefert das hochgeladene Ergebnis aus, erst nach dem Bau-Job.
 #
 # VORAUSSETZUNG: ein Geheimnis namens ASTRO_REPO_TOKEN.
 #   Das astro-Repository ist privat; der eingebaute GITHUB_TOKEN dieses
@@ -41,9 +42,6 @@ concurrency:
 jobs:
   bauen:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Datenmodell auschecken (dieses Repository)
         uses: actions/checkout@v4
@@ -140,6 +138,18 @@ jobs:
           # Rückweg und einen Hashvergleich erhalten.
           retention-days: 90
 
+  # Eigener Job fuer den Deploy (17.12.2026, AUFTRAG [FF_00], LogBuch #14720): Standen Hochladen und Deploy im selben
+  # Job, startete deploy-pages in derselben Sekunde, in der das Hochladen endete, und fand das Artefakt zeitweise noch
+  # nicht ("No artifacts named github-pages", Laeufe 48630789712, 49914969658, 50092675912; jede Wiederholung gruen).
+  # Getrennte Jobs mit 'needs' sind GitHubs vorgesehener Aufbau: deployt wird erst, wenn der Bau-Job abgeschlossen ist.
+  # Ein Fehler im Bau-Job haelt den Deploy weiter an (der Deploy-Job laeuft dann nicht).
+  deployen:
+    needs: bauen
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Zu GitHub Pages deployen
         id: deployment
         uses: actions/deploy-pages@v4
