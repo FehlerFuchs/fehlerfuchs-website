@@ -83,6 +83,30 @@ editions:
     price: { model: offen }
 
 releases:
+  # 1.1.8 (17.12.2026, 1.1.8+21): P5 [FF_16] (ERGEBNIS 13:16:29, #14582), veröffentlicht 13:15:30 auf „push GewerbePro“ von Matthias
+  # 13:10 im Chat von [FF_16]. Nachziehen nach Parameter Nr. 14/17. Von [FF_10] bei GitHub nachgemessen: kein Entwurf, keine Vorabversion,
+  # ein Asset 167.216.376 B, GitHub-Digest sha256:2059fdba…3ba07 = Angabe [FF_16]. notes: Release-Text wörtlich, ohne Fettdruck-Zeichen.
+  # Keine Aktuelles-Meldung (nicht beauftragt, wie bei 1.1.7). Offen am Produkt: #13769.
+  - version: "1.1.8"
+    date: "2026-12-17"
+    channel: stable
+    os: windows
+    url: https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/gewerbepro-v1.1.8/FehlerFuchs_GewerbePro_Setup_1.1.8.exe
+    filename: FehlerFuchs_GewerbePro_Setup_1.1.8.exe
+    size:
+      bytes: 167216376
+      label: "159,5 MB"
+      source: GitHub-Release-Asset
+    sha256: "2059fdba4420d265e19d2e1a58fc829bca679f6196860e72944d97c341b3ba07"
+    signed: true
+    ohne_meldung: "Update-Dateien und Release-Eintrag nach P5 [FF_16] 17.12.2026 (#14582, Parameter Nr. 14); eine Aktuelles-Meldung ist nicht beauftragt."
+    notes: |-
+      Neu in GewerbePro 1.1.8
+      - Sicherung vor jeder Datenbankänderung: Ändert ein Update den Aufbau deiner Datenbank, legt GewerbePro vorher eine Kopie an. Klappt die Kopie nicht, bleibt alles unverändert.
+      - Sauberes Update: Der Installer entfernt veraltete Programmdateien. Deine Datenordner bleiben unberührt.
+      - Sammelmahnung: Die Meldung danach bleibt jetzt stehen.
+      - Kalender: Beim Laden steht unten jetzt „lade Stammdaten“ statt „speichere Stammdaten“.
+      - Diagnose-Protokoll: Beim Öffnen von Dateien schreibt GewerbePro ein kleines Protokoll auf deinem Rechner, ohne Namen. Es hilft, ein selten eingefrorenes Fenster zu klären.
   # 1.1.7 (12.12.2026): Freigabe Matthias „B: Jetzt veröffentlichen“ (#13765, INFO [FF_29] #13768, Vorgang #V_0033), Bestätigung im
   # Chat [FF_10] „A: Ja, nach Upload live“ (#13779). Befund 1 aus P1 bleibt offen für 1.1.8 (#13769). Installer von [FF_10] um
   # 15:27:22 nachgemessen: 167.216.720 B, SHA-256 = Angabe [FF_29]. notes: Release-Text 1.1.7 wörtlich, ohne Fettdruck-Zeichen.

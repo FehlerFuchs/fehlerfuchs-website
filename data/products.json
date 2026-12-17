@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-15T10:52:57+01:00",
+  "generiert": "2026-12-17T13:18:40+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "produkte": [
     {
@@ -1087,6 +1087,23 @@
         }
       ],
       "releases": [
+        {
+          "version": "1.1.8",
+          "date": "2026-12-17",
+          "channel": "stable",
+          "os": "windows",
+          "url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/gewerbepro-v1.1.8/FehlerFuchs_GewerbePro_Setup_1.1.8.exe",
+          "filename": "FehlerFuchs_GewerbePro_Setup_1.1.8.exe",
+          "size": {
+            "bytes": 167216376,
+            "label": "159,5 MB",
+            "source": "GitHub-Release-Asset"
+          },
+          "sha256": "2059fdba4420d265e19d2e1a58fc829bca679f6196860e72944d97c341b3ba07",
+          "signed": true,
+          "ohne_meldung": "Update-Dateien und Release-Eintrag nach P5 [FF_16] 17.12.2026 (#14582, Parameter Nr. 14); eine Aktuelles-Meldung ist nicht beauftragt.",
+          "notes": "Neu in GewerbePro 1.1.8\n- Sicherung vor jeder Datenbankänderung: Ändert ein Update den Aufbau deiner Datenbank, legt GewerbePro vorher eine Kopie an. Klappt die Kopie nicht, bleibt alles unverändert.\n- Sauberes Update: Der Installer entfernt veraltete Programmdateien. Deine Datenordner bleiben unberührt.\n- Sammelmahnung: Die Meldung danach bleibt jetzt stehen.\n- Kalender: Beim Laden steht unten jetzt „lade Stammdaten“ statt „speichere Stammdaten“.\n- Diagnose-Protokoll: Beim Öffnen von Dateien schreibt GewerbePro ein kleines Protokoll auf deinem Rechner, ohne Namen. Es hilft, ein selten eingefrorenes Fenster zu klären."
+        },
         {
           "version": "1.1.7",
           "date": "2026-12-12",
