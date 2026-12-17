@@ -1,6 +1,6 @@
 {
-  "version": "1.5.3",
-  "download_url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/mobilereport-enterprise-v1.5.3/FehlerFuchs_MobileReport_Enterprise_v1.5.3_58.apk",
-  "sha256": "12f5f5d37f940b5fb13daebffab97a219452c98443f35648d0fc21c60c0954e9",
-  "notes": "1.5.3: Empfänger-Feld in der neuen Meldung korrigiert. Tippst du unter „Empfänger-E-Mail“ auf eine zuletzt genutzte Adresse, wird sie jetzt auch als Empfänger gewählt. Bisher stand sie nur im Feld, und „PDF erstellen“ meldete trotzdem „Bitte mindestens einen Empfänger auswählen“. · Das Feld „Empfänger-E-Mail“ prüft jetzt die Form der Adresse. Eine Eingabe ohne gültige Form wird nicht als Empfänger übernommen, das Feld nennt den Fehler."
+  "version": "1.5.4",
+  "download_url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/mobilereport-enterprise-v1.5.4/FehlerFuchs_MobileReport_Enterprise_v1.5.4_59.apk",
+  "sha256": "1ad5060da51deae2ef6005fa7d296566872867f352714b87abdd2fe5ba5c1743",
+  "notes": "1.5.4: Technische Pflege. Die App ist mit neuen Werkzeugen gebaut und nutzt aktualisierte Bausteine für die Oberfläche. An der Bedienung ändert sich nichts."
 }

@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-17T13:53:37+01:00",
+  "generiert": "2026-12-17T15:12:39+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "produkte": [
     {
@@ -2805,6 +2805,23 @@
         }
       ],
       "releases": [
+        {
+          "version": "1.5.4",
+          "date": "2026-12-17",
+          "channel": "stable",
+          "os": "android",
+          "url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/mobilereport-enterprise-v1.5.4/FehlerFuchs_MobileReport_Enterprise_v1.5.4_59.apk",
+          "filename": "FehlerFuchs_MobileReport_Enterprise_v1.5.4_59.apk",
+          "size": {
+            "bytes": 67405017,
+            "label": "64,3 MB",
+            "source": "GitHub-Release-Asset"
+          },
+          "sha256": "1ad5060da51deae2ef6005fa7d296566872867f352714b87abdd2fe5ba5c1743",
+          "signed": false,
+          "ohne_meldung": "Nur die Update-Dateien nach ENTSCHEIDUNG FF_00 17.12.2026 15:08:23 (#14626, #14690); eine Aktuelles-Meldung ist nicht beauftragt, wie bei 1.5.3.",
+          "notes": "1.5.4: Technische Pflege. Die App ist mit neuen Werkzeugen gebaut und nutzt aktualisierte Bausteine für die Oberfläche. An der Bedienung ändert sich nichts."
+        },
         {
           "version": "1.5.3",
           "date": "2026-11-19",

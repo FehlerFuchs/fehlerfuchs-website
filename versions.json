@@ -42,17 +42,17 @@
     {
       "slug": "mobilereport-enterprise",
       "name": "FehlerFuchs MobileReport Enterprise",
-      "version": "1.5.3",
-      "date": "2026-11-19",
+      "version": "1.5.4",
+      "date": "2026-12-17",
       "channel": "stable",
       "os": "android",
-      "url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/mobilereport-enterprise-v1.5.3/FehlerFuchs_MobileReport_Enterprise_v1.5.3_58.apk",
-      "filename": "FehlerFuchs_MobileReport_Enterprise_v1.5.3_58.apk",
-      "sizeLabel": "62,4 MB",
-      "sha256": "12f5f5d37f940b5fb13daebffab97a219452c98443f35648d0fc21c60c0954e9",
+      "url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/mobilereport-enterprise-v1.5.4/FehlerFuchs_MobileReport_Enterprise_v1.5.4_59.apk",
+      "filename": "FehlerFuchs_MobileReport_Enterprise_v1.5.4_59.apk",
+      "sizeLabel": "64,3 MB",
+      "sha256": "1ad5060da51deae2ef6005fa7d296566872867f352714b87abdd2fe5ba5c1743",
       "signed": false,
       "page": "https://fehlerfuchs.eu/produkte/mobilereport-enterprise/",
-      "notes": "1.5.3: Empfänger-Feld in der neuen Meldung korrigiert. Tippst du unter „Empfänger-E-Mail“ auf eine zuletzt genutzte Adresse, wird sie jetzt auch als Empfänger gewählt. Bisher stand sie nur im Feld, und „PDF erstellen“ meldete trotzdem „Bitte mindestens einen Empfänger auswählen“. · Das Feld „Empfänger-E-Mail“ prüft jetzt die Form der Adresse. Eine Eingabe ohne gültige Form wird nicht als Empfänger übernommen, das Feld nennt den Fehler."
+      "notes": "1.5.4: Technische Pflege. Die App ist mit neuen Werkzeugen gebaut und nutzt aktualisierte Bausteine für die Oberfläche. An der Bedienung ändert sich nichts."
     },
     {
       "slug": "orgafuchs",
