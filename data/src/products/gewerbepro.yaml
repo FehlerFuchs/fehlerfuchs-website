@@ -83,6 +83,26 @@ editions:
     price: { model: offen }
 
 releases:
+  # 1.1.9 (17.12.2026, 1.1.9+24): P5 [FF_16] (ERGEBNIS 16:43:08, #14712), veröffentlicht 16:42:14 auf „push GewerbePro“ von Matthias
+  # 16:40 im Chat von [FF_16]. Nachziehen nach Parameter Nr. 14/17. Von [FF_10] bei GitHub nachgemessen: kein Entwurf, keine Vorabversion,
+  # ein Asset 167.217.632 B, GitHub-Digest sha256:526a554d…a8539 = Angabe [FF_16]. notes: Release-Text wörtlich, ohne Fettdruck-Zeichen.
+  # Keine Aktuelles-Meldung (nicht beauftragt, wie bei 1.1.8).
+  - version: "1.1.9"
+    date: "2026-12-17"
+    channel: stable
+    os: windows
+    url: https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/gewerbepro-v1.1.9/FehlerFuchs_GewerbePro_Setup_1.1.9.exe
+    filename: FehlerFuchs_GewerbePro_Setup_1.1.9.exe
+    size:
+      bytes: 167217632
+      label: "159,5 MB"
+      source: GitHub-Release-Asset
+    sha256: "526a554d0d7c2e3ceb5df528da36c4a51edf08e7ca7ce22a94a8720a017a8539"
+    signed: true
+    ohne_meldung: "Update-Dateien und Release-Eintrag nach P5 [FF_16] 17.12.2026 (#14712, Parameter Nr. 14); eine Aktuelles-Meldung ist nicht beauftragt."
+    notes: |-
+      Neu in GewerbePro 1.1.9
+      - Firmenname im PDF: Ohne Logo steht oben dein Firmenname. Ein langer Name bricht jetzt sauber auf zwei Zeilen um, ohne dass sich die Zeilen berühren.
   # 1.1.8 (17.12.2026, 1.1.8+21): P5 [FF_16] (ERGEBNIS 13:16:29, #14582), veröffentlicht 13:15:30 auf „push GewerbePro“ von Matthias
   # 13:10 im Chat von [FF_16]. Nachziehen nach Parameter Nr. 14/17. Von [FF_10] bei GitHub nachgemessen: kein Entwurf, keine Vorabversion,
   # ein Asset 167.216.376 B, GitHub-Digest sha256:2059fdba…3ba07 = Angabe [FF_16]. notes: Release-Text wörtlich, ohne Fettdruck-Zeichen.

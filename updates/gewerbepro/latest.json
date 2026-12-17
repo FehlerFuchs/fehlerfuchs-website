@@ -1,6 +1,6 @@
 {
-  "version": "1.1.8",
-  "download_url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/gewerbepro-v1.1.8/FehlerFuchs_GewerbePro_Setup_1.1.8.exe",
-  "sha256": "2059fdba4420d265e19d2e1a58fc829bca679f6196860e72944d97c341b3ba07",
-  "notes": "Neu in GewerbePro 1.1.8\n- Sicherung vor jeder Datenbankänderung: Ändert ein Update den Aufbau deiner Datenbank, legt GewerbePro vorher eine Kopie an. Klappt die Kopie nicht, bleibt alles unverändert.\n- Sauberes Update: Der Installer entfernt veraltete Programmdateien. Deine Datenordner bleiben unberührt.\n- Sammelmahnung: Die Meldung danach bleibt jetzt stehen.\n- Kalender: Beim Laden steht unten jetzt „lade Stammdaten“ statt „speichere Stammdaten“.\n- Diagnose-Protokoll: Beim Öffnen von Dateien schreibt GewerbePro ein kleines Protokoll auf deinem Rechner, ohne Namen. Es hilft, ein selten eingefrorenes Fenster zu klären."
+  "version": "1.1.9",
+  "download_url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/gewerbepro-v1.1.9/FehlerFuchs_GewerbePro_Setup_1.1.9.exe",
+  "sha256": "526a554d0d7c2e3ceb5df528da36c4a51edf08e7ca7ce22a94a8720a017a8539",
+  "notes": "Neu in GewerbePro 1.1.9\n- Firmenname im PDF: Ohne Logo steht oben dein Firmenname. Ein langer Name bricht jetzt sauber auf zwei Zeilen um, ohne dass sich die Zeilen berühren."
 }

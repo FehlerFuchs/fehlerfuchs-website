@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-17T15:12:39+01:00",
+  "generiert": "2026-12-17T16:43:46+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "produkte": [
     {
@@ -1087,6 +1087,23 @@
         }
       ],
       "releases": [
+        {
+          "version": "1.1.9",
+          "date": "2026-12-17",
+          "channel": "stable",
+          "os": "windows",
+          "url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/gewerbepro-v1.1.9/FehlerFuchs_GewerbePro_Setup_1.1.9.exe",
+          "filename": "FehlerFuchs_GewerbePro_Setup_1.1.9.exe",
+          "size": {
+            "bytes": 167217632,
+            "label": "159,5 MB",
+            "source": "GitHub-Release-Asset"
+          },
+          "sha256": "526a554d0d7c2e3ceb5df528da36c4a51edf08e7ca7ce22a94a8720a017a8539",
+          "signed": true,
+          "ohne_meldung": "Update-Dateien und Release-Eintrag nach P5 [FF_16] 17.12.2026 (#14712, Parameter Nr. 14); eine Aktuelles-Meldung ist nicht beauftragt.",
+          "notes": "Neu in GewerbePro 1.1.9\n- Firmenname im PDF: Ohne Logo steht oben dein Firmenname. Ein langer Name bricht jetzt sauber auf zwei Zeilen um, ohne dass sich die Zeilen berühren."
+        },
         {
           "version": "1.1.8",
           "date": "2026-12-17",
