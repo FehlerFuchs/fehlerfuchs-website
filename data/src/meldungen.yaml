@@ -29,6 +29,33 @@
 
 meldungen:
 
+  # AppInsight 1.0.4 (versionCode 8). Play-Store-App: kein Release im Modell. Live seit 17.12.2026 19:46 (Console),
+  # öffentlicher Store 20:41 gemessen, P5-Meldung [FF_13] 20:44:50. Text aus dem „Was ist neu“ (de-DE, 353 Zeichen,
+  # von [FF_13] wortgleich verglichen), für Besucher geschrieben, nichts erfunden (P8). KEINE Buildnummer.
+  # Nachgezogen nach Parameter Nr. 14, Deploy auf Wort Matthias im Chat [FF_10] (Nr. 15).
+  - id: appinsight-1-0-4
+    typ: update
+    produkt: appinsight
+    datum: "2026-12-17"
+    titel: "AppInsight 1.0.4: besser lesbar, auch bei großer Schrift"
+    text: >-
+      AppInsight 1.0.4 ist im Play Store. Die Ampelfarben sind im dunklen Design gut lesbar und im hellen Design
+      kontrastreicher. Bei großer Schrift bleiben Bewertungsring, Ampel-Zählung und App-Liste vollständig lesbar,
+      und TalkBack liest den Schalter für System-Apps und die App-Angaben vollständig vor. Neue Berechtigungen
+      braucht AppInsight dafür nicht.
+
+  # MobileReport 1.5.4 (versionCode 59), Consumer. Play-Store-App: kein Release im Modell. Live seit 17.12.2026 16:48
+  # (Console), öffentlicher Store 20:41 gemessen, P5-Meldung [FF_13] 20:44:50. Text aus dem „Was ist neu“ (151 Zeichen,
+  # freigegeben mit #14626), nichts erfunden (P8). KEINE Buildnummer. Nachgezogen nach Parameter Nr. 14.
+  - id: mobilereport-1-5-4
+    typ: update
+    produkt: mobilereport
+    datum: "2026-12-17"
+    titel: "MobileReport 1.5.4: Pflege-Update"
+    text: >-
+      MobileReport 1.5.4 ist im Play Store. Es ist ein Pflege-Update: Die App nutzt aktualisierte Bausteine für die
+      Oberfläche. An der Bedienung ändert sich nichts.
+
   # PDFuchs 1.0.1, Windows: GitHub-Release 13.12.2026 16:39 (P5 [FF_16] #14110). An den releases-Eintrag gebunden.
   # Entscheidung [FF_00] Neuigkeit A nach Vollmacht #13890 (#14102), Wortlaut der VORLAGE [FF_10] 13.12.2026; Text nur aus
   # dem freigegebenen „Was ist neu“ (#14097, #14100), nichts erfunden (P8). KEINE Buildnummer.

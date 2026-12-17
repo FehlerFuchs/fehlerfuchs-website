@@ -1,8 +1,32 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-15T10:52:57+01:00",
+  "generiert": "2026-12-17T20:51:25+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
+    {
+      "id": "appinsight-1-0-4",
+      "typ": "update",
+      "produkt": "appinsight",
+      "datum": "2026-12-17",
+      "titel": "AppInsight 1.0.4: besser lesbar, auch bei großer Schrift",
+      "text": "AppInsight 1.0.4 ist im Play Store. Die Ampelfarben sind im dunklen Design gut lesbar und im hellen Design kontrastreicher. Bei großer Schrift bleiben Bewertungsring, Ampel-Zählung und App-Liste vollständig lesbar, und TalkBack liest den Schalter für System-Apps und die App-Angaben vollständig vor. Neue Berechtigungen braucht AppInsight dafür nicht.",
+      "datumQuelle": "eigene Angabe",
+      "wege": {
+        "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.appinsight"
+      }
+    },
+    {
+      "id": "mobilereport-1-5-4",
+      "typ": "update",
+      "produkt": "mobilereport",
+      "datum": "2026-12-17",
+      "titel": "MobileReport 1.5.4: Pflege-Update",
+      "text": "MobileReport 1.5.4 ist im Play Store. Es ist ein Pflege-Update: Die App nutzt aktualisierte Bausteine für die Oberfläche. An der Bedienung ändert sich nichts.",
+      "datumQuelle": "eigene Angabe",
+      "wege": {
+        "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.mobilereport"
+      }
+    },
     {
       "id": "pdfuchs-1-0-1",
       "typ": "update",
