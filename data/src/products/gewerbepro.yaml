@@ -471,9 +471,11 @@ features:
 
   - group: E-Mail
     items:
-      - name: E-Mail-Entwurf öffnen und Beleg/Rechnung per E-Mail versenden
+      # Berichtigt 17.12.2026: AUFTRAG [FF_00] 13:53 nach Befund [FF_29] am Quelltext 1.1.8/1.1.9 (#14631): Versand per SMTP
+      # über das eigene Konto mit PDF im Anhang, ohne Konto mailto. Wortlaut [FF_00], auf Name und Hinweis verteilt.
+      - name: Belege und Rechnungen per E-Mail verschicken
         values: { free: nein, pro: ja, vather: ja }
-        note: Öffnet dein eigenes E-Mail-Programm mit vorbereitetem Entwurf und Anhang.
+        note: Direkt aus GewerbePro über dein eigenes E-Mail-Konto, mit PDF im Anhang; ohne Konto über dein Mailprogramm.
 
   - group: Ausgabe und Erscheinungsbild
     items:

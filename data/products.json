@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-17T13:18:40+01:00",
+  "generiert": "2026-12-17T13:53:37+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "produkte": [
     {
@@ -1505,13 +1505,13 @@
           "group": "E-Mail",
           "items": [
             {
-              "name": "E-Mail-Entwurf öffnen und Beleg/Rechnung per E-Mail versenden",
+              "name": "Belege und Rechnungen per E-Mail verschicken",
               "values": {
                 "free": "nein",
                 "pro": "ja",
                 "vather": "ja"
               },
-              "note": "Öffnet dein eigenes E-Mail-Programm mit vorbereitetem Entwurf und Anhang."
+              "note": "Direkt aus GewerbePro über dein eigenes E-Mail-Konto, mit PDF im Anhang; ohne Konto über dein Mailprogramm."
             }
           ]
         },
