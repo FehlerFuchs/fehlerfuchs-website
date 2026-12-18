@@ -4,14 +4,15 @@
 slug: haushaltsmanager
 slug_vorschlag: false
 name: HaushaltsManager
-stand: "2026-11-24"
+stand: "2026-12-18"
 geprueft_von: 36_HaushaltsManager Markt
 # NEU 1.1.3: Fassung nennt 1.1.3, Satz "Neu gegenüber 1.1.2" am Ende ergänzt. NEU 1.1.4: Fassung nennt 1.1.4, Satz "Neu ggü. 1.1.3" am Ende ergänzt.
 # NEU 1.1.5 (23.11.2026, Freigabe [FF_00]): Fassung nennt 1.1.5, Satz "Neu ggü. 1.1.4" am Ende ergänzt; stand und Verarbeitung unverändert.
 # NEU 1.1.6 (24.11.2026, Wort Matthias A über [FF_00], Logbuch [FF_00] #11188): Das Setup liefert die Microsoft-Visual-C++-Laufzeit mit und lädt nichts mehr nach. Entfernt: der Eintrag "Microsoft (aka.ms, Download der Visual-C++-Laufzeit)" unter uebertragungen und die Zeile in fremde_dienste. Geändert: stand, fassung, ein Kommentar unter berechtigungen. Installer 1.1.6 zweistufig signiert (24.11.2026 19:05, SHA-256 58EA1DB2…6A9A). Fremdmaschinentest P1 mit dem signierten Installer bestanden (24.11.2026 19:48 und 20:24). Veröffentlicht 25.11.2026 04:11:14 durch [FF_16] (Tag haushaltsmanager-v1.1.6); einlesen und live setzen jetzt freigegeben.
+# NEU 1.1.7 (18.12.2026, Release-Text: Wort Matthias „A Text so, jetzt“ über [FF_00], Logbuch #14785): Fassung nennt 1.1.7, Satz "Neu ggü. 1.1.6" am Ende ergänzt, stand geändert. Verarbeitung, Übertragungen und Dienste unverändert. Geprüft am Quellstand 48eb648 (1.1.7+49): zwischen 7ede3b3 und 48eb648 ändern sich in lib acht Dateien (Anzeige, Diagramme, Druck, Versionsnummer), keine Zeile mit Lizenz, URL oder Netzverbindung. Installer zweistufig signiert (SHA-256 78BB20D8…9425), P1 bestanden 17.12.2026 (#14777), veröffentlicht 18.12.2026 06:49:08 durch [FF_16] (Tag haushaltsmanager-v1.1.7, #14788).
 fassung: >-
-  Gilt für 1.1.6. Am gebauten Produkt 1.1.6+47 geprüft (Quellstand 7ede3b3); 1.1.6 ändert das Setup und einen Lizenzhinweis in der App,
-  der Programmablauf ist unverändert (Produktfassung ohne private Daten,
+  Gilt für 1.1.7. Am gebauten Produkt 1.1.7+49 geprüft (Quellstand 48eb648); 1.1.7 ändert Anzeige, Diagramme und Druck,
+  der Umgang mit Daten ist unverändert (Produktfassung ohne private Daten,
   sauberer Vermarktungs-Fork). Windows-Desktop-Tool (Flutter/Dart), lokal. Installer, Programmdatei,
   Deinstaller und alle mitgelieferten Programmbibliotheken sind mit der FehlerFuchs-Signatur versehen
   (zweistufig signiert). Neu ggü. 1.1.1: eigener Datenordner (%APPDATA%\FehlerFuchs\HaushaltsManager\)
@@ -28,6 +29,8 @@ fassung: >-
   Neu ggü. 1.1.5: Das Setup liefert die drei Dateien der Microsoft-Visual-C++-Laufzeit (unverändert, von Microsoft signiert) im Programmordner mit
   und lädt nichts mehr von Microsoft nach; damit entfällt auch die Abfrage von Windows nach Administratorrechten. Die Dateien stehen unter
   „Alle Lizenzen anzeigen“. Keine neue Verarbeitung von Nutzerdaten; eine Datenverbindung (Download der Laufzeit) weniger.
+  Neu ggü. 1.1.6: Korrekturen an Diagrammen, Jahresvergleich, Druckansicht und Haushaltsbuch-Anzeige. Keine neue Verarbeitung,
+  keine neue Datenverbindung, keine Übermittlung.
 
 lokal_only: false   # optionale, standardmäßig ausgeschaltete Datenverbindungen + eine minimale Lizenzprüfung, siehe uebertragungen
 

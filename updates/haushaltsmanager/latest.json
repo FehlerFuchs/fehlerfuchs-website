@@ -1,6 +1,6 @@
 {
-  "version": "1.1.6",
-  "download_url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/haushaltsmanager-v1.1.6/FehlerFuchs_HaushaltsManager_Setup_1.1.6.exe",
-  "sha256": "58ea1db2a7fb2649954eae243d2dbc4898c1e2cc56648082f87edf86e2546a9a",
-  "notes": "HaushaltsManager 1.1.6 – Installation ohne Rechteabfrage\n- Neu: Das Setup bringt die Microsoft Visual C++ Runtime jetzt selbst mit. Es lädt nichts mehr von Microsoft nach, und Windows fragt dabei nicht mehr nach Administratorrechten. Die Installation läuft damit auch auf Computern ohne diese Runtime ohne Administratorrechte durch.\n- Neu: Unter „Alle Lizenzen anzeigen“ steht jetzt auch die mitgelieferte Microsoft-Laufzeit.\n- An deinen Daten und am Programmablauf ändert sich nichts."
+  "version": "1.1.7",
+  "download_url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/haushaltsmanager-v1.1.7/FehlerFuchs_HaushaltsManager_Setup_1.1.7.exe",
+  "sha256": "78bb20d8ac1044d706900c0c9ea7511a8ab4c70bf744316652e1b4a8cb319425",
+  "notes": "HaushaltsManager 1.1.7 – Diagramme, Jahresvergleich und Druck\n- Behoben: Ein Monat ohne Messwert zählt nicht mehr als 0. Linien setzen dort aus, Durchschnitt und Jahresvergleich rechnen nur mit echten Werten.\n- Verbessert: Der Vergleich zum Vorjahr zeigt die Jahreszahlen und rechnet die Prozentzahl nur über Monate, die in beiden Jahren einen Wert haben. Wie viele Monate das sind, steht dabei.\n- Verbessert: Diagramme schreiben Zahlen deutsch („2.000“ statt „2K“). Die Durchschnittswerte stehen über dem Diagramm und nicht mehr in den Linien.\n- Behoben: Beim Drucken einer Grafik richtet sich die Seite nach dem Format im Druckdialog (Vorgabe quer). Der Durchschnitt steht mit der richtigen Einheit da, bei Wasser also in m³.\n- Behoben: Im Haushaltsbuch sind die vier Kacheln, lange Einträge in Auswahlfeldern und Etiketten auch in kleineren Fenstern lesbar.\n- An deinen Daten ändert sich nichts."
 }

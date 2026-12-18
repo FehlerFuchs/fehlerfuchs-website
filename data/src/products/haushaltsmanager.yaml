@@ -78,6 +78,31 @@ editions:
 # Erste öffentliche, signierte Windows-Fassung. sha256/Bytes lokal am signierten
 # Artefakt UND gegen das GitHub-Asset gegengeprüft (byte-identisch, signtool /pa OK).
 releases:
+  # 1.1.7 (18.12.2026, App 1.1.7+49): ERGEBNIS P5 [FF_16] 06:51:33 (Release haushaltsmanager-v1.1.7 veröffentlicht 06:49:08 auf
+  # „push HM“ von Matthias, #14788; Release-Text FREIGABE [FF_00] #14785). AUFTRAG [FF_00] 07:04:40. Von [FF_10] gegen GitHub
+  # nachgemessen: kein Entwurf, keine Vorabversion, ein Asset 20.899.296 B, GitHub-Digest sha256 78bb20d8…9425 = Angabe [FF_16].
+  # Achtung: Installer 1.1.7+48 heißt gleich, wurde nicht veröffentlicht; zuordnen nur über sha256. notes wortgleich aus der
+  # Release-Seite, nichts erfunden (P8).
+  - version: "1.1.7"
+    date: "2026-12-18"
+    channel: stable
+    os: windows
+    url: https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/haushaltsmanager-v1.1.7/FehlerFuchs_HaushaltsManager_Setup_1.1.7.exe
+    filename: FehlerFuchs_HaushaltsManager_Setup_1.1.7.exe
+    size:
+      bytes: 20899296
+      label: "19,9 MB"
+      source: GitHub-Release-Asset
+    sha256: "78bb20d8ac1044d706900c0c9ea7511a8ab4c70bf744316652e1b4a8cb319425"
+    signed: true
+    notes: |-
+      HaushaltsManager 1.1.7 – Diagramme, Jahresvergleich und Druck
+      - Behoben: Ein Monat ohne Messwert zählt nicht mehr als 0. Linien setzen dort aus, Durchschnitt und Jahresvergleich rechnen nur mit echten Werten.
+      - Verbessert: Der Vergleich zum Vorjahr zeigt die Jahreszahlen und rechnet die Prozentzahl nur über Monate, die in beiden Jahren einen Wert haben. Wie viele Monate das sind, steht dabei.
+      - Verbessert: Diagramme schreiben Zahlen deutsch („2.000“ statt „2K“). Die Durchschnittswerte stehen über dem Diagramm und nicht mehr in den Linien.
+      - Behoben: Beim Drucken einer Grafik richtet sich die Seite nach dem Format im Druckdialog (Vorgabe quer). Der Durchschnitt steht mit der richtigen Einheit da, bei Wasser also in m³.
+      - Behoben: Im Haushaltsbuch sind die vier Kacheln, lange Einträge in Auswahlfeldern und Etiketten auch in kleineren Fenstern lesbar.
+      - An deinen Daten ändert sich nichts.
   # 1.1.6 (25.11.2026, App 1.1.6+47): Meldung [FF_16] Code Signing (ERGEBNIS 04:12:45, Release haushaltsmanager-v1.1.6 veröffentlicht
   # 04:11:14 auf „push haushaltsmanager“ von Matthias, Wort „A: Text so, push“, Logbuch [FF_00] #11253). Freigabe [FF_00] 04:31:40 (#11277)
   # nennt Update-Dateien und Produktseite. Reihenfolge eingehalten: Datenschutztext 1.1.6 vorher live (website 38c6e45, 04:30). Von [FF_10]

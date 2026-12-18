@@ -29,6 +29,20 @@
 
 meldungen:
 
+  # HaushaltsManager 1.1.7, Windows: GitHub-Release 18.12.2026 06:49:08 (P5 [FF_16] #14788, AUFTRAG [FF_00] 07:04:40).
+  # 'version: 1.1.7' bindet die Meldung an den releases-Eintrag. Text aus dem freigegebenen Release-Text (#14785), für
+  # Besucher gekürzt, nichts erfunden (P8). Nachgezogen nach Parameter Nr. 14, Deploy auf Wort Matthias (Nr. 15).
+  - id: haushaltsmanager-1-1-7
+    typ: update
+    produkt: haushaltsmanager
+    version: "1.1.7"
+    titel: "HaushaltsManager 1.1.7: Diagramme, Jahresvergleich und Druck"
+    text: >-
+      HaushaltsManager 1.1.7 ist da. Ein Monat ohne Messwert zählt nicht mehr als 0: Linien setzen dort aus, und
+      Durchschnitt und Jahresvergleich rechnen nur mit echten Werten. Der Vergleich zum Vorjahr zeigt die Jahreszahlen
+      und sagt, über wie viele Monate er rechnet. Diagramme schreiben Zahlen deutsch („2.000“ statt „2K“), und beim
+      Drucken richtet sich die Seite nach dem Format im Druckdialog. An deinen Daten ändert sich nichts.
+
   # AppInsight 1.0.4 (versionCode 8). Play-Store-App: kein Release im Modell. Live seit 17.12.2026 19:46 (Console),
   # öffentlicher Store 20:41 gemessen, P5-Meldung [FF_13] 20:44:50. Text aus dem „Was ist neu“ (de-DE, 353 Zeichen,
   # von [FF_13] wortgleich verglichen), für Besucher geschrieben, nichts erfunden (P8). KEINE Buildnummer.

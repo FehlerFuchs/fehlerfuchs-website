@@ -1,8 +1,22 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-17T20:51:25+01:00",
+  "generiert": "2026-12-18T07:05:39+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
+    {
+      "id": "haushaltsmanager-1-1-7",
+      "typ": "update",
+      "produkt": "haushaltsmanager",
+      "version": "1.1.7",
+      "titel": "HaushaltsManager 1.1.7: Diagramme, Jahresvergleich und Druck",
+      "text": "HaushaltsManager 1.1.7 ist da. Ein Monat ohne Messwert zählt nicht mehr als 0: Linien setzen dort aus, und Durchschnitt und Jahresvergleich rechnen nur mit echten Werten. Der Vergleich zum Vorjahr zeigt die Jahreszahlen und sagt, über wie viele Monate er rechnet. Diagramme schreiben Zahlen deutsch („2.000“ statt „2K“), und beim Drucken richtet sich die Seite nach dem Format im Druckdialog. An deinen Daten ändert sich nichts.",
+      "datum": "2026-12-18",
+      "datumQuelle": "Release 1.1.7",
+      "wege": {
+        "download": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/haushaltsmanager-v1.1.7/FehlerFuchs_HaushaltsManager_Setup_1.1.7.exe",
+        "kauf": "https://www.checkout-ds24.com/product/721203"
+      }
+    },
     {
       "id": "appinsight-1-0-4",
       "typ": "update",
