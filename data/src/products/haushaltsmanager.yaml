@@ -350,50 +350,51 @@ media:
     alt: HaushaltsManager – von FehlerFuchs
     width: 2350
     height: 372
-  # Aufnahmen HaushaltsManager 1.1.3 (App 1.1.3+44, Rohbilder [FF_36], aufbereitet von [FF_01], erfundene Daten).
-  # Freigabe Matthias 04.11.2026 (#8948) mit weichgezeichneten Drittanbieter-Angaben in Bild 01 und 02;
-  # Ausliefern-Wort [FF_00] 04.11.2026. Alt-Texte von [FF_01], nur was zu sehen ist; Prüfsummen gegen _SHA256.txt gleich.
+  # Aufnahmen HaushaltsManager 1.1.7 (Webbilder [FF_01], HANDOFF 18.12.2026 07:09:18, Logbuch #14800; erfundene Daten).
+  # Freigabe Matthias „B Sieben, ohne Druckseite“ über [FF_00] (#14797); Bild 08 (Druckseite) bewusst nicht eingebaut.
+  # Dateien unverändert übernommen, Prüfsummen und Maße von [FF_10] gegen den HANDOFF gemessen. Alt-Texte und Titel aus dem
+  # HANDOFF (nur was zu sehen ist); Titel Bild 02 neu, weil das Bild jetzt den Vorjahresvergleich zeigt.
   screenshots:
     - src: /img/screenshots/haushaltsmanager/desktop-01-uebersicht.png
-      alt: "Bildschirmabzug der Übersicht des HaushaltsManagers: Karten für Strom, Gas, Wasser und aktive Verträge, Hinweise auf anstehende Kündigungsfristen, monatlicher Rahmen und nächstes Vorhaben"
-      width: 1200
-      height: 638
+      alt: "Bildschirmabzug der Übersicht des HaushaltsManagers: Begrüßung, Hinweis auf die Testphase und Karten für Strom, Gas, Wasser und aktive Verträge mit Kündigungsterminen"
+      width: 912
+      height: 400
       geraet: desktop
       titel: "Die Übersicht"
     - src: /img/screenshots/haushaltsmanager/desktop-02-zaehlerstaende.png
-      alt: "Bildschirmabzug der Zählerstände: Strom-Zählerstand, Tagesbezug und Verbrauchsverlauf als Linie"
-      width: 1200
-      height: 638
+      alt: "Bildschirmabzug aus den Zählerständen: monatlicher Stromverbrauch 2026 im Vergleich zum Vorjahr als Säulen"
+      width: 912
+      height: 417
       geraet: desktop
-      titel: "Zählerstände und Verbrauchsverlauf"
+      titel: "Zählerstände: Vergleich zum Vorjahr"
     - src: /img/screenshots/haushaltsmanager/desktop-03-vertraege.png
-      alt: "Bildschirmabzug der Vertragsliste: fünf aktive Verträge mit Preisen und Kündigungsfristen"
-      width: 1200
-      height: 638
+      alt: "Bildschirmabzug der Vertragsliste: fünf aktive Verträge mit Preisen und Kündigungsterminen"
+      width: 1152
+      height: 790
       geraet: desktop
       titel: "Verträge mit Kündigungsfristen"
     - src: /img/screenshots/haushaltsmanager/desktop-04-haushaltsbuch.png
-      alt: "Bildschirmabzug des Haushaltsbuchs: Einnahmen, feste Ausgaben, variables Budget und Kreisdiagramme"
-      width: 1200
-      height: 638
+      alt: "Bildschirmabzug des Haushaltsbuchs: Kacheln für Einnahmen, feste Ausgaben, Sparen und monatliches Budget, darunter variables Budget und Kredite"
+      width: 1152
+      height: 743
       geraet: desktop
       titel: "Das Haushaltsbuch"
     - src: /img/screenshots/haushaltsmanager/desktop-05-vorhaben.png
       alt: "Bildschirmabzug der priorisierten Vorhabenliste mit drei geplanten Anschaffungen"
       width: 1200
-      height: 638
+      height: 356
       geraet: desktop
       titel: "Vorhaben planen"
     - src: /img/screenshots/haushaltsmanager/desktop-06-meine-familie.png
       alt: "Bildschirmabzug der Haushaltsmitglieder: drei erfundene Personen und der Hinweis, wofür die Daten verwendet werden"
       width: 1200
-      height: 638
+      height: 356
       geraet: desktop
       titel: "Meine Familie"
     - src: /img/screenshots/haushaltsmanager/desktop-07-auswertungen.png
-      alt: "Bildschirmabzug der Auswertungen: Kennzahlen zum Stromverbrauch, Säulen für Verbrauch, Kosten und Abschlag"
-      width: 1200
-      height: 638
+      alt: "Bildschirmabzug aus den Auswertungen: Energie- und Verbrauchsverlauf 2026 als Säulen je Monat"
+      width: 912
+      height: 437
       geraet: desktop
       titel: "Auswertungen"
 

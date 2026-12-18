@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-18T07:05:39+01:00",
+  "generiert": "2026-12-18T07:10:09+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "produkte": [
     {
@@ -2366,33 +2366,33 @@
         "screenshots": [
           {
             "src": "/img/screenshots/haushaltsmanager/desktop-01-uebersicht.png",
-            "alt": "Bildschirmabzug der Übersicht des HaushaltsManagers: Karten für Strom, Gas, Wasser und aktive Verträge, Hinweise auf anstehende Kündigungsfristen, monatlicher Rahmen und nächstes Vorhaben",
-            "width": 1200,
-            "height": 638,
+            "alt": "Bildschirmabzug der Übersicht des HaushaltsManagers: Begrüßung, Hinweis auf die Testphase und Karten für Strom, Gas, Wasser und aktive Verträge mit Kündigungsterminen",
+            "width": 912,
+            "height": 400,
             "geraet": "desktop",
             "titel": "Die Übersicht"
           },
           {
             "src": "/img/screenshots/haushaltsmanager/desktop-02-zaehlerstaende.png",
-            "alt": "Bildschirmabzug der Zählerstände: Strom-Zählerstand, Tagesbezug und Verbrauchsverlauf als Linie",
-            "width": 1200,
-            "height": 638,
+            "alt": "Bildschirmabzug aus den Zählerständen: monatlicher Stromverbrauch 2026 im Vergleich zum Vorjahr als Säulen",
+            "width": 912,
+            "height": 417,
             "geraet": "desktop",
-            "titel": "Zählerstände und Verbrauchsverlauf"
+            "titel": "Zählerstände: Vergleich zum Vorjahr"
           },
           {
             "src": "/img/screenshots/haushaltsmanager/desktop-03-vertraege.png",
-            "alt": "Bildschirmabzug der Vertragsliste: fünf aktive Verträge mit Preisen und Kündigungsfristen",
-            "width": 1200,
-            "height": 638,
+            "alt": "Bildschirmabzug der Vertragsliste: fünf aktive Verträge mit Preisen und Kündigungsterminen",
+            "width": 1152,
+            "height": 790,
             "geraet": "desktop",
             "titel": "Verträge mit Kündigungsfristen"
           },
           {
             "src": "/img/screenshots/haushaltsmanager/desktop-04-haushaltsbuch.png",
-            "alt": "Bildschirmabzug des Haushaltsbuchs: Einnahmen, feste Ausgaben, variables Budget und Kreisdiagramme",
-            "width": 1200,
-            "height": 638,
+            "alt": "Bildschirmabzug des Haushaltsbuchs: Kacheln für Einnahmen, feste Ausgaben, Sparen und monatliches Budget, darunter variables Budget und Kredite",
+            "width": 1152,
+            "height": 743,
             "geraet": "desktop",
             "titel": "Das Haushaltsbuch"
           },
@@ -2400,7 +2400,7 @@
             "src": "/img/screenshots/haushaltsmanager/desktop-05-vorhaben.png",
             "alt": "Bildschirmabzug der priorisierten Vorhabenliste mit drei geplanten Anschaffungen",
             "width": 1200,
-            "height": 638,
+            "height": 356,
             "geraet": "desktop",
             "titel": "Vorhaben planen"
           },
@@ -2408,15 +2408,15 @@
             "src": "/img/screenshots/haushaltsmanager/desktop-06-meine-familie.png",
             "alt": "Bildschirmabzug der Haushaltsmitglieder: drei erfundene Personen und der Hinweis, wofür die Daten verwendet werden",
             "width": 1200,
-            "height": 638,
+            "height": 356,
             "geraet": "desktop",
             "titel": "Meine Familie"
           },
           {
             "src": "/img/screenshots/haushaltsmanager/desktop-07-auswertungen.png",
-            "alt": "Bildschirmabzug der Auswertungen: Kennzahlen zum Stromverbrauch, Säulen für Verbrauch, Kosten und Abschlag",
-            "width": 1200,
-            "height": 638,
+            "alt": "Bildschirmabzug aus den Auswertungen: Energie- und Verbrauchsverlauf 2026 als Säulen je Monat",
+            "width": 912,
+            "height": 437,
             "geraet": "desktop",
             "titel": "Auswertungen"
           }
