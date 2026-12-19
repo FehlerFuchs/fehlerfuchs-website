@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-18T07:10:09+01:00",
+  "generiert": "2026-12-19T17:41:47+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "produkte": [
     {
@@ -1633,7 +1633,7 @@
         },
         {
           "question": "Welche Systemvoraussetzungen hat GewerbePro?",
-          "answer": "Windows 10 oder 11 (64-Bit). Die Installation läuft im Benutzerprofil und braucht keine Administratorrechte. Zusätzliche Software ist nicht nötig: Die erforderliche Visual-C++-Runtime ist im Installer enthalten (auf frischem Windows getestet). Für die tägliche Arbeit ist kein Internet nötig; die Pro-Lizenz meldet sich nur spätestens alle 30 Tage einmal kurz beim Lizenzserver. Der Installer ist rund 110 MB groß; deine Daten liegen lokal in deinem Benutzerprofil. Das Programm ist digital signiert (Herausgeber FehlerFuchs); bei einem neuen Download kann Windows SmartScreen anfangs trotzdem warnen, bis sich die Bekanntheit aufgebaut hat."
+          "answer": "Windows 10 oder 11 (64-Bit). Die Installation läuft im Benutzerprofil und braucht keine Administratorrechte. Zusätzliche Software ist nicht nötig: Die erforderliche Visual-C++-Runtime ist im Installer enthalten (auf frischem Windows getestet). Für die tägliche Arbeit ist kein Internet nötig; die Pro-Lizenz meldet sich nur spätestens alle 30 Tage einmal kurz beim Lizenzserver. Der Installer ist rund 160 MB groß; deine Daten liegen lokal in deinem Benutzerprofil. Das Programm ist digital signiert (Herausgeber FehlerFuchs); bei einem neuen Download kann Windows SmartScreen anfangs trotzdem warnen, bis sich die Bekanntheit aufgebaut hat."
         }
       ],
       "media": {

@@ -1,6 +1,6 @@
 slug: gewerbepro
 name: FehlerFuchs GewerbePro
-stand: "2026-11-19"
+stand: "2026-12-19"
 geprueft_von: 29_GewerbePro
 fassung: "1.1.5"
 
@@ -83,6 +83,19 @@ auf_dem_geraet:
     wo: Unterordner companion_eingang des Datenordners
     beleg: 20_Engine/gewerbepro_core/engine_api.py _companion_eingang,
       companion_import_commit
+  - was: >-
+      Diagnose-Protokoll (ab 1.1.8) – beim Öffnen von Dateien, Ordnern und
+      Adressen: Zeitpunkt, Prozessnummer des Programms, Art des Ziels (zum
+      Beispiel „Datei .pdf“ oder „Adresse https“), Ergebnis und ob das Fenster
+      danach weiter gezeichnet wurde. Vollständige Namen, Pfade, Adressen und
+      Inhalte stehen nicht darin. Als Art gilt die Endung nach dem letzten Punkt
+      (höchstens fünf Zeichen); heißt ein Ordner zum Beispiel „Fa.Kurz“, steht
+      dort „.kurz“. Das Protokoll wird nicht übertragen und nicht in die
+      Sicherungen von GewerbePro aufgenommen
+    wo: >-
+      Textdatei oeffnen.log im Ordner %APPDATA%\FehlerFuchs\GewerbePro\Diagnose,
+      höchstens etwa 256 KB, danach entfällt die ältere Hälfte
+    beleg: 21_App_Flutter/gewerbepro_desktop/lib/ui/ff_diagnose.dart; ff_oeffnen.dart
 
 # Windows-Desktop-Anwendung – keine App-Store-Berechtigungen; hier die
 # tatsächlich benötigten Zugriffe.
@@ -235,7 +248,10 @@ loeschung: >-
   stehen. GewerbePro zeigt dir vorher, was gelöscht wird und was bleibt. Die
   Deinstallation entfernt das Programm; der Datenordner (%APPDATA%\FehlerFuchs\GewerbePro\Daten)
   mit Datenbank, Exporten und Backups bleibt bestehen und kann vom Nutzer
-  gelöscht werden. Nach dem Wechsel von 1.0.0 auf 1.1.0 löscht die Anwendung die
+  gelöscht werden. Das Diagnose-Protokoll
+  (%APPDATA%\FehlerFuchs\GewerbePro\Diagnose\oeffnen.log) liegt außerhalb des
+  Datenordners: „Alle Geschäftsdaten löschen“ und die Deinstallation entfernen es
+  nicht, du kannst es jederzeit von Hand löschen. Nach dem Wechsel von 1.0.0 auf 1.1.0 löscht die Anwendung die
   alte Kopie im Programmordner beim nächsten Start selbst, sofern sie der
   geprüften Übertragung entspricht; ein älterer Stand in %APPDATA% bleibt als
   Daten_vor_Umzug_<Zeit> erhalten. Eine hinterlegte Lizenz lässt sich in den

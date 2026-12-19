@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-18T07:05:39+01:00",
+  "generiert": "2026-12-19T17:41:47+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "steckbriefe": [
     {
@@ -482,7 +482,7 @@
     {
       "slug": "gewerbepro",
       "name": "FehlerFuchs GewerbePro",
-      "stand": "2026-11-19",
+      "stand": "2026-12-19",
       "geprueft_von": "29_GewerbePro",
       "fassung": "1.1.5",
       "lokal_only": false,
@@ -546,6 +546,11 @@
           "was": "vom Handy empfangene Companion-Pakete und die Empfangsbestätigungen (verschlüsselt, AES-256-GCM)",
           "wo": "Unterordner companion_eingang des Datenordners",
           "beleg": "20_Engine/gewerbepro_core/engine_api.py _companion_eingang, companion_import_commit"
+        },
+        {
+          "was": "Diagnose-Protokoll (ab 1.1.8) – beim Öffnen von Dateien, Ordnern und Adressen: Zeitpunkt, Prozessnummer des Programms, Art des Ziels (zum Beispiel „Datei .pdf“ oder „Adresse https“), Ergebnis und ob das Fenster danach weiter gezeichnet wurde. Vollständige Namen, Pfade, Adressen und Inhalte stehen nicht darin. Als Art gilt die Endung nach dem letzten Punkt (höchstens fünf Zeichen); heißt ein Ordner zum Beispiel „Fa.Kurz“, steht dort „.kurz“. Das Protokoll wird nicht übertragen und nicht in die Sicherungen von GewerbePro aufgenommen",
+          "wo": "Textdatei oeffnen.log im Ordner %APPDATA%\\FehlerFuchs\\GewerbePro\\Diagnose, höchstens etwa 256 KB, danach entfällt die ältere Hälfte",
+          "beleg": "21_App_Flutter/gewerbepro_desktop/lib/ui/ff_diagnose.dart; ff_oeffnen.dart"
         }
       ],
       "berechtigungen": [
@@ -681,7 +686,7 @@
       "werbung": false,
       "absturzberichte": false,
       "daten_an_dritte_verkauft": false,
-      "loeschung": "Alle Daten liegen auf dem Gerät. In den Einstellungen löscht „Alle Geschäftsdaten löschen“ nach deiner Auswahl: standardmäßig Kunden, Angebote, Aufträge, Belege, Termine, Aufgaben, Notizen, Projekte, Artikel- und Leistungsvorlagen und das Logbuch sowie Rechnungsentwürfe und Rechnungen, die nicht mehr aufbewahrt werden müssen. Zusätzlich kannst du Anlagen und Fahrtenbuch, Postfach-Konten, Einstellungen, Exporte, Belegablage und Sicherungen mitlöschen. Rechnungen, die du gesetzlich aufbewahren musst, bleiben dabei erhalten: jede ausgestellte Rechnung, auch eine stornierte, bis zum Ende des achten Jahres nach dem Rechnungsjahr (§ 147 AO, § 14b UStG), samt Positionen, Zahlungen, Mahnungen, Gutschriften, zugehörigen Buchungen und den Kunden, Aufträgen und Projekten, die zu diesen Rechnungen gehören; solange es solche Rechnungen gibt, bleiben auch Exporte, Belegablage und Sicherungen stehen. GewerbePro zeigt dir vorher, was gelöscht wird und was bleibt. Die Deinstallation entfernt das Programm; der Datenordner (%APPDATA%\\FehlerFuchs\\GewerbePro\\Daten) mit Datenbank, Exporten und Backups bleibt bestehen und kann vom Nutzer gelöscht werden. Nach dem Wechsel von 1.0.0 auf 1.1.0 löscht die Anwendung die alte Kopie im Programmordner beim nächsten Start selbst, sofern sie der geprüften Übertragung entspricht; ein älterer Stand in %APPDATA% bleibt als Daten_vor_Umzug_<Zeit> erhalten. Eine hinterlegte Lizenz lässt sich in den Einstellungen vom Gerät lösen.",
+      "loeschung": "Alle Daten liegen auf dem Gerät. In den Einstellungen löscht „Alle Geschäftsdaten löschen“ nach deiner Auswahl: standardmäßig Kunden, Angebote, Aufträge, Belege, Termine, Aufgaben, Notizen, Projekte, Artikel- und Leistungsvorlagen und das Logbuch sowie Rechnungsentwürfe und Rechnungen, die nicht mehr aufbewahrt werden müssen. Zusätzlich kannst du Anlagen und Fahrtenbuch, Postfach-Konten, Einstellungen, Exporte, Belegablage und Sicherungen mitlöschen. Rechnungen, die du gesetzlich aufbewahren musst, bleiben dabei erhalten: jede ausgestellte Rechnung, auch eine stornierte, bis zum Ende des achten Jahres nach dem Rechnungsjahr (§ 147 AO, § 14b UStG), samt Positionen, Zahlungen, Mahnungen, Gutschriften, zugehörigen Buchungen und den Kunden, Aufträgen und Projekten, die zu diesen Rechnungen gehören; solange es solche Rechnungen gibt, bleiben auch Exporte, Belegablage und Sicherungen stehen. GewerbePro zeigt dir vorher, was gelöscht wird und was bleibt. Die Deinstallation entfernt das Programm; der Datenordner (%APPDATA%\\FehlerFuchs\\GewerbePro\\Daten) mit Datenbank, Exporten und Backups bleibt bestehen und kann vom Nutzer gelöscht werden. Das Diagnose-Protokoll (%APPDATA%\\FehlerFuchs\\GewerbePro\\Diagnose\\oeffnen.log) liegt außerhalb des Datenordners: „Alle Geschäftsdaten löschen“ und die Deinstallation entfernen es nicht, du kannst es jederzeit von Hand löschen. Nach dem Wechsel von 1.0.0 auf 1.1.0 löscht die Anwendung die alte Kopie im Programmordner beim nächsten Start selbst, sofern sie der geprüften Übertragung entspricht; ein älterer Stand in %APPDATA% bleibt als Daten_vor_Umzug_<Zeit> erhalten. Eine hinterlegte Lizenz lässt sich in den Einstellungen vom Gerät lösen.",
       "besonderheiten": "Die Anwendung arbeitet offline-first: Alle Geschäftsdaten bleiben in einer lokalen Datenbank auf dem Rechner, es gibt keinen Server, der Inhalte speichert. Ein Benutzerkonto wird nicht angelegt; die Vollversion wird über einen Lizenzschlüssel freigeschaltet, wobei die dabei verwendete Gerätekennung zufällig erzeugt wird und keine Hardware-Merkmale enthält. Es werden keine Nutzungsdaten ausgewertet, keine Werbung eingeblendet und keine Absturzberichte verschickt; der „Support-Bericht“ erzeugt lediglich ein PDF auf dem Rechner, das der Nutzer selbst versendet. Mit der Begleit-App „GewerbePro Companion“ tauscht die Anwendung auf Wunsch Daten aus – per USB-Kabel oder über einen vom Nutzer gewählten Ordner, verschlüsselt und ohne FehlerFuchs-Server. Ab 1.1.5 kann der Nutzer seine Datenbank und seine Sicherungen verschlüsseln; die Anwendung sichert beim Beenden automatisch auf dem eigenen Rechner (optional zusätzlich in einen selbst gewählten Ordner); dabei entsteht keine neue Übermittlung, und FehlerFuchs erhält weder Schlüssel noch Passwörter noch Sicherungen.",
       "vorhandener_text": "Datenschutzhinweise, Kurzfassung, EULA und Haftungshinweise liegen im Programmordner (20_Engine/rechtstexte) und sind unter „Info & Rechtliches“ offline im Volltext lesbar; dort verweist die Anwendung zusätzlich auf https://fehlerfuchs.eu/datenschutz/.",
       "offene_fragen": "Keine. Lizenzserver: keine IP-Zugriffsprotokolle, Containerlogs größenbegrenzt (Auskunft [FF_11], 24.09.2026). Update-Abruf und Download laufen über GitHub (USA, SCC + EU-US DPF); FehlerFuchs führt dafür keine Zugriffsprotokolle (Auskunft [FF_10], 24.09.2026). Was openholidaysapi.org protokolliert, regelt dessen Betreiber (https://legal.stueber.de/privacy.php).",
