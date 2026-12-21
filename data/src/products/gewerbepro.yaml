@@ -599,7 +599,7 @@ faq:
     answer: >-
       Windows 10 oder 11 (64-Bit). Die Installation läuft im Benutzerprofil und braucht
       keine Administratorrechte. Zusätzliche Software ist nicht nötig: Die erforderliche
-      Visual-C++-Runtime ist im Installer enthalten (auf frischem Windows getestet). Für die tägliche Arbeit ist kein Internet nötig; die Pro-Lizenz meldet sich nur spätestens alle 30 Tage einmal kurz beim Lizenzserver. Der Installer ist rund 160 MB groß; deine Daten liegen lokal in deinem
+      Visual-C++-Runtime ist im Installer enthalten (auf frischem Windows getestet). Für die tägliche Arbeit ist kein Internet nötig. Die Pro-Lizenz gleicht sich beim Programmstart kurz mit dem Lizenzserver ab; ohne Internet läuft sie bis zu 30 Tage weiter. Der Installer ist rund 160 MB groß; deine Daten liegen lokal in deinem
       Benutzerprofil. Das Programm ist digital signiert (Herausgeber
       FehlerFuchs); bei einem neuen Download kann Windows SmartScreen anfangs trotzdem
       warnen, bis sich die Bekanntheit aufgebaut hat.
