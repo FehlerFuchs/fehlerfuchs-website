@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-21",
   "products": [
     {
       "slug": "gewerbepro",
@@ -57,17 +57,17 @@
     {
       "slug": "orgafuchs",
       "name": "FehlerFuchs OrgaFuchs",
-      "version": "1.15.0",
-      "date": "2026-12-12",
+      "version": "1.15.5",
+      "date": "2026-12-21",
       "channel": "stable",
       "os": "windows",
-      "url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.15.0/FehlerFuchs_OrgaFuchs_Setup_1.15.0.exe",
-      "filename": "FehlerFuchs_OrgaFuchs_Setup_1.15.0.exe",
-      "sizeLabel": "17,4 MB",
-      "sha256": "056c28d99d283097689b3ead16ca107672df7cec468c0740580ed7d526d15310",
+      "url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.15.5/FehlerFuchs_OrgaFuchs_Setup_1.15.5.exe",
+      "filename": "FehlerFuchs_OrgaFuchs_Setup_1.15.5.exe",
+      "sizeLabel": "17,5 MB",
+      "sha256": "5198c0acdac0ca6d164fa8bfd4c4d87217a66e6fba91563bf4f687bc28124493",
       "signed": true,
       "page": "https://fehlerfuchs.eu/produkte/orgafuchs/",
-      "notes": "OrgaFuchs 1.15.0\nNeu\n- Termine und Notizen bekommen ein eigenes Kennzeichen – eine Farbe für das Symbol oder ein Emoji, zum Beispiel 🦷 für den Zahnarzt.\n- Fixtermin: Wichtige Termine werden bei der Dienstplanung beachtet. Wer an dem Tag einen Dienst einträgt, sieht vorher einen Hinweis; überschneidet sich der Dienst mit dem Termin, kommt eine deutliche Warnung – eintragen geht trotzdem.\n- Die Marke „Konflikt“ zeigt im Kalender die Tage, an denen ein Dienst einen Fixtermin überschneidet.\n- Farbwahl in zwei Teilen – Farbkreis und Farben nach Gruppen – für Dienste (Hintergrund und Schrift) und Bereiche.\nKorrekturen\n- Termine, Notizen und Dienste stehen auf allen Geräten am richtigen Tag, auch in einer anderen Zeitzone.\n- „Personen hinzufügen oder ändern“ behält eigene Dienstzeiten und Farben und weiß weiter, wem das Gerät gehört.\n- Der Kalender zeigt den Namen des Familienplans gleich nach dem Verbinden, ohne Neustart; die Startseite zeigt sofort den richtigen Haushalt.\n- Im Schnelleintrag ist bei nur einer Person diese gleich ausgewählt; lange Dienstnamen werden nicht mehr mitten im Wort getrennt.",
+      "notes": "OrgaFuchs 1.15.5\nNeu\n- Ein Druckdialog für alles: Oben steht der Zeitraum mit „Ändern“, darunter voriger, gezeigter und nächster Monat zum Antippen.\n- Vorschau vor dem Drucken; von dort drucken oder als Bild oder PDF teilen.\n- Genau die gezeigten Tage oder Wochen drucken.\n- Eigene Druckvorlagen mit Namen und eine Legende unter dem Plan.\n- Wählt im Assistenten eine weitere Person einen Bereich, den schon jemand hat, bekommt sie die dort angelegten Dienste.\nKorrekturen\n- Drucken nimmt jetzt den Zeitraum, den der Kalender zeigt, auch in Tag, Woche und 2 Wochen. Vorher kam der aktuelle Monat.\n- Haben zwei Personen einen gleichnamigen Bereich, gehen neue und geänderte Dienste im Assistenten nicht mehr verloren.\n- Wer den Assistenten nur durchklickt oder ohne Änderung speichert, ändert keine Dienstzeit mehr.\n- Ein Kürzel lässt sich in einem Bereich nicht mehr doppelt vergeben.\n- „Fertig – zu meinem Planer“ führt aus „Anpassen“ direkt in den Planer.\nVerbessert\n- Kürzere Druckeinstellungen; „Letzte PDFs“ zeigt lesbare Namen.",
       "windowsDisplayNames": [
         "OrgaFuchs",
         "FehlerFuchs OrgaFuchs"

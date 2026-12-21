@@ -85,6 +85,21 @@ meldungen:
       Fassung. Ohne deinen Klick verbindet sich PDFuchs weiterhin mit nichts. Außerdem nennt der Offline-Status alle Wege,
       auf denen PDFuchs auf deinen Wunsch eine Verbindung herstellt, und ausgewählte Filterknöpfe sind besser lesbar.
 
+  # OrgaFuchs 1.15.5, Windows: veröffentlicht 21.12.2026 04:59:57 (P5 [FF_16] 05:00:46, #15025), AUFTRAG [FF_00] #15032.
+  # An den releases-Eintrag gebunden. Text nur aus den Release-Notes, für Besucher (Regel 12), nichts erfunden (P8).
+  # Android nicht genannt, KEINE Buildnummer.
+  - id: orgafuchs-1-15-5
+    typ: update
+    produkt: orgafuchs
+    version: "1.15.5"
+    titel: "OrgaFuchs 1.15.5 für Windows: ein Druckdialog mit Vorschau"
+    text: >-
+      OrgaFuchs 1.15.5 ist für Windows da. Drucken geht jetzt über einen Dialog für alles: Oben steht der Zeitraum,
+      darunter voriger, gezeigter und nächster Monat zum Antippen. Eine Vorschau zeigt den Ausdruck vorher; von dort
+      druckst du oder teilst ihn als Bild oder PDF. Du kannst genau die gezeigten Tage oder Wochen drucken und eigene
+      Druckvorlagen mit Namen und einer Legende anlegen. Dazu kommen Korrekturen im Assistenten: Dienste in
+      gleichnamigen Bereichen gehen nicht mehr verloren, und wer nur durchklickt, ändert keine Dienstzeit mehr.
+
   # OrgaFuchs 1.15.0, Windows und Android gemeinsam: Windows veröffentlicht 12.12.2026 18:29 (P5 [FF_16] #13810),
   # Android live 12.12.2026 21:41 (P5 [FF_13] #13909). An den Windows-releases-Eintrag gebunden (gleiches Datum).
   # Entscheidung [FF_00] nach Vollmacht #13890 (Neuigkeit A, Wortlaut der VORLAGE [FF_10] 13.12.2026), Deploy auf

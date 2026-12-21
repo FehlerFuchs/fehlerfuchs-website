@@ -1,8 +1,22 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-18T07:05:39+01:00",
+  "generiert": "2026-12-21T05:03:22+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
+    {
+      "id": "orgafuchs-1-15-5",
+      "typ": "update",
+      "produkt": "orgafuchs",
+      "version": "1.15.5",
+      "titel": "OrgaFuchs 1.15.5 für Windows: ein Druckdialog mit Vorschau",
+      "text": "OrgaFuchs 1.15.5 ist für Windows da. Drucken geht jetzt über einen Dialog für alles: Oben steht der Zeitraum, darunter voriger, gezeigter und nächster Monat zum Antippen. Eine Vorschau zeigt den Ausdruck vorher; von dort druckst du oder teilst ihn als Bild oder PDF. Du kannst genau die gezeigten Tage oder Wochen drucken und eigene Druckvorlagen mit Namen und einer Legende anlegen. Dazu kommen Korrekturen im Assistenten: Dienste in gleichnamigen Bereichen gehen nicht mehr verloren, und wer nur durchklickt, ändert keine Dienstzeit mehr.",
+      "datum": "2026-12-21",
+      "datumQuelle": "Release 1.15.5",
+      "wege": {
+        "download": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.15.5/FehlerFuchs_OrgaFuchs_Setup_1.15.5.exe",
+        "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.orgafuchs"
+      }
+    },
     {
       "id": "haushaltsmanager-1-1-7",
       "typ": "update",

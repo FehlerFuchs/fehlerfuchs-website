@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-19T17:41:47+01:00",
+  "generiert": "2026-12-21T05:03:22+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "produkte": [
     {
@@ -3198,6 +3198,22 @@
         }
       ],
       "releases": [
+        {
+          "version": "1.15.5",
+          "date": "2026-12-21",
+          "channel": "stable",
+          "os": "windows",
+          "url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.15.5/FehlerFuchs_OrgaFuchs_Setup_1.15.5.exe",
+          "filename": "FehlerFuchs_OrgaFuchs_Setup_1.15.5.exe",
+          "size": {
+            "bytes": 18346856,
+            "label": "17,5 MB",
+            "source": "GitHub-Release-Asset"
+          },
+          "sha256": "5198c0acdac0ca6d164fa8bfd4c4d87217a66e6fba91563bf4f687bc28124493",
+          "signed": true,
+          "notes": "OrgaFuchs 1.15.5\nNeu\n- Ein Druckdialog für alles: Oben steht der Zeitraum mit „Ändern“, darunter voriger, gezeigter und nächster Monat zum Antippen.\n- Vorschau vor dem Drucken; von dort drucken oder als Bild oder PDF teilen.\n- Genau die gezeigten Tage oder Wochen drucken.\n- Eigene Druckvorlagen mit Namen und eine Legende unter dem Plan.\n- Wählt im Assistenten eine weitere Person einen Bereich, den schon jemand hat, bekommt sie die dort angelegten Dienste.\nKorrekturen\n- Drucken nimmt jetzt den Zeitraum, den der Kalender zeigt, auch in Tag, Woche und 2 Wochen. Vorher kam der aktuelle Monat.\n- Haben zwei Personen einen gleichnamigen Bereich, gehen neue und geänderte Dienste im Assistenten nicht mehr verloren.\n- Wer den Assistenten nur durchklickt oder ohne Änderung speichert, ändert keine Dienstzeit mehr.\n- Ein Kürzel lässt sich in einem Bereich nicht mehr doppelt vergeben.\n- „Fertig – zu meinem Planer“ führt aus „Anpassen“ direkt in den Planer.\nVerbessert\n- Kürzere Druckeinstellungen; „Letzte PDFs“ zeigt lesbare Namen."
+        },
         {
           "version": "1.15.0",
           "date": "2026-12-12",

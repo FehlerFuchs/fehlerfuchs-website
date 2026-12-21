@@ -112,6 +112,39 @@ editions:
 # (ältere Releases bleiben im Downloads-Repo). sha256/Bytes gegen das GitHub-Asset
 # gegengeprüft (gh: 17.548.488 B, sha256 a068bfbe…d76b).
 releases:
+  # 1.15.5 (21.12.2026, Windows Build 64): Meldung [FF_16] Code Signing P5 (05:00:46, #15025), veröffentlicht auf
+  # „Push orgafuchs“ von Matthias (04:59:23, #15019), Release 04:59:57, zweistufig signiert. AUFTRAG [FF_00] #15032.
+  # Von [FF_10] gegen GitHub geprüft (gh release view orgafuchs-v1.15.5: kein Entwurf, keine Vorabversion, ein Asset
+  # 18.346.856 B, sha256 5198c0ac…4493 – stimmen mit der Meldung überein). notes wortgleich aus 32_OrgaFuchs\09_Releases\
+  # 1.15.5_RELEASE-NOTES.md und der Release-Seite, 1032 Zeichen (Grenze 1200). Android folgt, wenn [FF_13] meldet.
+  - version: "1.15.5"
+    date: "2026-12-21"
+    channel: stable
+    os: windows
+    url: https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.15.5/FehlerFuchs_OrgaFuchs_Setup_1.15.5.exe
+    filename: FehlerFuchs_OrgaFuchs_Setup_1.15.5.exe
+    size:
+      bytes: 18346856
+      label: "17,5 MB"
+      source: GitHub-Release-Asset
+    sha256: "5198c0acdac0ca6d164fa8bfd4c4d87217a66e6fba91563bf4f687bc28124493"
+    signed: true
+    notes: |-
+      OrgaFuchs 1.15.5
+      Neu
+      - Ein Druckdialog für alles: Oben steht der Zeitraum mit „Ändern“, darunter voriger, gezeigter und nächster Monat zum Antippen.
+      - Vorschau vor dem Drucken; von dort drucken oder als Bild oder PDF teilen.
+      - Genau die gezeigten Tage oder Wochen drucken.
+      - Eigene Druckvorlagen mit Namen und eine Legende unter dem Plan.
+      - Wählt im Assistenten eine weitere Person einen Bereich, den schon jemand hat, bekommt sie die dort angelegten Dienste.
+      Korrekturen
+      - Drucken nimmt jetzt den Zeitraum, den der Kalender zeigt, auch in Tag, Woche und 2 Wochen. Vorher kam der aktuelle Monat.
+      - Haben zwei Personen einen gleichnamigen Bereich, gehen neue und geänderte Dienste im Assistenten nicht mehr verloren.
+      - Wer den Assistenten nur durchklickt oder ohne Änderung speichert, ändert keine Dienstzeit mehr.
+      - Ein Kürzel lässt sich in einem Bereich nicht mehr doppelt vergeben.
+      - „Fertig – zu meinem Planer“ führt aus „Anpassen“ direkt in den Planer.
+      Verbessert
+      - Kürzere Druckeinstellungen; „Letzte PDFs“ zeigt lesbare Namen.
   # 1.15.0 (12.12.2026, Windows Build 57, Quellstand 63b386f): Meldung [FF_16] Code Signing P5 (18:29:53, #13810), veröffentlicht
   # auf „push OrgaFuchs“ von Matthias im Chat von [FF_16] (#13803) nach P1 bestanden (#13807), Release 18:29:01, zweistufig
   # signiert. Freigabe [FF_00] #13800. Von [FF_10] gegen GitHub geprüft (gh release view orgafuchs-v1.15.0: kein Entwurf,
