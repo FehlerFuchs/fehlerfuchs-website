@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-21T09:14:09+01:00",
+  "generiert": "2026-12-22T19:21:22+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "produkte": [
     {
@@ -4047,7 +4047,7 @@
         "alt_html": "/apps/pdfuchs.html",
         "contact": "/kontakt.html?app=PDFuchs&topic=interesse"
       },
-      "notes": "Teile des PDFuchs-Funktionsumfangs sind auch in GewerbePro enthalten (QR-Code-Generator, Scannen, Ausgabeordner). PDFuchs baut von sich aus keine Verbindung auf; seit 1.0.1 fragt es nur auf Klick („Nach Updates suchen“) updates/pdfuchs/latest.json ab; das Kontaktfenster in der App öffnet das Mailprogramm. Quelle: ANTWORT [FF_26] vom 20.10.2026."
+      "notes": "Teile des PDFuchs-Funktionsumfangs sind auch in GewerbePro enthalten (QR-Code-Generator, Scannen, Ausgabeordner). PDFuchs baut von sich aus keine Verbindung auf; seit 1.0.1 fragt es nur auf Klick („Nach Updates suchen“) updates/pdfuchs/latest.json ab. Das Kontaktfenster sendet die Nachricht erst beim ausdrücklichen Absenden per HTTPS an die FehlerFuchs-Kontakt-Bridge (license.fehlerfuchs.eu, EU/IONOS); nur wenn das Senden scheitert, öffnet es das Mailprogramm mit dem Text. Quelle: ANTWORT [FF_26] vom 20.10.2026; Kontaktweg berichtigt 22.12.2026 nach Datenschutz-Steckbrief pdfuchs.yaml 1.0.1 und Code kontakt_service.dart / kontakt_dialog.dart (AUFTRAG [FF_00] #15295)."
     },
     {
       "slug": "pdfuchsreader",

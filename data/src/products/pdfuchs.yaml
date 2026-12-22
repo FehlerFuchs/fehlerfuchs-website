@@ -263,5 +263,7 @@ links:
 notes: >-
   Teile des PDFuchs-Funktionsumfangs sind auch in GewerbePro enthalten (QR-Code-Generator,
   Scannen, Ausgabeordner). PDFuchs baut von sich aus keine Verbindung auf; seit 1.0.1 fragt es nur auf Klick
-  („Nach Updates suchen“) updates/pdfuchs/latest.json ab; das Kontaktfenster in der App öffnet das Mailprogramm. Quelle: ANTWORT [FF_26]
-  vom 20.10.2026.
+  („Nach Updates suchen“) updates/pdfuchs/latest.json ab. Das Kontaktfenster sendet die Nachricht erst beim ausdrücklichen
+  Absenden per HTTPS an die FehlerFuchs-Kontakt-Bridge (license.fehlerfuchs.eu, EU/IONOS); nur wenn das Senden scheitert,
+  öffnet es das Mailprogramm mit dem Text. Quelle: ANTWORT [FF_26] vom 20.10.2026; Kontaktweg berichtigt 22.12.2026 nach
+  Datenschutz-Steckbrief pdfuchs.yaml 1.0.1 und Code kontakt_service.dart / kontakt_dialog.dart (AUFTRAG [FF_00] #15295).
