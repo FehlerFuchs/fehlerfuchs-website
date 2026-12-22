@@ -1,8 +1,35 @@
 slug: mobilereport
 name: MobileReport
-stand: "2026-11-17"
+stand: "2026-12-22"
 geprueft_von: 20_MobileReport
-fassung: "1.5.2+57 (gebaut am 17.11.2026 mit Flutter 3.50.0; Matthias hat sie am 17.11.2026 um 12:08 in Google Play eingereicht; live in der Play-Produktion am 17.11.2026 um 12:28 (Console „Veröffentlicht am“, gemessen von [FF_13]); öffentliche Store-Seite um 12:48 „Aktualisiert am 17.11.2026“ mit den Neuerungen, Länder DE, AT, CH (Meldung [FF_13] P5 12:49, Wort Matthias 12:44:56, LogBuch [FF_00] #10258); +56 vom 13.11.2026 wurde nie ausgeliefert). Davor ausgeliefert: 1.5.1+55 (seit 30.10.2026, 21:10 in der Play-Produktion, voller Roll-out; am 30.10. um 21:25 auf der öffentlichen Store-Seite als 1.5.1 gemessen; zusammengeführte Consumer-App mit In-App-Kauf). Vorgänger 1.5.0+54 vom 26.09.2026. Geprüft an der einen Codebasis MobileReport_Master\\01_App – der früher genannte Ordner FehlerFuchsMR_Pro ist seit dem 17.09.2026 Archiv."
+fassung: "1.5.4+59 (Release-Bau aus Commit 36ba37e; Matthias hat sie am 17.12.2026 um 16:26 in Google Play eingereicht (LogBuch #14705); live in der Play-Produktion seit 17.12.2026, 16:48, öffentliche Store-Seite um 20:41 als 1.5.4 gemessen, Länder DE, AT, CH (Meldung [FF_13] P5, LogBuch #14758); hochgeladenes Bundle FehlerFuchs_MobileReport_v1.5.4_59.aab, 65.245.531 Byte, SHA-256 beginnt mit a9abdac4). Davor ausgeliefert: 1.5.3+58 (seit 19.11.2026). Davor 1.5.2+57 (gebaut am 17.11.2026 mit Flutter 3.50.0; Matthias hat sie am 17.11.2026 um 12:08 in Google Play eingereicht; live in der Play-Produktion am 17.11.2026 um 12:28 (Console „Veröffentlicht am“, gemessen von [FF_13]); öffentliche Store-Seite um 12:48 „Aktualisiert am 17.11.2026“ mit den Neuerungen, Länder DE, AT, CH (Meldung [FF_13] P5 12:49, Wort Matthias 12:44:56, LogBuch [FF_00] #10258); +56 vom 13.11.2026 wurde nie ausgeliefert). Davor ausgeliefert: 1.5.1+55 (seit 30.10.2026, 21:10 in der Play-Produktion, voller Roll-out; am 30.10. um 21:25 auf der öffentlichen Store-Seite als 1.5.1 gemessen; zusammengeführte Consumer-App mit In-App-Kauf). Vorgänger 1.5.0+54 vom 26.09.2026. Geprüft an der einen Codebasis MobileReport_Master\\01_App – der früher genannte Ordner FehlerFuchsMR_Pro ist seit dem 17.09.2026 Archiv."
+
+# Nachgezogen am 22.12.2026 auf 1.5.4+59 (AUFTRAG [FF_00] 22.12.2026 19:19, Baufreigabe nur
+# für diese Datei und den Enterprise-Steckbrief, LogBuch #15295). Datenschutzseitig KEINE
+# Änderung gegenüber 1.5.2+57. Belegt mit git diff aa90a22 (1.5.2+57) .. 36ba37e (1.5.4+59),
+# gleicher Quelltext wie Enterprise:
+# - android/: nur MainActivity.kt (+27 Zeilen: ohne Vulkan 1.1 zeichnet die App ohne
+#   Impeller, Abhilfe für Mali-G71, #14675), Gradle 9.1.0 -> 9.8.0, AGP 9.0.1 -> 9.4.1,
+#   Kotlin 2.3.20 -> 2.4.20. AndroidManifest.xml nicht im Diff.
+# - pubspec.lock: neu material_ui 1.8.0 (Material-Bausteine, BSD-3) mit cupertino_ui,
+#   intl und flutter_localizations (transitiv, nur Oberfläche und Formatierung);
+#   printing 5.15.0 -> 5.15.1. Der Generator der Consumer-pubspec (tool/) ist
+#   unverändert, in_app_purchase also wie bisher.
+# - lib/: kein neuer Netz- oder Speicherzugriff (Suche im Diff nach http, Uri, launchUrl,
+#   SharedPreferences, secure_storage, Permission: 0 Treffer). Neu ist die Prüfung der
+#   Empfänger-Adresse (lib/domain/email_format.dart), rein lokal.
+# Selbst gemessen am 22.12.2026 am hochgeladenen Bundle (SHA-256 a9abdac4…1397c074, gleich
+# dem Wert im ERGEBNIS [FF_13] vom 17.12.2026), Manifest base/manifest/AndroidManifest.xml
+# (Protobuf, Zeichenketten gelesen): uses-permission genau viermal, nämlich
+# android.permission.INTERNET, com.android.vending.BILLING,
+# android.permission.ACCESS_NETWORK_STATE und die eigene Hilfsberechtigung
+# eu.fehlerfuchs.mobilereport.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+# (protectionLevel signature). DUMP (ProfileInstallReceiver) und BIND_JOB_SERVICE
+# (JobInfoSchedulerService der Google-Telemetrie) stehen nur als Schutz an diesen
+# Bausteinen, nicht als Berechtigung der App. 0 Treffer für READ_CONTACTS, CAMERA,
+# STORAGE, LOCAL_NETWORK, AD_ID und LOCATION. Google-Telemetrie weiterhin enthalten
+# (CctBackendFactory, TransportBackendDiscovery, JobInfoSchedulerService);
+# com.google.android.play.billingclient.version 9.1.0. Berechtigungen damit wie bei 1.5.2+57.
 
 # Nachgezogen am 13.11.2026 auf 1.5.2+56 (Bilder-Ablage, Meldung #7310; Baufreigabe Matthias
 # 13.11.2026 über [FF_00], Logbuch #9784/#9794; Wortlaut freigegeben 06.11.2026, E1, Logbuch #9218;
@@ -76,7 +103,7 @@ berechtigungen:
       verlangt dafür keinen eigenen Zugriff auf die Fotosammlung. Zur Bilder-Ablage
       siehe den Eintrag „Ordnerzugriff für die Bilder-Ablage“.
     pflicht: false
-    beleg: image_picker (pubspec.yaml); gebautes Manifest 1.5.2+57 (wie 1.5.1+55) – keine CAMERA-/Speicher-Berechtigung
+    beleg: image_picker (pubspec.yaml); gebautes Manifest 1.5.4+59 (Bundle, gemessen 22.12.2026, wie 1.5.2+57) – keine CAMERA-/Speicher-Berechtigung
   - name: Ordnerzugriff für die Bilder-Ablage
     wofuer: >-
       Die App legt von jedem Foto eine Kopie in dem Ordner ab, den der Nutzer in der
@@ -85,14 +112,25 @@ berechtigungen:
       ganze Foto-Ordner des Geräts. Die App legt dort nur ihre eigenen Kopien an und
       liest keine anderen Bilder. Eine Berechtigung im Manifest ist dafür nicht nötig.
     pflicht: false
-    beleg: MainActivity.kt (Ordnerauswahl ACTION_OPEN_DOCUMENT_TREE, dauerhafte Freigabe); gebautes Manifest 1.5.2+57 unverändert gegenüber 1.5.1+55
+    beleg: MainActivity.kt (Ordnerauswahl ACTION_OPEN_DOCUMENT_TREE, dauerhafte Freigabe); gebautes Manifest 1.5.4+59 ohne Speicher-Berechtigung (gemessen 22.12.2026)
+  # 22.12.2026 berichtigt (AUFTRAG [FF_00] 19:24, #15301): Bisher stand hier „nur die
+  # E-Mail-Adresse“. Am Code gelesen werden außerdem der Anzeigename und, beim Absender,
+  # auf Wunsch die Telefonnummer (pickPhone seit 1.4.0). Wortgleich mit dem Enterprise-Steckbrief.
   - name: Kontakte
     wofuer: >-
-      Beim Auswählen eines Empfängers wird nur die E-Mail-Adresse des Kontakts
-      übernommen, den der Nutzer selbst antippt. Auf das übrige Adressbuch hat
-      die App keinen Zugriff.
+      Beim Eintragen eines Empfängers oder Absenders kann der Nutzer einen Kontakt in
+      der Kontaktauswahl des Systems antippen. Die App übernimmt nur diesen einen
+      Eintrag: die E-Mail-Adresse und, beim Absender, auf Wunsch auch die
+      Telefonnummer, jeweils mit dem Anzeigenamen. Die Angaben werden lokal in den
+      Einstellungen gespeichert. Auf das übrige Adressbuch hat die App keinen
+      Zugriff; sie braucht dafür keine Berechtigung, und die Auswahl selbst sendet
+      nichts.
     pflicht: false
-    beleg: lib/services/contact_picker_service.dart – ACTION_PICK-Intent; gebautes Manifest 1.5.1+55 (wie 1.5.0+54) – kein READ_CONTACTS
+    beleg: >-
+      MainActivity.kt (ACTION_PICK auf CommonDataKinds.Email bzw.
+      CommonDataKinds.Phone, readEmail/readPhone lesen nur die gewählte Zeile),
+      lib/services/contact_picker_service.dart, lib/widgets/absender_verwaltung.dart;
+      gebautes Manifest 1.5.4+59 ohne READ_CONTACTS (gemessen 22.12.2026)
   - name: Internet
     wofuer: >-
       Wird gebraucht für das Support- und Kontaktformular, für Kauf und
@@ -107,7 +145,7 @@ berechtigungen:
       FehlerFuchs, sondern mit der Telemetrie-Komponente der Google-Abrechnung
       (siehe unten): Diese prüft, ob eine Verbindung besteht, bevor sie sendet.
     pflicht: false
-    beleg: android.permission.ACCESS_NETWORK_STATE im gebauten Manifest 1.5.1+55 (wie 1.5.0+54), laut Manifest-Merge-Bericht aus com.google.android.datatransport:transport-backend-cct:3.1.8
+    beleg: android.permission.ACCESS_NETWORK_STATE im gebauten Manifest 1.5.4+59 (gemessen 22.12.2026, wie 1.5.1+55), laut Manifest-Merge-Bericht aus com.google.android.datatransport:transport-backend-cct:3.1.8
   - name: Abrechnung über Google Play
     wofuer: Einmaliger Kauf der Pro-Freischaltung im Google-Play-Store.
     pflicht: false
@@ -205,6 +243,14 @@ besonderheiten: >-
   App – erwähnt gehört sie trotzdem.
 
 vorhandener_text: lib/features/privacy/privacy_page.dart (In-App); Website fehlerfuchs.eu/datenschutz.html
+
+# 22.12.2026 neu angelegt wie im Enterprise-Steckbrief (AUFTRAG [FF_00] #15295).
+entwicklungsstand: >-
+  Der veröffentlichte Datenschutzstand ist seit dem 17.12.2026 1.5.4+59 (Google
+  Play, App-Stand 36ba37e), datenschutzseitig unverändert gegenüber 1.5.2+57
+  (17.11.2026, Bilder-Ablage) und 1.5.3+58 (19.11.2026). Davor 1.5.1+55
+  (30.10.2026, zusammengeführte Consumer-App mit In-App-Kauf) und 1.5.0+54
+  (26.09.2026).
 
 offene_fragen: >-
   (1) Erledigt, gemessen am 25.09.2026: Die öffentliche Datensicherheits-Angabe im

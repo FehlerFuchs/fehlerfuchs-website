@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-21T09:14:09+01:00",
+  "generiert": "2026-12-22T19:33:05+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "steckbriefe": [
     {
@@ -1014,9 +1014,9 @@
     {
       "slug": "mobilereport",
       "name": "MobileReport",
-      "stand": "2026-11-17",
+      "stand": "2026-12-22",
       "geprueft_von": "20_MobileReport",
-      "fassung": "1.5.2+57 (gebaut am 17.11.2026 mit Flutter 3.50.0; Matthias hat sie am 17.11.2026 um 12:08 in Google Play eingereicht; live in der Play-Produktion am 17.11.2026 um 12:28 (Console „Veröffentlicht am“, gemessen von [FF_13]); öffentliche Store-Seite um 12:48 „Aktualisiert am 17.11.2026“ mit den Neuerungen, Länder DE, AT, CH (Meldung [FF_13] P5 12:49, Wort Matthias 12:44:56, LogBuch [FF_00] #10258); +56 vom 13.11.2026 wurde nie ausgeliefert). Davor ausgeliefert: 1.5.1+55 (seit 30.10.2026, 21:10 in der Play-Produktion, voller Roll-out; am 30.10. um 21:25 auf der öffentlichen Store-Seite als 1.5.1 gemessen; zusammengeführte Consumer-App mit In-App-Kauf). Vorgänger 1.5.0+54 vom 26.09.2026. Geprüft an der einen Codebasis MobileReport_Master\\01_App – der früher genannte Ordner FehlerFuchsMR_Pro ist seit dem 17.09.2026 Archiv.",
+      "fassung": "1.5.4+59 (Release-Bau aus Commit 36ba37e; Matthias hat sie am 17.12.2026 um 16:26 in Google Play eingereicht (LogBuch #14705); live in der Play-Produktion seit 17.12.2026, 16:48, öffentliche Store-Seite um 20:41 als 1.5.4 gemessen, Länder DE, AT, CH (Meldung [FF_13] P5, LogBuch #14758); hochgeladenes Bundle FehlerFuchs_MobileReport_v1.5.4_59.aab, 65.245.531 Byte, SHA-256 beginnt mit a9abdac4). Davor ausgeliefert: 1.5.3+58 (seit 19.11.2026). Davor 1.5.2+57 (gebaut am 17.11.2026 mit Flutter 3.50.0; Matthias hat sie am 17.11.2026 um 12:08 in Google Play eingereicht; live in der Play-Produktion am 17.11.2026 um 12:28 (Console „Veröffentlicht am“, gemessen von [FF_13]); öffentliche Store-Seite um 12:48 „Aktualisiert am 17.11.2026“ mit den Neuerungen, Länder DE, AT, CH (Meldung [FF_13] P5 12:49, Wort Matthias 12:44:56, LogBuch [FF_00] #10258); +56 vom 13.11.2026 wurde nie ausgeliefert). Davor ausgeliefert: 1.5.1+55 (seit 30.10.2026, 21:10 in der Play-Produktion, voller Roll-out; am 30.10. um 21:25 auf der öffentlichen Store-Seite als 1.5.1 gemessen; zusammengeführte Consumer-App mit In-App-Kauf). Vorgänger 1.5.0+54 vom 26.09.2026. Geprüft an der einen Codebasis MobileReport_Master\\01_App – der früher genannte Ordner FehlerFuchsMR_Pro ist seit dem 17.09.2026 Archiv.",
       "lokal_only": false,
       "auf_dem_geraet": [
         {
@@ -1050,19 +1050,19 @@
           "name": "Kamera und Fotos",
           "wofuer": "Ein Foto zur Meldung aufnehmen oder ein vorhandenes Bild auswählen. Für vorhandene Bilder benutzt die App die Bildauswahl des Betriebssystems und verlangt dafür keinen eigenen Zugriff auf die Fotosammlung. Zur Bilder-Ablage siehe den Eintrag „Ordnerzugriff für die Bilder-Ablage“.",
           "pflicht": false,
-          "beleg": "image_picker (pubspec.yaml); gebautes Manifest 1.5.2+57 (wie 1.5.1+55) – keine CAMERA-/Speicher-Berechtigung"
+          "beleg": "image_picker (pubspec.yaml); gebautes Manifest 1.5.4+59 (Bundle, gemessen 22.12.2026, wie 1.5.2+57) – keine CAMERA-/Speicher-Berechtigung"
         },
         {
           "name": "Ordnerzugriff für die Bilder-Ablage",
           "wofuer": "Die App legt von jedem Foto eine Kopie in dem Ordner ab, den der Nutzer in der Ordnerauswahl des Systems selbst wählt. Das System gibt der App Lese- und Schreibzugriff auf genau diesen Ordner; wählt der Nutzer DCIM, ist das der ganze Foto-Ordner des Geräts. Die App legt dort nur ihre eigenen Kopien an und liest keine anderen Bilder. Eine Berechtigung im Manifest ist dafür nicht nötig.",
           "pflicht": false,
-          "beleg": "MainActivity.kt (Ordnerauswahl ACTION_OPEN_DOCUMENT_TREE, dauerhafte Freigabe); gebautes Manifest 1.5.2+57 unverändert gegenüber 1.5.1+55"
+          "beleg": "MainActivity.kt (Ordnerauswahl ACTION_OPEN_DOCUMENT_TREE, dauerhafte Freigabe); gebautes Manifest 1.5.4+59 ohne Speicher-Berechtigung (gemessen 22.12.2026)"
         },
         {
           "name": "Kontakte",
-          "wofuer": "Beim Auswählen eines Empfängers wird nur die E-Mail-Adresse des Kontakts übernommen, den der Nutzer selbst antippt. Auf das übrige Adressbuch hat die App keinen Zugriff.",
+          "wofuer": "Beim Eintragen eines Empfängers oder Absenders kann der Nutzer einen Kontakt in der Kontaktauswahl des Systems antippen. Die App übernimmt nur diesen einen Eintrag: die E-Mail-Adresse und, beim Absender, auf Wunsch auch die Telefonnummer, jeweils mit dem Anzeigenamen. Die Angaben werden lokal in den Einstellungen gespeichert. Auf das übrige Adressbuch hat die App keinen Zugriff; sie braucht dafür keine Berechtigung, und die Auswahl selbst sendet nichts.",
           "pflicht": false,
-          "beleg": "lib/services/contact_picker_service.dart – ACTION_PICK-Intent; gebautes Manifest 1.5.1+55 (wie 1.5.0+54) – kein READ_CONTACTS"
+          "beleg": "MainActivity.kt (ACTION_PICK auf CommonDataKinds.Email bzw. CommonDataKinds.Phone, readEmail/readPhone lesen nur die gewählte Zeile), lib/services/contact_picker_service.dart, lib/widgets/absender_verwaltung.dart; gebautes Manifest 1.5.4+59 ohne READ_CONTACTS (gemessen 22.12.2026)"
         },
         {
           "name": "Internet",
@@ -1074,7 +1074,7 @@
           "name": "Netzwerkstatus lesen",
           "wofuer": "Technische Berechtigung ohne Nachfrage beim Nutzer. Sie kommt nicht von FehlerFuchs, sondern mit der Telemetrie-Komponente der Google-Abrechnung (siehe unten): Diese prüft, ob eine Verbindung besteht, bevor sie sendet.",
           "pflicht": false,
-          "beleg": "android.permission.ACCESS_NETWORK_STATE im gebauten Manifest 1.5.1+55 (wie 1.5.0+54), laut Manifest-Merge-Bericht aus com.google.android.datatransport:transport-backend-cct:3.1.8"
+          "beleg": "android.permission.ACCESS_NETWORK_STATE im gebauten Manifest 1.5.4+59 (gemessen 22.12.2026, wie 1.5.1+55), laut Manifest-Merge-Bericht aus com.google.android.datatransport:transport-backend-cct:3.1.8"
         },
         {
           "name": "Abrechnung über Google Play",
@@ -1145,15 +1145,16 @@
       "loeschung": "Alle Daten liegen auf dem Gerät. Einzelne Meldungen und Bilder lassen sich in der App löschen; zusätzlich gibt es eine Aufräum-Funktion für Bilddateien, die zu keiner Meldung mehr gehören. Mit der Deinstallation verschwinden Datenbank, die Arbeitskopien der Bilder und Einstellungen. Die Kopien in der Bilder-Ablage bleiben liegen und lassen sich in der Galerie oder im Dateimanager löschen. Bereits gesendete Support-Nachrichten werden auf Anfrage per E-Mail gelöscht.",
       "besonderheiten": "Meldungen können Fotos enthalten, die der Nutzer selbst aufnimmt. Die App weist ausdrücklich darauf hin, keine Patientendaten oder sonstigen sensiblen Inhalte zu fotografieren oder einzutragen. Sie ist kein Nachweissystem, kein Ticketsystem und keine Medizintechnik-Software. Der Versand ist bewusst manuell: Die App bereitet eine E-Mail vor, verschickt aber nichts selbst. Was der Nutzer eingibt – Meldungen, Fotos, PDFs, Empfänger – verlässt das Gerät nur, wenn er es selbst auslöst: beim Absenden des Support-Formulars oder beim Verschicken eines Berichts aus seiner Mail-App. Eine Foto-Sicherung, die der Nutzer am Gerät selbst eingerichtet hat, kann die Kopien in der Bilder-Ablage zusätzlich mitnehmen; das geht nicht von der App aus. Diagnosedaten werden nur nach ausdrücklicher Zustimmung mitgesendet und sind vorher in der App einsehbar. Die „Pro“-Freischaltung ist ein einmaliger In-App-Kauf (kein Abo). Davon zu trennen ist ein Punkt, der seit dem Einbau des In-App-Kaufs zutrifft: Die Abrechnungsbibliothek von Google bringt eine eigene Telemetrie mit, die beim Start Betriebsdaten an Google sendet, ohne dass der Nutzer etwas tut. Sie stammt nicht von FehlerFuchs, lässt sich nicht einfach herauslösen und betrifft keine Inhalte aus der App – erwähnt gehört sie trotzdem.",
       "vorhandener_text": "lib/features/privacy/privacy_page.dart (In-App); Website fehlerfuchs.eu/datenschutz.html",
+      "entwicklungsstand": "Der veröffentlichte Datenschutzstand ist seit dem 17.12.2026 1.5.4+59 (Google Play, App-Stand 36ba37e), datenschutzseitig unverändert gegenüber 1.5.2+57 (17.11.2026, Bilder-Ablage) und 1.5.3+58 (19.11.2026). Davor 1.5.1+55 (30.10.2026, zusammengeführte Consumer-App mit In-App-Kauf) und 1.5.0+54 (26.09.2026).",
       "offene_fragen": "(1) Erledigt, gemessen am 25.09.2026: Die öffentliche Datensicherheits-Angabe im Play Store stand früher auf „Keine Daten erhoben“. Sie nennt inzwischen als erhoben und geteilt: bisherige Käufe, Diagnosedaten, andere In-App-Mitteilungen sowie Name und E-Mail-Adresse; dazu Verschlüsselung bei der Übertragung und Löschung auf Antrag. Nachgesehen auf der öffentlichen Store-Seite ohne Anmeldung. (2) Die Google-Telemetrie ist im gebauten Bundle zweifelsfrei enthalten; nicht gemessen ist, wie oft sie sendet und welche Einzelwerte dabei übertragen werden – das legt Google fest. Eine Messung am Gerät steht aus. Ebenfalls offen: ob sie sich abschalten lässt, ohne die Abrechnung zu beschädigen. (3) Ob \"tracking: false\" und das Website-Merkmal \"kein-tracking\" angesichts dieser Telemetrie so stehenbleiben können, ist eine Bewertungsfrage. FehlerFuchs selbst verfolgt niemanden und wertet nichts aus; die Daten gehen an Google, nicht an uns. Die Entscheidung über die Wortwahl auf der Website liegt nicht bei diesem Projekt. (4) Unbekannt, ob beim Drucken/Teilen Daten an System- oder Cloud-Druckdienste des Geräts gelangen – das hängt vom Gerät ab, nicht von der App. (5) Ob die Kontakt-Bridge serverseitig IP-Adressen protokolliert, hängt vom Server ab, nicht von der App.",
       "art": "anwendung"
     },
     {
       "slug": "mobilereport-enterprise",
       "name": "MobileReport Enterprise",
-      "stand": "2026-11-17",
+      "stand": "2026-12-22",
       "geprueft_von": "20_MobileReport",
-      "fassung": "1.5.2+57 (gebaut am 17.11.2026 mit Flutter 3.50.0; Matthias hat sie am 17.11.2026 um 12:04 bei Managed Google Play eingereicht; Status „Veröffentlicht“ um 12:05 (Console, gemessen von [FF_15] um 12:47: Track Produktion aktiv, Release 57 (1.5.2), 0 Installationen; Meldung [FF_15] 12:48, Wort Matthias 12:44:56, LogBuch [FF_00] #10258); die Direkt-APK ist nicht Teil dieser Fassung, +56 vom 13.11.2026 wurde nie ausgeliefert). Davor ausgeliefert: 1.5.1+55 (ausgeliefert seit 30.10.2026 auf zwei Wegen: Direkt-Download als APK über das GitHub-Release (20:50) UND Managed Google Play (20:37), privat an die Kundenorganisation gebunden – öffentlich nicht gelistet). Vorgänger 1.5.0+54 vom 26.09.2026.",
+      "fassung": "1.5.4+59 (Release-Bau aus Commit 36ba37e; über Managed Google Play veröffentlicht am 17.12.2026 um 16:29 (Console, gemessen von [FF_15] am 22.12.2026: Track Produktion aktiv, Release 59 (1.5.4), 0 Installationen; LogBuch #15286); als Direkt-APK über das GitHub-Release seit 17.12.2026, 16:21 (LogBuch #14697)). Davor ausgeliefert: 1.5.3+58 (seit 19.11.2026 auf beiden Wegen). Davor 1.5.2+57 (gebaut am 17.11.2026 mit Flutter 3.50.0; Matthias hat sie am 17.11.2026 um 12:04 bei Managed Google Play eingereicht; Status „Veröffentlicht“ um 12:05 (Console, gemessen von [FF_15] um 12:47: Track Produktion aktiv, Release 57 (1.5.2), 0 Installationen; Meldung [FF_15] 12:48, Wort Matthias 12:44:56, LogBuch [FF_00] #10258); die Direkt-APK ist nicht Teil dieser Fassung, +56 vom 13.11.2026 wurde nie ausgeliefert). Davor ausgeliefert: 1.5.1+55 (ausgeliefert seit 30.10.2026 auf zwei Wegen: Direkt-Download als APK über das GitHub-Release (20:50) UND Managed Google Play (20:37), privat an die Kundenorganisation gebunden – öffentlich nicht gelistet). Vorgänger 1.5.0+54 vom 26.09.2026.",
       "lokal_only": false,
       "auf_dem_geraet": [
         {
@@ -1192,13 +1193,19 @@
           "name": "Internet",
           "wofuer": "Freischalten und Prüfen der Firmenlizenz sowie der Hinweis auf eine neuere Fassung. Zum Erfassen von Meldungen, zum Erzeugen der PDF-Berichte und fürs Logbuch wird sie nicht benötigt.",
           "pflicht": false,
-          "beleg": "gebautes Manifest 1.5.2+57 (AAB, wie 1.5.1+55) – einzige Nutzerberechtigung ist INTERNET; kein Billing, keine Kamera, keine Kontakte, kein Speicher"
+          "beleg": "gebautes Manifest 1.5.4+59 (AAB, gemessen von [FF_00] am 22.12.2026) – einzige Nutzerberechtigung ist INTERNET; daneben nur android.permission.DUMP, die den Empfänger des ProfileInstallers schützt und keine Nutzerberechtigung ist; kein Billing, keine Kamera, keine Kontakte, kein Speicher, kein ACCESS_LOCAL_NETWORK"
         },
         {
           "name": "Ordnerzugriff für die Bilder-Ablage",
           "wofuer": "Die App legt von jedem Foto eine Kopie in dem Ordner ab, den der Nutzer in der Ordnerauswahl des Systems selbst wählt. Das System gibt der App Lese- und Schreibzugriff auf genau diesen Ordner; wählt der Nutzer DCIM, ist das der ganze Foto-Ordner des Geräts. Die App legt dort nur ihre eigenen Kopien an und liest keine anderen Bilder. Eine Berechtigung im Manifest ist dafür nicht nötig.",
           "pflicht": false,
-          "beleg": "MainActivity.kt (Ordnerauswahl ACTION_OPEN_DOCUMENT_TREE, dauerhafte Freigabe); gebautes Manifest 1.5.2+57 unverändert gegenüber 1.5.1+55"
+          "beleg": "MainActivity.kt (Ordnerauswahl ACTION_OPEN_DOCUMENT_TREE, dauerhafte Freigabe); gebautes Manifest 1.5.4+59 ohne Speicher-Berechtigung (Messung [FF_00] 22.12.2026)"
+        },
+        {
+          "name": "Kontakte",
+          "wofuer": "Beim Eintragen eines Empfängers oder Absenders kann der Nutzer einen Kontakt in der Kontaktauswahl des Systems antippen. Die App übernimmt nur diesen einen Eintrag: die E-Mail-Adresse und, beim Absender, auf Wunsch auch die Telefonnummer, jeweils mit dem Anzeigenamen. Die Angaben werden lokal in den Einstellungen gespeichert. Auf das übrige Adressbuch hat die App keinen Zugriff; sie braucht dafür keine Berechtigung, und die Auswahl selbst sendet nichts.",
+          "pflicht": false,
+          "beleg": "MainActivity.kt (ACTION_PICK auf CommonDataKinds.Email bzw. CommonDataKinds.Phone, readEmail/readPhone lesen nur die gewählte Zeile), lib/services/contact_picker_service.dart, lib/widgets/absender_verwaltung.dart; gebautes Manifest 1.5.4+59 ohne READ_CONTACTS (Messung [FF_00] 22.12.2026)"
         }
       ],
       "uebertragungen": [
@@ -1256,7 +1263,7 @@
       "datenschutz_aenderungen_1_4_0": "(1) Die Datensicherung (.mrbak) wird jetzt mit einem Passwort verschlüsselt: AES-GCM-256, Schlüssel aus dem Passwort per PBKDF2-HMAC-SHA256 mit 210 000 Runden, Salz und Nonce je Datei neu. Die Datei enthält danach keinen lesbaren Inhalt mehr – am Gerät gegengeprüft, 0 Treffer auf Klartext, ZIP-Marker oder Datenbankspuren. Ohne das Passwort ist die Sicherung nicht mehr zu öffnen, auch nicht durch den Support; es gibt keine Hintertür. Ältere, unverschlüsselte Sicherungen bleiben weiterhin lesbar, damit niemand seine alten Daten verliert. (2) Die Wiederherstellung verlangt zusätzlich das Master-Passwort des Geräts, sofern eines gesetzt ist (Befund MR-F-003): Wer am Gerät ist, kann nicht mehr einfach eine vorbereitete Datei einspielen und damit die Betriebsvorgaben ersetzen. (3) Die Lizenz und das Admin-Passwort sind NICHT Teil der Sicherung – daran ändert sich nichts. 🔴 Keine Meldepflicht im Play-Datensicherheitsformular: Der Nutzer wählt den Speicherort der Datei selbst im System-Dialog, die App greift danach nicht mehr darauf zu, und nichts verlässt das Gerät. Von [15] Managed Google Play am 23.09.2026 an Googles Formularhilfe belegt, nicht vermutet. (4) Belegt gegen die App selbst: lib/enterprise/backup_tresor.dart, lib/enterprise/backup_service.dart, lib/enterprise/backup_flows.dart.",
       "auslieferung": "Zwei Wege, beide mit derselben Auslieferungssignatur. (a) Direkt-Download als APK über das GitHub-Release (fehlerfuchs-downloads), Freischaltung per Lizenzschlüssel. (b) Managed Google Play: private Auslieferung an die Organisation des Kunden mit Android Enterprise; die App ist öffentlich nicht gelistet. Auf diesem Weg liefert und aktualisiert Google die App, weshalb der In-App-Updater dort schweigt. Der Lizenz- und Datenweg der App ist auf beiden Wegen identisch. Seit 1.4.0 (23.09.2026) wird für Weg (b) ein App Bundle ausgeliefert, das den Uploadschlüssel trägt; Google signiert es mit demselben Auslieferungsschlüssel um, den die Direkt-APK aus Weg (a) trägt. Beide Wege enden also weiterhin bei derselben Signatur – ein Kunde kann ohne Neuinstallation zwischen ihnen wechseln. Am 23.09.2026 von [15] in der Play Console und an beiden Artefakten nachgemessen.",
       "vorhandener_text": "lib/features/privacy/privacy_page.dart (In-App, gemeinsam mit der Consumer-Ausgabe; im Router ohne Ausgaben-Bedingung eingebunden, also auch in Enterprise erreichbar); Website fehlerfuchs.eu/datenschutz.html",
-      "entwicklungsstand": "Der veröffentlichte Datenschutzstand ist seit dem 30.10.2026 1.5.1+55 – auf beiden Wegen aus demselben App-Stand 63a67aaa, datenschutzseitig unverändert gegenüber 1.5.0+54 (26.09.2026, Commit 61cb618f; davor 1.4.0+53, 23.09.2026, Commit c6faf2b3). Die früher hier genannte 1.0.3+7 wurde nie ausgeliefert und ging in 1.4.0 auf.",
+      "entwicklungsstand": "Der veröffentlichte Datenschutzstand ist seit dem 17.12.2026 1.5.4+59 – auf beiden Wegen aus demselben App-Stand 36ba37e, datenschutzseitig unverändert gegenüber 1.5.2+57 (17.11.2026, Bilder-Ablage) und 1.5.3+58 (19.11.2026). Davor 1.5.1+55 (30.10.2026, App-Stand 63a67aaa), datenschutzseitig unverändert gegenüber 1.5.0+54 (26.09.2026, Commit 61cb618f; davor 1.4.0+53, 23.09.2026, Commit c6faf2b3). Die früher hier genannte 1.0.3+7 wurde nie ausgeliefert und ging in 1.4.0 auf.",
       "offene_fragen": "(1) Unbekannt, ob der Lizenzdienst serverseitig IP-Adressen oder Zeitpunkte protokolliert – das hängt vom Server ab, nicht von der App. (2) Unbekannt, ob der Abruf der Versionsdatei auf fehlerfuchs.eu serverseitig protokolliert wird. (3) Das Firmen-Setup (Provisioning) aus 00_Konzept\\PROVISIONING_FIRMENSETUP_KONZEPT.md ist bisher nur Konzept; im geprüften Code wurde dazu nichts gefunden. Unbekannt, ob Teile davon bereits außerhalb der geprüften Dateien vorbereitet sind.",
       "art": "anwendung"
     },
