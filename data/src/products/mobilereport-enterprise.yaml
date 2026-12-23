@@ -97,6 +97,29 @@ editions:
 # ACHTUNG: Aus diesen Angaben entstehen die Manifeste, die ausgelieferte
 # Apps lesen. Der Text unter notes erscheint WÖRTLICH im Update-Hinweis.
 releases:
+  # 1.5.5 (62) (23.12.2026): AUFTRAG [FF_00] 10:06 auf Wort Matthias (#15416, #15448), nennt ausdrücklich
+  # updates/mobilereport-enterprise/latest (Parameter Nr. 11). Release-Akte [FF_20] 09:01 (#V_0041). APK von [FF_10]
+  # am Bauort nachgemessen 23.12.2026 10:1x: 67.815.335 B, sha256 = Angabe [FF_00] und [FF_20]. Enterprise-Schlüssel
+  # faf0e401…e79f (gleich 1.5.4). VORBEREITET, NICHT LIVE: Deploy erst nach Gerätelauf, Signal [FF_00], GitHub-Release
+  # mobilereport-enterprise-v1.5.5 veröffentlicht und am öffentlichen Download nachgemessen, und Klick Matthias.
+  # notes: die vier freigegebenen Punkte des Store-Texts (#15432), ohne Anrede, daher kein notes_seite nötig.
+  - version: "1.5.5"
+    date: "2026-12-23"
+    channel: stable
+    os: android
+    url: "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/mobilereport-enterprise-v1.5.5/FehlerFuchs_MobileReport_Enterprise_v1.5.5_62.apk"
+    filename: FehlerFuchs_MobileReport_Enterprise_v1.5.5_62.apk
+    size: { bytes: 67815335, label: "64,7 MB", source: GitHub-Release-Asset }
+    sha256: c5121c854c176087324cce53624102d9bbd7e2fdba6f651c1d0981341a6a7819
+    signed: false
+    ohne_meldung: "Nur die Update-Dateien nach AUFTRAG FF_00 23.12.2026 10:06 (#15416, #15448); eine Aktuelles-Meldung für Enterprise gab es bei 1.5.1 bis 1.5.4 auch nicht."
+    notes: >-
+      1.5.5: PDF zeigt alle Satzzeichen richtig, dazu klarere Hinweise. Gedankenstriche, typografische
+      Anführungszeichen und das Euro-Zeichen erscheinen im PDF jetzt richtig statt als Kästchen. · Lässt
+      sich das PDF einer Meldung nicht erstellen, nennt die App die Nummer der gespeicherten Meldung und
+      den Weg, das PDF im Logbuch neu zu erzeugen. · Ein leeres oder unvollständiges PDF erkennt die App
+      und erzeugt es beim Öffnen aus dem Logbuch neu. · Support-Anfrage: Die Vorschau „Das wird
+      übertragen“ zeigt genau die Bilder, die mitgehen. Mit Diagnosedaten sind es höchstens vier.
   # 1.5.4 (59) (17.12.2026): Pflege-Release, beschlossen von Matthias (#14626), ENTSCHEIDUNG [FF_00] „Release 1.5.4: A“
   # 15:08:23 (nennt latest.json für [FF_10], Parameter Nr. 11). UEBERGABE [FF_20] 15:10:08 (#14690). APK von [FF_10] am
   # Bauort nachgemessen 15:1x: 67.405.017 B, sha256 = Angabe [FF_20]. Zertifikat gleich 1.5.3 (Angabe [FF_20]).

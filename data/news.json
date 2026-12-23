@@ -1,8 +1,32 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-21T07:50:20+01:00",
+  "generiert": "2026-12-23T10:08:00+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
+    {
+      "id": "mobilereport-1-5-5",
+      "typ": "update",
+      "produkt": "mobilereport",
+      "datum": "2026-12-23",
+      "titel": "MobileReport 1.5.5: PDF zeigt alle Satzzeichen richtig",
+      "text": "MobileReport 1.5.5 ist im Play Store. Gedankenstriche, typografische Anführungszeichen und das Euro-Zeichen erscheinen im PDF jetzt richtig statt als Kästchen. Lässt sich das PDF einer Meldung nicht erstellen, nennt die App die Nummer der gespeicherten Meldung und den Weg, das PDF im Logbuch neu zu erzeugen. Ein leeres oder unvollständiges PDF erkennt die App und erzeugt es beim Öffnen neu. In der Support-Anfrage zeigt die Vorschau „Das wird übertragen“ genau die Bilder, die mitgehen.",
+      "datumQuelle": "eigene Angabe",
+      "wege": {
+        "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.mobilereport"
+      }
+    },
+    {
+      "id": "checkin-vita-1-1-1",
+      "typ": "update",
+      "produkt": "checkin-vita",
+      "datum": "2026-12-23",
+      "titel": "CheckInVita 1.1.1: Fehler behoben",
+      "text": "CheckInVita 1.1.1 ist im Play Store. Nach dem Wechsel der Blutzucker-Einheit zeigen Trends und Wochenvergleich sofort die neue Einheit, ohne Neustart. Die Diagrammachse zeigt bei mmol/l jede Zahl nur einmal, mit Komma. Einträge mit gleicher Uhrzeit bleiben in fester Reihenfolge. Fehlermeldungen erscheinen als verständlicher deutscher Satz. Der Mail-Verlauf sagt jetzt „An Mail-App übergeben“: Senden machst du selbst in deiner Mail-App.",
+      "datumQuelle": "eigene Angabe",
+      "wege": {
+        "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.checkinvita"
+      }
+    },
     {
       "id": "orgafuchs-1-15-5",
       "typ": "update",

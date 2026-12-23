@@ -1,6 +1,6 @@
 {
-  "version": "1.5.4",
-  "download_url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/mobilereport-enterprise-v1.5.4/FehlerFuchs_MobileReport_Enterprise_v1.5.4_59.apk",
-  "sha256": "1ad5060da51deae2ef6005fa7d296566872867f352714b87abdd2fe5ba5c1743",
-  "notes": "1.5.4: Technische Pflege. Die App ist mit neuen Werkzeugen gebaut und nutzt aktualisierte Bausteine für die Oberfläche. An der Bedienung ändert sich nichts."
+  "version": "1.5.5",
+  "download_url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/mobilereport-enterprise-v1.5.5/FehlerFuchs_MobileReport_Enterprise_v1.5.5_62.apk",
+  "sha256": "c5121c854c176087324cce53624102d9bbd7e2fdba6f651c1d0981341a6a7819",
+  "notes": "1.5.5: PDF zeigt alle Satzzeichen richtig, dazu klarere Hinweise. Gedankenstriche, typografische Anführungszeichen und das Euro-Zeichen erscheinen im PDF jetzt richtig statt als Kästchen. · Lässt sich das PDF einer Meldung nicht erstellen, nennt die App die Nummer der gespeicherten Meldung und den Weg, das PDF im Logbuch neu zu erzeugen. · Ein leeres oder unvollständiges PDF erkennt die App und erzeugt es beim Öffnen aus dem Logbuch neu. · Support-Anfrage: Die Vorschau „Das wird übertragen“ zeigt genau die Bilder, die mitgehen. Mit Diagnosedaten sind es höchstens vier."
 }
