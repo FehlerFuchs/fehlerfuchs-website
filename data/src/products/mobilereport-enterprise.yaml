@@ -97,22 +97,22 @@ editions:
 # ACHTUNG: Aus diesen Angaben entstehen die Manifeste, die ausgelieferte
 # Apps lesen. Der Text unter notes erscheint WÖRTLICH im Update-Hinweis.
 releases:
-  # 1.5.5 (62) (23.12.2026): AUFTRAG [FF_00] 10:06 auf Wort Matthias (#15416, #15448), nennt ausdrücklich
-  # updates/mobilereport-enterprise/latest (Parameter Nr. 11). Release-Akte [FF_20] 09:01 (#V_0041). APK von [FF_10]
-  # am Bauort nachgemessen 23.12.2026 10:1x: 67.815.335 B, sha256 = Angabe [FF_00] und [FF_20]. Enterprise-Schlüssel
+  # 1.5.5 (63) (23.12.2026): AUFTRAG [FF_00] 10:06 auf Wort Matthias (#15416, #15448), nennt ausdrücklich
+  # updates/mobilereport-enterprise/latest (Parameter Nr. 11). Bau 63 nach #15471, Nachprüfung bestanden (#15489),
+  # SIGNAL [FF_00] 12:13:17 (#15490). APK von [FF_10] am Bauort nachgemessen 23.12.2026 12:1x: 68.618.151 B,
+  # sha256 = Angabe [FF_00]; das Asset im Release-Entwurf trägt denselben digest. Enterprise-Schlüssel
   # faf0e401…e79f (gleich 1.5.4). VORBEREITET, NICHT LIVE: Deploy erst nach Gerätelauf, Signal [FF_00], GitHub-Release
   # mobilereport-enterprise-v1.5.5 veröffentlicht und am öffentlichen Download nachgemessen, und Klick Matthias.
   # notes: gekürzter Store-Text, 495 Zeichen (Wort Matthias „A 495 Zeichen (Empfohlen)“, #15471; Wortlaut BEFUND [FF_13]
-  # 10:39:24), ohne Anrede, daher kein notes_seite nötig. ACHTUNG: Bau 63 kommt (#15471); url, filename, size und sha256
-  # unten gelten noch für Bau 62 und werden ersetzt, sobald [FF_00] Datei und Hash schickt.
+  # 10:39:24), ohne Anrede, daher kein notes_seite nötig.
   - version: "1.5.5"
     date: "2026-12-23"
     channel: stable
     os: android
-    url: "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/mobilereport-enterprise-v1.5.5/FehlerFuchs_MobileReport_Enterprise_v1.5.5_62.apk"
-    filename: FehlerFuchs_MobileReport_Enterprise_v1.5.5_62.apk
-    size: { bytes: 67815335, label: "64,7 MB", source: GitHub-Release-Asset }
-    sha256: c5121c854c176087324cce53624102d9bbd7e2fdba6f651c1d0981341a6a7819
+    url: "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/mobilereport-enterprise-v1.5.5/FehlerFuchs_MobileReport_Enterprise_v1.5.5_63.apk"
+    filename: FehlerFuchs_MobileReport_Enterprise_v1.5.5_63.apk
+    size: { bytes: 68618151, label: "65,4 MB", source: GitHub-Release-Asset }
+    sha256: ba3450bb4fa6a79d7528192d54445fb96401818314aa5970550c1e6f0d07e150
     signed: false
     ohne_meldung: "Nur die Update-Dateien nach AUFTRAG FF_00 23.12.2026 10:06 (#15416, #15448); eine Aktuelles-Meldung für Enterprise gab es bei 1.5.1 bis 1.5.4 auch nicht."
     notes: >-
