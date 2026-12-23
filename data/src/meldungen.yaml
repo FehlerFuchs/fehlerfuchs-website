@@ -31,7 +31,7 @@ meldungen:
 
   # MobileReport 1.5.5 (versionCode 62), Consumer. Play-Store-App: kein Release im Modell. VORBEREITET am 23.12.2026
   # auf AUFTRAG [FF_00] 10:06 (Wort Matthias #15416, #15448), NICHT LIVE: erst nach Gerätelauf, Store-Einreichung,
-  # Signal [FF_00] und Klick Matthias. Text aus dem freigegebenen Store-Text (#15432, Release-Akte [FF_20]),
+  # Signal [FF_00] und Klick Matthias. Text aus dem Store-Text (#15432), gekürzt wie entschieden (#15471),
   # nichts erfunden (P8). KEINE Buildnummer.
   - id: mobilereport-1-5-5
     typ: update
@@ -39,8 +39,8 @@ meldungen:
     datum: "2026-12-23"
     titel: "MobileReport 1.5.5: PDF zeigt alle Satzzeichen richtig"
     text: >-
-      MobileReport 1.5.5 ist im Play Store. Gedankenstriche, typografische Anführungszeichen und das
-      Euro-Zeichen erscheinen im PDF jetzt richtig statt als Kästchen. Lässt sich das PDF einer Meldung nicht
+      MobileReport 1.5.5 ist im Play Store. Gedankenstriche, Anführungszeichen und das Euro-Zeichen
+      erscheinen im PDF jetzt richtig statt als Kästchen. Lässt sich das PDF einer Meldung nicht
       erstellen, nennt die App die Nummer der gespeicherten Meldung und den Weg, das PDF im Logbuch neu zu
       erzeugen. Ein leeres oder unvollständiges PDF erkennt die App und erzeugt es beim Öffnen neu. In der
       Support-Anfrage zeigt die Vorschau „Das wird übertragen“ genau die Bilder, die mitgehen.

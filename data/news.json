@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-23T10:44:42+01:00",
+  "generiert": "2026-12-23T10:47:36+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
     {
@@ -9,7 +9,7 @@
       "produkt": "mobilereport",
       "datum": "2026-12-23",
       "titel": "MobileReport 1.5.5: PDF zeigt alle Satzzeichen richtig",
-      "text": "MobileReport 1.5.5 ist im Play Store. Gedankenstriche, typografische Anführungszeichen und das Euro-Zeichen erscheinen im PDF jetzt richtig statt als Kästchen. Lässt sich das PDF einer Meldung nicht erstellen, nennt die App die Nummer der gespeicherten Meldung und den Weg, das PDF im Logbuch neu zu erzeugen. Ein leeres oder unvollständiges PDF erkennt die App und erzeugt es beim Öffnen neu. In der Support-Anfrage zeigt die Vorschau „Das wird übertragen“ genau die Bilder, die mitgehen.",
+      "text": "MobileReport 1.5.5 ist im Play Store. Gedankenstriche, Anführungszeichen und das Euro-Zeichen erscheinen im PDF jetzt richtig statt als Kästchen. Lässt sich das PDF einer Meldung nicht erstellen, nennt die App die Nummer der gespeicherten Meldung und den Weg, das PDF im Logbuch neu zu erzeugen. Ein leeres oder unvollständiges PDF erkennt die App und erzeugt es beim Öffnen neu. In der Support-Anfrage zeigt die Vorschau „Das wird übertragen“ genau die Bilder, die mitgehen.",
       "datumQuelle": "eigene Angabe",
       "wege": {
         "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.mobilereport"
