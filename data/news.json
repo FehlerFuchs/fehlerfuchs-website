@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-23T10:08:00+01:00",
+  "generiert": "2026-12-23T10:44:42+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
     {
@@ -13,18 +13,6 @@
       "datumQuelle": "eigene Angabe",
       "wege": {
         "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.mobilereport"
-      }
-    },
-    {
-      "id": "checkin-vita-1-1-1",
-      "typ": "update",
-      "produkt": "checkin-vita",
-      "datum": "2026-12-23",
-      "titel": "CheckInVita 1.1.1: Fehler behoben",
-      "text": "CheckInVita 1.1.1 ist im Play Store. Nach dem Wechsel der Blutzucker-Einheit zeigen Trends und Wochenvergleich sofort die neue Einheit, ohne Neustart. Die Diagrammachse zeigt bei mmol/l jede Zahl nur einmal, mit Komma. Einträge mit gleicher Uhrzeit bleiben in fester Reihenfolge. Fehlermeldungen erscheinen als verständlicher deutscher Satz. Der Mail-Verlauf sagt jetzt „An Mail-App übergeben“: Senden machst du selbst in deiner Mail-App.",
-      "datumQuelle": "eigene Angabe",
-      "wege": {
-        "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.checkinvita"
       }
     },
     {
