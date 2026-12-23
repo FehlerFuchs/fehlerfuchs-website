@@ -39,8 +39,7 @@ meldungen:
     datum: "2026-12-23"
     titel: "MobileReport 1.5.5: PDF zeigt alle Satzzeichen richtig"
     text: >-
-      MobileReport 1.5.5 kommt: Im Play Store erscheint die neue Fassung, sobald Google sie freigegeben hat.
-      Gedankenstriche, Anführungszeichen und das Euro-Zeichen erscheinen im PDF jetzt richtig statt als Kästchen. Lässt sich das PDF einer Meldung nicht
+      MobileReport 1.5.5 ist jetzt im Play Store. Gedankenstriche, Anführungszeichen und das Euro-Zeichen erscheinen im PDF jetzt richtig statt als Kästchen. Lässt sich das PDF einer Meldung nicht
       erstellen, nennt die App die Nummer der gespeicherten Meldung und den Weg, das PDF im Logbuch neu zu
       erzeugen. Ein leeres oder unvollständiges PDF erkennt die App und erzeugt es beim Öffnen neu. In der
       Support-Anfrage zeigt die Vorschau „Das wird übertragen“ genau die Bilder, die mitgehen.
@@ -48,16 +47,15 @@ meldungen:
   # CheckInVita 1.1.1 (versionCode 10). Play-Store-App: kein Release im Modell. Am 23.12.2026 10:44 zurückgehalten
   # (Wort Matthias „B Erst beheben“, #15465), nach Bau 10 und bestandener Nachprüfung (#15489) wieder eingeschaltet auf
   # SIGNAL [FF_00] 12:13:17 (#15490). Text aus dem freigegebenen „Was ist neu“ 1.1.1 (10) (Wort Matthias „A Mit neuem
-  # Satz“, #15482), nichts erfunden (P8). Kein „ist im Play Store“: die Play-Seite zeigt die Fassung erst nach der
-  # Freigabe durch Google (SIGNAL [FF_00]). KEINE Buildnummer. Live nur mit Klick Matthias (Parameter Nr. 15).
+  # Satz“, #15482), nichts erfunden (P8). „ist jetzt im Play Store“ erst nach Wort Matthias „alle updates sind online“
+  # (14:23:12, #15519); bis dahin „erscheint, sobald Google sie freigegeben hat“. KEINE Buildnummer. Live nur mit Klick Matthias (Parameter Nr. 15).
   - id: checkin-vita-1-1-1
     typ: update
     produkt: checkin-vita
     datum: "2026-12-23"
     titel: "CheckInVita 1.1.1: Fehler behoben, Backup auch aufs Gerät"
     text: >-
-      CheckInVita 1.1.1 kommt: Im Play Store erscheint die neue Fassung, sobald Google sie freigegeben hat. Nach
-      dem Wechsel der Blutzucker-Einheit zeigen Trends und Wochenvergleich sofort die neue Einheit, ohne Neustart.
+      CheckInVita 1.1.1 ist jetzt im Play Store. Nach dem Wechsel der Blutzucker-Einheit zeigen Trends und Wochenvergleich sofort die neue Einheit, ohne Neustart.
       Die Diagrammachse zeigt bei mmol/l jede Zahl nur einmal, mit Komma. Einträge mit gleicher Uhrzeit bleiben in
       fester Reihenfolge. Fehlermeldungen erscheinen als verständlicher deutscher Satz. Der Mail-Verlauf sagt jetzt
       „An Mail-App übergeben“: Senden machst du selbst in deiner Mail-App. Neu: Das Backup lässt sich auch direkt
