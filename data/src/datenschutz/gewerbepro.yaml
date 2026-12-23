@@ -260,8 +260,8 @@ loeschung: >-
   nicht, du kannst es jederzeit von Hand löschen. Nach dem Wechsel von 1.0.0 auf 1.1.0 löscht die Anwendung die
   alte Kopie im Programmordner beim nächsten Start selbst, sofern sie der
   geprüften Übertragung entspricht; ein älterer Stand in %APPDATA% bleibt als
-  Daten_vor_Umzug_<Zeit> erhalten. Die Lizenzdatei entfernen ‚Alle Geschäftsdaten
-  löschen‘ und die Deinstallation nicht. Löst du die Lizenz in den Einstellungen,
+  Daten_vor_Umzug_<Zeit> erhalten. Die Lizenzdatei entfernen „Alle Geschäftsdaten
+  löschen“ und die Deinstallation nicht. Löst du die Lizenz in den Einstellungen,
   wird ihr Inhalt geleert; die Datei kannst du danach von Hand löschen. Eine hinterlegte Lizenz lässt sich in den
   Einstellungen vom Gerät lösen.
 
