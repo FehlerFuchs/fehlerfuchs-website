@@ -1,8 +1,36 @@
 slug: mobilereport
 name: MobileReport
-stand: "2026-12-22"
+stand: "2026-12-23"
 geprueft_von: 20_MobileReport
-fassung: "1.5.4+59 (Release-Bau aus Commit 36ba37e; Matthias hat sie am 17.12.2026 um 16:26 in Google Play eingereicht (LogBuch #14705); live in der Play-Produktion seit 17.12.2026, 16:48, öffentliche Store-Seite um 20:41 als 1.5.4 gemessen, Länder DE, AT, CH (Meldung [FF_13] P5, LogBuch #14758); hochgeladenes Bundle FehlerFuchs_MobileReport_v1.5.4_59.aab, 65.245.531 Byte, SHA-256 beginnt mit a9abdac4). Davor ausgeliefert: 1.5.3+58 (seit 19.11.2026). Davor 1.5.2+57 (gebaut am 17.11.2026 mit Flutter 3.50.0; Matthias hat sie am 17.11.2026 um 12:08 in Google Play eingereicht; live in der Play-Produktion am 17.11.2026 um 12:28 (Console „Veröffentlicht am“, gemessen von [FF_13]); öffentliche Store-Seite um 12:48 „Aktualisiert am 17.11.2026“ mit den Neuerungen, Länder DE, AT, CH (Meldung [FF_13] P5 12:49, Wort Matthias 12:44:56, LogBuch [FF_00] #10258); +56 vom 13.11.2026 wurde nie ausgeliefert). Davor ausgeliefert: 1.5.1+55 (seit 30.10.2026, 21:10 in der Play-Produktion, voller Roll-out; am 30.10. um 21:25 auf der öffentlichen Store-Seite als 1.5.1 gemessen; zusammengeführte Consumer-App mit In-App-Kauf). Vorgänger 1.5.0+54 vom 26.09.2026. Geprüft an der einen Codebasis MobileReport_Master\\01_App – der früher genannte Ordner FehlerFuchsMR_Pro ist seit dem 17.09.2026 Archiv."
+fassung: "1.5.5+63 (Release-Bau aus Commit 123f795; Matthias hat sie am 23.12.2026 um 12:40 in Google Play eingereicht (LogBuch #15500); live in der Play-Produktion seit 23.12.2026, 12:59, Rollout 100 %, öffentliche Store-Seite um 14:24:24 als 1.5.5 gemessen (Ziel-SDK 36, ab API 26), Länder DE, AT, CH (Meldung [FF_13] P5, LogBuch #15520); hochgeladenes Bundle FehlerFuchs_MobileReport_v1.5.5_63.aab, 66.371.441 Byte, SHA-256 beginnt mit 0b63d767). Davor ausgeliefert: 1.5.4+59 (Release-Bau aus Commit 36ba37e; Matthias hat sie am 17.12.2026 um 16:26 in Google Play eingereicht (LogBuch #14705); live in der Play-Produktion seit 17.12.2026, 16:48, öffentliche Store-Seite um 20:41 als 1.5.4 gemessen, Länder DE, AT, CH (Meldung [FF_13] P5, LogBuch #14758); hochgeladenes Bundle FehlerFuchs_MobileReport_v1.5.4_59.aab, 65.245.531 Byte, SHA-256 beginnt mit a9abdac4). Davor 1.5.3+58 (seit 19.11.2026). Davor 1.5.2+57 (gebaut am 17.11.2026 mit Flutter 3.50.0; Matthias hat sie am 17.11.2026 um 12:08 in Google Play eingereicht; live in der Play-Produktion am 17.11.2026 um 12:28 (Console „Veröffentlicht am“, gemessen von [FF_13]); öffentliche Store-Seite um 12:48 „Aktualisiert am 17.11.2026“ mit den Neuerungen, Länder DE, AT, CH (Meldung [FF_13] P5 12:49, Wort Matthias 12:44:56, LogBuch [FF_00] #10258); +56 vom 13.11.2026 wurde nie ausgeliefert). Davor ausgeliefert: 1.5.1+55 (seit 30.10.2026, 21:10 in der Play-Produktion, voller Roll-out; am 30.10. um 21:25 auf der öffentlichen Store-Seite als 1.5.1 gemessen; zusammengeführte Consumer-App mit In-App-Kauf). Vorgänger 1.5.0+54 vom 26.09.2026. Geprüft an der einen Codebasis MobileReport_Master\\01_App – der früher genannte Ordner FehlerFuchsMR_Pro ist seit dem 17.09.2026 Archiv."
+
+# Nachgezogen am 23.12.2026 auf 1.5.5+63 (ERGEBNIS [FF_13] P5 vom 23.12.2026 14:25,
+# LogBuch #15520; Pflicht nach Regel B8, Version mit Außenwirkung). Datenschutzseitig
+# KEINE Änderung gegenüber 1.5.4+59. Belegt mit git diff 36ba37e (1.5.4+59) .. 123f795
+# (1.5.5+63), gleicher Quelltext wie Enterprise:
+# - android/, pubspec.lock und der Generator der Consumer-pubspec (tool/pubspec_erzeugen)
+#   nicht im Diff; in_app_purchase also wie bisher. tool/ nur Bauhilfen (paketstand.dart,
+#   release.dart), die nicht in die App gehen.
+# - pubspec.yaml: Version und eine mitgelieferte Schrift für PDFs
+#   (assets/fonts/Inter-Regular.ttf mit Lizenztext OFL.txt, SIL OFL 1.1, Befund #15096);
+#   sie liegt im Paket, nichts wird nachgeladen.
+# - lib/: kein neuer Netz- oder Speicherzugriff (Suche in den hinzugefügten Zeilen nach
+#   http, Uri, launchUrl, SharedPreferences, secure_storage, Permission, MethodChannel,
+#   Socket: 0 Treffer). Das Support-Formular liest Vorschau und Absenden jetzt aus
+#   derselben Planung (lib/core/kontakt/uebertragung.dart, Vollaudit V0041); übertragen
+#   wird dasselbe wie bisher, höchstens fünf Bilder, mit Diagnosedaten höchstens vier.
+#   Dazu deutsche Systemtexte (app.dart, Befund #15462) und PDF-Prüfung beim Öffnen
+#   aus dem Logbuch, beides rein lokal.
+# Selbst gemessen am 23.12.2026 am hochgeladenen Bundle (SHA-256 0b63d767…0fb1caf, gleich
+# dem Wert im ERGEBNIS [FF_13]): Manifest base/manifest/AndroidManifest.xml mit denselben
+# vier uses-permission wie 1.5.4+59 (INTERNET, com.android.vending.BILLING,
+# ACCESS_NETWORK_STATE, eigene Hilfsberechtigung DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION);
+# DUMP und BIND_JOB_SERVICE nur als Schutz an Bausteinen. Gegengelesen mit aapt2 an der
+# Release-APK 1.5.5+63 aus demselben Bau: dieselben vier. 0 Treffer für READ_CONTACTS,
+# CAMERA, STORAGE, LOCAL_NETWORK, AD_ID und LOCATION. Google-Telemetrie weiterhin enthalten
+# (CctBackendFactory, TransportBackendDiscovery, JobInfoSchedulerService; dazu
+# com.google.firebase.encoders.proto.Protobuf als ihr Kodierer, 1 Treffer wie bei 1.5.4+59,
+# kein Firebase-Dienst); com.google.android.play.billingclient.version 9.1.0 unverändert.
 
 # Nachgezogen am 22.12.2026 auf 1.5.4+59 (AUFTRAG [FF_00] 22.12.2026 19:19, Baufreigabe nur
 # für diese Datei und den Enterprise-Steckbrief, LogBuch #15295). Datenschutzseitig KEINE
@@ -246,9 +274,10 @@ vorhandener_text: lib/features/privacy/privacy_page.dart (In-App); Website fehle
 
 # 22.12.2026 neu angelegt wie im Enterprise-Steckbrief (AUFTRAG [FF_00] #15295).
 entwicklungsstand: >-
-  Der veröffentlichte Datenschutzstand ist seit dem 17.12.2026 1.5.4+59 (Google
-  Play, App-Stand 36ba37e), datenschutzseitig unverändert gegenüber 1.5.2+57
-  (17.11.2026, Bilder-Ablage) und 1.5.3+58 (19.11.2026). Davor 1.5.1+55
+  Der veröffentlichte Datenschutzstand ist seit dem 23.12.2026 1.5.5+63 (Google
+  Play, App-Stand 123f795), datenschutzseitig unverändert gegenüber 1.5.4+59
+  (17.12.2026), 1.5.3+58 (19.11.2026) und 1.5.2+57 (17.11.2026, Bilder-Ablage).
+  Davor 1.5.1+55
   (30.10.2026, zusammengeführte Consumer-App mit In-App-Kauf) und 1.5.0+54
   (26.09.2026).
 
