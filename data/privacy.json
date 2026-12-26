@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-26T20:56:03+01:00",
+  "generiert": "2026-12-27T00:01:23+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "steckbriefe": [
     {
@@ -1700,9 +1700,9 @@
     {
       "slug": "pdfuchsreader",
       "name": "PDFuchs Reader",
-      "stand": "2026-11-30",
+      "stand": "2026-12-26",
       "geprueft_von": "26_PDFuchs (Slug-Eigentümer seit 18.08.2026). Windows-Teil am 06.11.2026 entfernt (Auftrag [FF_00], Befund 2 der Webseiten-Sichtung, LogBuch #9228): Unter Windows gibt es seit 20.10.2026 kein eigenes Reader-Programm mehr, die Nutzungsbedingungen nennen nur Android. Der Steckbrief beschreibt jetzt allein die Android-App.",
-      "fassung": "Android-Fassung 1.4.1 (versionCode 10, Paket eu.fehlerfuchs.pdfuchsreader): seit 29.11.2026 in Google Play veröffentlicht, voller Rollout. Vorher im Release-Gate auf einem Galaxy S8+ und einem Fire HD 10 geprüft. Geprüft am aktuellen Code und Manifest. 1.4.1 ändert an den Berechtigungen und an den Übertragungen nichts: Im Release-APK 1.4.1 (10) stehen dieselben zwei Einträge wie in 1.4.0 (INTERNET und die AndroidX-Schutzberechtigung), es kommt keine Bibliothek hinzu. 1.4.1 behebt Anzeigefehler beim Blättern. Neu ist nur eine lokale Funktion: Dateien, die per „Öffnen mit“ oder „Teilen“ ankommen, stehen jetzt in „Zuletzt geöffnet“; ihre Arbeitskopie bleibt dafür über einen Neustart der App erhalten. Der Datenschutztext in der App nennt jetzt auch die gespeicherten Einstellungen und das Verzeichnis der Arbeitskopien (Stand November 2026); wenn die App englisch eingestellt ist, steht darüber der Hinweis „Legal texts are provided in German.“",
+      "fassung": "Android-Fassung 1.4.2 (versionCode 15, Paket eu.fehlerfuchs.pdfuchsreader): seit 26.12.2026 in Google Play veröffentlicht, voller Rollout. Vorher auf einem Galaxy S8+ und einem Galaxy XCover 5 geprüft. Geprüft am Code und am Manifest der veröffentlichten Fassung. 1.4.2 ändert an den Berechtigungen, an den Übertragungen und an den Speicherorten nichts: Das Manifest im Release-APK 1.4.2 (15) unterscheidet sich von 1.4.1 (10) nur in der Versionsangabe, und die Rechtstexte in der App sind wortgleich. 1.4.2 behebt Fehler beim Bearbeiten von Seiten, bei Links und beim Blättern, meldet leere oder beschädigte Dateien verständlich (sie kommen nicht mehr in „Zuletzt geöffnet“) und bringt neuere Fassungen der Bibliotheken für PDF-Anzeige und Dateiauswahl.",
       "lokal_only": false,
       "auf_dem_geraet": [
         {
@@ -1758,7 +1758,7 @@
           "name": "(Android – keine weiteren)",
           "wofuer": "Die App fordert keine weiteren Berechtigungen an – insbesondere keinen Zugriff auf Speicher, Kamera, Standort, Kontakte oder Mikrofon.",
           "pflicht": false,
-          "beleg": "Release-Manifest von 1.0.0 vollständig ausgelesen; aktuelles Manifest und Abhängigkeiten statisch geprüft. Für 1.3.1 gegen 1.3.0 verglichen (22.10.2026): Manifest unverändert; [FF_13] bestätigte im AAB 1.3.1 (7) dieselben zwei Einträge (INTERNET und die AndroidX-Schutzberechtigung). Für 1.4.0 gegen 1.3.2 verglichen (23.11.2026, aapt am Release-APK 1.4.0 (9) und 1.3.2 (8)): dieselben zwei Einträge. Sie enthalten weiterhin keine fachliche Berechtigung außer INTERNET. Das ungenutzte Paket permission_handler ist seit 07.08.2026 entfernt."
+          "beleg": "Release-Manifest von 1.0.0 vollständig ausgelesen; aktuelles Manifest und Abhängigkeiten statisch geprüft. Für 1.3.1 gegen 1.3.0 verglichen (22.10.2026): Manifest unverändert; [FF_13] bestätigte im AAB 1.3.1 (7) dieselben zwei Einträge (INTERNET und die AndroidX-Schutzberechtigung). Für 1.4.0 gegen 1.3.2 verglichen (23.11.2026, aapt am Release-APK 1.4.0 (9) und 1.3.2 (8)): dieselben zwei Einträge. Für 1.4.2 gegen 1.4.1 verglichen (aapt am Release-APK 1.4.2 (15) und 1.4.1 (10)): dieselben zwei Einträge. Sie enthalten weiterhin keine fachliche Berechtigung außer INTERNET. Das ungenutzte Paket permission_handler ist seit 07.08.2026 entfernt."
         }
       ],
       "uebertragungen": [
@@ -1788,7 +1788,7 @@
           "was": "Die geöffnete PDF-Datei",
           "wann": "Nur wenn der Nutzer „Teilen“ oder „Drucken“ auslöst; wohin sie geht, bestimmt der Nutzer",
           "freiwillig": true,
-          "beleg": "05_App/pdfuchsreader_mobile/lib/features/viewer/viewer_screen.dart (Zeile 164, 177)"
+          "beleg": "05_App/pdfuchsreader_mobile/lib/features/viewer/viewer_screen.dart (Zeile 173, 186)"
         }
       ],
       "fremde_dienste": [
