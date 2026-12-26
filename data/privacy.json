@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-26T12:34:12+01:00",
+  "generiert": "2026-12-26T20:56:03+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "steckbriefe": [
     {
@@ -1858,9 +1858,9 @@
     {
       "slug": "snapfuchs",
       "name": "SnapFuchs",
-      "stand": "2026-10-19",
+      "stand": "2026-12-26",
       "geprueft_von": "30_SnapFuchs",
-      "fassung": "1.2.3 (versionCode 12)",
+      "fassung": "1.2.6 (versionCode 16)",
       "lokal_only": false,
       "auf_dem_geraet": [
         {
@@ -1952,7 +1952,7 @@
         },
         {
           "wohin": "license.fehlerfuchs.eu",
-          "was": "Nachrichtentext, freiwillig Name und E-Mail-Adresse, App-Name sowie optional angehängte Bilder. Nur wenn der Nutzer den Haken „Diagnosedaten mitsenden“ setzt, kommen zusätzlich App-Version, Android-Version, Gerätemodell und Edition mit sowie eine Diagnosedatei mit Technikdaten und dem App-eigenen Fehlerlog",
+          "was": "Nachrichtentext, freiwillig Name und E-Mail-Adresse, App-Name sowie optional angehängte Bilder. Nur wenn der Nutzer den Haken „Diagnosedaten mitsenden“ setzt, kommen zusätzlich App-Version, Android-Version und Gerätemodell mit sowie eine Diagnosedatei mit Technikdaten und dem App-eigenen Fehlerlog",
           "wann": "nur wenn der Nutzer das Feedback-Formular aktiv absendet",
           "freiwillig": true,
           "beleg": "lib/core/kontakt/kontakt_service.dart, lib/features/info/feedback_screen.dart"

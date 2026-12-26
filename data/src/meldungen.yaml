@@ -29,6 +29,38 @@
 
 meldungen:
 
+  # SnapFuchs 1.2.6 (versionCode 16). Play-Store-App: kein Release im Modell. Live seit 26.12.2026 20:30 (Console),
+  # P5-Meldung [FF_13] 20:49 (#15969); Store-Seite von [FF_10] am 26.12.2026 gelesen (1.2.6, „Neu in 1.2.6“). Text aus
+  # den sieben Punkten im Store (freigegeben #15941), für Besucher geschrieben, nichts erfunden (P8). KEINE Buildnummer.
+  # Nachgezogen nach Parameter Nr. 14; live nur mit Klick Matthias (Nr. 15).
+  - id: snapfuchs-1-2-6
+    typ: update
+    produkt: snapfuchs
+    datum: "2026-12-26"
+    titel: "SnapFuchs 1.2.6: grüner Rahmen nur, wenn das ganze Blatt im Bild ist"
+    text: >-
+      SnapFuchs 1.2.6 ist im Play Store. Ragt das Blatt über den Bildrand, wird der Rahmen nicht mehr grün, und
+      die App rät „Etwas weiter weg“. Ein Rahmen um Text oder ein Foto mitten im Blatt bleibt orange. Der
+      Stapelscan wartet nach dem Seitenwechsel, bis das neue Blatt ruhig liegt. Der Code-Scanner meldet denselben
+      Code nicht sofort noch einmal, und der Hinweis „Die Aufnahme wirkt unscharf“ kommt nicht mehr grundlos.
+      Bilder aus der Galerie prüft die App gründlicher. In den Diagnosedaten steht nicht mehr, ob du Pro hast.
+
+  # PDFuchs Reader 1.4.2 (versionCode 15). Play-Store-App: kein Release im Modell. Live seit 26.12.2026 20:41
+  # (Console), P5-Meldung [FF_13] 20:49 (#15969); Store-Seite von [FF_10] am 26.12.2026 gelesen (1.4.2). Text aus den
+  # acht Punkten im Store, für Besucher geschrieben, nichts erfunden (P8). KEINE Buildnummer.
+  # Nachgezogen nach Parameter Nr. 14; live nur mit Klick Matthias (Nr. 15).
+  - id: pdfuchsreader-1-4-2
+    typ: update
+    produkt: pdfuchsreader
+    datum: "2026-12-26"
+    titel: "PDFuchs Reader 1.4.2: Links und Formularfelder bleiben beim Bearbeiten erhalten"
+    text: >-
+      PDFuchs Reader 1.4.2 ist im Play Store. Wenn du Seiten bearbeitest, bleiben Formularfelder, Links und
+      Inhaltsverzeichnis in der Kopie erhalten. Links im Dokument springen in jeder Ansicht zur Zielseite. Ein
+      Doppeltipp vergrößert, und vergrößerte Seiten werden scharf. Im Buchmodus ist die Zielseite beim Umblättern
+      sofort da, und nach erneutem Speichern siehst du gleich den neuen Stand. Bei leeren oder beschädigten Dateien
+      kommt eine klare Meldung, und Dateien werden sicherer geöffnet. Das Handbuch ist aktualisiert.
+
   # MobileReport 1.5.5 (versionCode 62), Consumer. Play-Store-App: kein Release im Modell. VORBEREITET am 23.12.2026
   # auf AUFTRAG [FF_00] 10:06 (Wort Matthias #15416, #15448), NICHT LIVE: erst nach Gerätelauf, Store-Einreichung,
   # Signal [FF_00] und Klick Matthias. Text aus dem Store-Text (#15432), gekürzt wie entschieden (#15471),

@@ -1,8 +1,32 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-23T14:23:58+01:00",
+  "generiert": "2026-12-26T20:56:03+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
+    {
+      "id": "snapfuchs-1-2-6",
+      "typ": "update",
+      "produkt": "snapfuchs",
+      "datum": "2026-12-26",
+      "titel": "SnapFuchs 1.2.6: grüner Rahmen nur, wenn das ganze Blatt im Bild ist",
+      "text": "SnapFuchs 1.2.6 ist im Play Store. Ragt das Blatt über den Bildrand, wird der Rahmen nicht mehr grün, und die App rät „Etwas weiter weg“. Ein Rahmen um Text oder ein Foto mitten im Blatt bleibt orange. Der Stapelscan wartet nach dem Seitenwechsel, bis das neue Blatt ruhig liegt. Der Code-Scanner meldet denselben Code nicht sofort noch einmal, und der Hinweis „Die Aufnahme wirkt unscharf“ kommt nicht mehr grundlos. Bilder aus der Galerie prüft die App gründlicher. In den Diagnosedaten steht nicht mehr, ob du Pro hast.",
+      "datumQuelle": "eigene Angabe",
+      "wege": {
+        "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.snapfuchs"
+      }
+    },
+    {
+      "id": "pdfuchsreader-1-4-2",
+      "typ": "update",
+      "produkt": "pdfuchsreader",
+      "datum": "2026-12-26",
+      "titel": "PDFuchs Reader 1.4.2: Links und Formularfelder bleiben beim Bearbeiten erhalten",
+      "text": "PDFuchs Reader 1.4.2 ist im Play Store. Wenn du Seiten bearbeitest, bleiben Formularfelder, Links und Inhaltsverzeichnis in der Kopie erhalten. Links im Dokument springen in jeder Ansicht zur Zielseite. Ein Doppeltipp vergrößert, und vergrößerte Seiten werden scharf. Im Buchmodus ist die Zielseite beim Umblättern sofort da, und nach erneutem Speichern siehst du gleich den neuen Stand. Bei leeren oder beschädigten Dateien kommt eine klare Meldung, und Dateien werden sicherer geöffnet. Das Handbuch ist aktualisiert.",
+      "datumQuelle": "eigene Angabe",
+      "wege": {
+        "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.pdfuchsreader"
+      }
+    },
     {
       "id": "mobilereport-1-5-5",
       "typ": "update",

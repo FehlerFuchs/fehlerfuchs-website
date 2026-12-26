@@ -1,8 +1,8 @@
 slug: snapfuchs
 name: SnapFuchs
-stand: "2026-10-19"
+stand: "2026-12-26"
 geprueft_von: 30_SnapFuchs
-fassung: "1.2.3 (versionCode 12)"
+fassung: "1.2.6 (versionCode 16)"
 
 # Beim App-Start fragt die Pro-Freischaltung automatisch den Kaufstatus bei
 # Google Play ab (restorePurchases). Nutzerinhalte (Scans, PDFs, erkannter
@@ -85,7 +85,7 @@ uebertragungen:
     freiwillig: false
     beleg: lib/utils/pro_check.dart
   - wohin: license.fehlerfuchs.eu
-    was: Nachrichtentext, freiwillig Name und E-Mail-Adresse, App-Name sowie optional angehängte Bilder. Nur wenn der Nutzer den Haken „Diagnosedaten mitsenden“ setzt, kommen zusätzlich App-Version, Android-Version, Gerätemodell und Edition mit sowie eine Diagnosedatei mit Technikdaten und dem App-eigenen Fehlerlog
+    was: Nachrichtentext, freiwillig Name und E-Mail-Adresse, App-Name sowie optional angehängte Bilder. Nur wenn der Nutzer den Haken „Diagnosedaten mitsenden“ setzt, kommen zusätzlich App-Version, Android-Version und Gerätemodell mit sowie eine Diagnosedatei mit Technikdaten und dem App-eigenen Fehlerlog
     wann: nur wenn der Nutzer das Feedback-Formular aktiv absendet
     freiwillig: true
     beleg: lib/core/kontakt/kontakt_service.dart, lib/features/info/feedback_screen.dart
