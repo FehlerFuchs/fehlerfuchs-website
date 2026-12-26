@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-15T10:52:57+01:00",
+  "generiert": "2026-12-26T21:02:07+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "wuensche": [
     {
@@ -22,7 +22,7 @@
       "thema": "anwendungswunsch",
       "quelle": "extern",
       "titel": "Eine App, die tut, was sie soll – und sonst nichts",
-      "text": "Ich nutze täglich eine App aus dem Play Store, weil ich die Funktion brauche. Aber die Werbung nervt, sie braucht ewig zum Starten, und die Hälfte der Berechtigungen verstehe ich nicht. Ich hätte gern dasselbe, nur schlank und ohne dass jemand mitliest. Muss auch nichts kostenlos sein.",
+      "text": "Ich nutze täglich eine App aus dem Play Store, weil ich die Funktion brauche. Aber die Werbung nervt, sie braucht ewig zum Starten, und die Hälfte der Berechtigungen verstehe ich nicht. Ich hätte gern dasselbe, nur schlank und ohne dass jemand mitliest. Muss auch nicht kostenlos sein.",
       "status": "in-bearbeitung",
       "kommentar": {
         "datum": "2026-07-12",
