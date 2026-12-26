@@ -1,8 +1,45 @@
 slug: mobilereport-enterprise
 name: MobileReport Enterprise
-stand: "2026-12-22"
+stand: "2026-12-26"
 geprueft_von: 20_MobileReport
-fassung: "1.5.4+59 (Release-Bau aus Commit 36ba37e; über Managed Google Play veröffentlicht am 17.12.2026 um 16:29 (Console, gemessen von [FF_15] am 22.12.2026: Track Produktion aktiv, Release 59 (1.5.4), 0 Installationen; LogBuch #15286); als Direkt-APK über das GitHub-Release seit 17.12.2026, 16:21 (LogBuch #14697)). Davor ausgeliefert: 1.5.3+58 (seit 19.11.2026 auf beiden Wegen). Davor 1.5.2+57 (gebaut am 17.11.2026 mit Flutter 3.50.0; Matthias hat sie am 17.11.2026 um 12:04 bei Managed Google Play eingereicht; Status „Veröffentlicht“ um 12:05 (Console, gemessen von [FF_15] um 12:47: Track Produktion aktiv, Release 57 (1.5.2), 0 Installationen; Meldung [FF_15] 12:48, Wort Matthias 12:44:56, LogBuch [FF_00] #10258); die Direkt-APK ist nicht Teil dieser Fassung, +56 vom 13.11.2026 wurde nie ausgeliefert). Davor ausgeliefert: 1.5.1+55 (ausgeliefert seit 30.10.2026 auf zwei Wegen: Direkt-Download als APK über das GitHub-Release (20:50) UND Managed Google Play (20:37), privat an die Kundenorganisation gebunden – öffentlich nicht gelistet). Vorgänger 1.5.0+54 vom 26.09.2026."
+fassung: "1.5.5+63 (Release-Bau aus Commit 123f795; als Direkt-APK über das GitHub-Release seit 23.12.2026, 12:14 (LogBuch #15494); über Managed Google Play veröffentlicht am 23.12.2026 um 12:41 (Console, gelesen von [FF_15]: Einreichung 9, Produktion, Status „Veröffentlicht“; LogBuch #15505)). Davor ausgeliefert: 1.5.4+59 (Release-Bau aus Commit 36ba37e; über Managed Google Play veröffentlicht am 17.12.2026 um 16:29 (Console, gemessen von [FF_15] am 22.12.2026: Track Produktion aktiv, Release 59 (1.5.4), 0 Installationen; LogBuch #15286); als Direkt-APK über das GitHub-Release seit 17.12.2026, 16:21 (LogBuch #14697)). Davor ausgeliefert: 1.5.3+58 (seit 19.11.2026 auf beiden Wegen). Davor 1.5.2+57 (gebaut am 17.11.2026 mit Flutter 3.50.0; Matthias hat sie am 17.11.2026 um 12:04 bei Managed Google Play eingereicht; Status „Veröffentlicht“ um 12:05 (Console, gemessen von [FF_15] um 12:47: Track Produktion aktiv, Release 57 (1.5.2), 0 Installationen; Meldung [FF_15] 12:48, Wort Matthias 12:44:56, LogBuch [FF_00] #10258); die Direkt-APK ist nicht Teil dieser Fassung, +56 vom 13.11.2026 wurde nie ausgeliefert). Davor ausgeliefert: 1.5.1+55 (ausgeliefert seit 30.10.2026 auf zwei Wegen: Direkt-Download als APK über das GitHub-Release (20:50) UND Managed Google Play (20:37), privat an die Kundenorganisation gebunden – öffentlich nicht gelistet). Vorgänger 1.5.0+54 vom 26.09.2026."
+
+# Nachgezogen am 26.12.2026 auf 1.5.5+63 (BAUFREIGABE [FF_00] KS-2026-12-26-01, LogBuch
+# #15577; Pflicht nach Regel B8, Version mit Außenwirkung). Datenschutzseitig KEINE
+# Änderung gegenüber 1.5.4+59. Belegt mit git diff 36ba37e (1.5.4+59) .. 123f795 (1.5.5+63):
+# - android/ und pubspec.lock nicht im Diff. tool/ nur Bauhilfen (paketstand.dart,
+#   release.dart), die nicht in die App gehen.
+# - pubspec.yaml: Version und eine mitgelieferte Schrift für PDFs
+#   (assets/fonts/Inter-Regular.ttf mit Lizenztext OFL.txt, SIL OFL 1.1, Befund #15096);
+#   sie liegt im Paket, nichts wird nachgeladen.
+# - lib/: keine neue Verbindung nach außen (Suche in den hinzugefügten Zeilen nach http,
+#   Uri, launchUrl, SharedPreferences, secure_storage, Permission, MethodChannel, Socket:
+#   0 Treffer). Lizenzdienst, Update-Hinweis und Kontaktdienst sind nicht im Diff.
+# - Rein lokal geändert: (1) Die Einrichtung sichert Bereiche, Orte, Absender, Kategorien
+#   und Empfänger jetzt bei jeder Änderung statt erst am Ende, am selben Ort wie bisher
+#   (Einstellungen der App; onboarding_page.dart). Die Datenschutz-Bestätigung wird nicht
+#   mitgesichert. (2) Nach einer Wiederherstellung löscht die App im eigenen Ordner
+#   „restored“ Dateien, auf die nichts mehr verweist (backup_service.dart). (3) Vier
+#   Fehlercodes zum PDF-Schritt (MR-P1 bis MR-P4) stehen im app-eigenen Fehlerlog, mit
+#   derselben Schwärzung wie alle Einträge.
+# - Supportformular: Vorschau und Absenden lesen aus derselben Planung
+#   (lib/core/kontakt/uebertragung.dart); übertragen wird dasselbe wie bisher, höchstens
+#   fünf Bilder, mit Diagnosedaten höchstens vier.
+# Selbst gemessen am 26.12.2026 an AAB (SHA-256 c0576d66…) und Direkt-APK (ba3450bb…),
+# beide gleich der Release-Akte: APK mit aapt2 1.5.5 (63), uses-permission nur
+# android.permission.INTERNET und die eigene Hilfsberechtigung
+# DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION. Manifest im AAB dazu android.permission.DUMP
+# (Schutz des ProfileInstaller-Empfängers, wie 1.5.4+59). 0 Treffer für READ_CONTACTS,
+# CAMERA, STORAGE, LOCAL_NETWORK, AD_ID, LOCATION, ACCESS_NETWORK_STATE und BILLING; in
+# classes.dex 0 Treffer für Play-Abrechnung, DataTransport-Telemetrie und Firebase.
+#
+# Berichtigt am 26.12.2026 (ENTSCHEIDUNG Matthias „A — berichtigen und live“, LogBuch
+# #15737; Fund #15708), NICHT neu mit 1.5.5: Der Eintrag zum Supportformular nannte als
+# Ziel die E-Mail-App. Das Formular sendet auch in Enterprise direkt an
+# license.fehlerfuchs.eu/v1/contact (kontakt_service.dart, mindestens seit 1.4.0+53); die
+# E-Mail-App ist nur der Notweg. Geändert: uebertragungen (Ziel, Name und E-Mail-Adresse,
+# Notweg), berechtigungen „Internet“ und fremde_dienste. Der Consumer-Steckbrief und die
+# Datenschutzseite der App nannten den Weg schon richtig.
 
 # Nachgezogen am 22.12.2026 auf 1.5.4+59 (AUFTRAG [FF_00] 22.12.2026 19:08, Baufreigabe nur
 # für diese Datei, LogBuch #15291). Datenschutzseitig KEINE Änderung gegenüber 1.5.2+57.
@@ -119,11 +156,11 @@ auf_dem_geraet:
 berechtigungen:
   - name: Internet
     wofuer: >-
-      Freischalten und Prüfen der Firmenlizenz sowie der Hinweis auf eine neuere
-      Fassung. Zum Erfassen von Meldungen, zum Erzeugen der PDF-Berichte und fürs
+      Freischalten und Prüfen der Firmenlizenz, der Hinweis auf eine neuere
+      Fassung sowie das Absenden des Support- und Kontaktformulars. Zum Erfassen von Meldungen, zum Erzeugen der PDF-Berichte und fürs
       Logbuch wird sie nicht benötigt.
     pflicht: false
-    beleg: gebautes Manifest 1.5.4+59 (AAB, gemessen von [FF_00] am 22.12.2026) – einzige Nutzerberechtigung ist INTERNET; daneben nur android.permission.DUMP, die den Empfänger des ProfileInstallers schützt und keine Nutzerberechtigung ist; kein Billing, keine Kamera, keine Kontakte, kein Speicher, kein ACCESS_LOCAL_NETWORK
+    beleg: gebautes Manifest 1.5.5+63 (AAB und APK, gemessen am 26.12.2026, wie 1.5.4+59) – einzige Nutzerberechtigung ist INTERNET; daneben nur android.permission.DUMP, die den Empfänger des ProfileInstallers schützt und keine Nutzerberechtigung ist; kein Billing, keine Kamera, keine Kontakte, kein Speicher, kein ACCESS_LOCAL_NETWORK
   - name: Ordnerzugriff für die Bilder-Ablage
     wofuer: >-
       Die App legt von jedem Foto eine Kopie in dem Ordner ab, den der Nutzer in der
@@ -132,7 +169,7 @@ berechtigungen:
       ganze Foto-Ordner des Geräts. Die App legt dort nur ihre eigenen Kopien an und
       liest keine anderen Bilder. Eine Berechtigung im Manifest ist dafür nicht nötig.
     pflicht: false
-    beleg: MainActivity.kt (Ordnerauswahl ACTION_OPEN_DOCUMENT_TREE, dauerhafte Freigabe); gebautes Manifest 1.5.4+59 ohne Speicher-Berechtigung (Messung [FF_00] 22.12.2026)
+    beleg: MainActivity.kt (Ordnerauswahl ACTION_OPEN_DOCUMENT_TREE, dauerhafte Freigabe); gebautes Manifest 1.5.5+63 ohne Speicher-Berechtigung (gemessen 26.12.2026)
   # 22.12.2026 ergänzt (AUFTRAG [FF_00] 19:19, #15295): Die Auswahl gibt es in beiden
   # Ausgaben aus demselben Code, sie stand bisher nur im Consumer-Steckbrief. Am Code
   # nachgesehen: Außer der Adresse wird der Anzeigename gelesen, und für einen Absender
@@ -151,7 +188,7 @@ berechtigungen:
       MainActivity.kt (ACTION_PICK auf CommonDataKinds.Email bzw.
       CommonDataKinds.Phone, readEmail/readPhone lesen nur die gewählte Zeile),
       lib/services/contact_picker_service.dart, lib/widgets/absender_verwaltung.dart;
-      gebautes Manifest 1.5.4+59 ohne READ_CONTACTS (Messung [FF_00] 22.12.2026)
+      gebautes Manifest 1.5.5+63 ohne READ_CONTACTS (gemessen 26.12.2026)
 
 uebertragungen:
   - wohin: license.fehlerfuchs.eu
@@ -179,18 +216,23 @@ uebertragungen:
     beleg: lib/services/mail_share_service.dart
   # Seit 16.09.2026: Support-Seite auch in der Enterprise-Fassung
   # (Entscheidung Matthias, Option A). Vorher gab es sie nur im Consumer.
-  - wohin: vom Nutzer gewählte E-Mail-App auf dem Gerät, Adressat FehlerFuchs
+  - wohin: license.fehlerfuchs.eu
     was: >-
-      selbst geschriebene Support-Nachricht; optional die vom Nutzer
+      Anliegen (Support oder Kontakt) und selbst geschriebene Nachricht;
+      optional Name und E-Mail-Adresse; optional die vom Nutzer
       angehängten Screenshots; optional – und nur bei GESETZTEM Haken –
       Diagnosedaten: App-Fassung und Paketname, Build-Modus, Android-Fassung
       und SDK, Hersteller und Gerätemodell, unterstützte ABIs, Sprache,
       Zeitzone, Bildschirmauflösung, Edition sowie der app-eigene Fehlerlog.
       KEINE Geräte-ID, KEINE Werbe-ID, KEIN Standort, KEINE Meldungsinhalte.
       Der Nutzer kann die Diagnosedaten vor dem Absenden im Wortlaut ansehen.
-    wann: nur wenn der Nutzer die Nachricht selbst absendet
+    wann: >-
+      nur wenn der Nutzer das Support-/Kontaktformular absendet. Ist der Server
+      nicht erreichbar, öffnet die App als Notweg die E-Mail-App des Geräts mit
+      Nachricht, Name und E-Mail-Adresse; abgeschickt wird dort vom Nutzer.
     freiwillig: true
     beleg: >-
+      lib/core/kontakt/kontakt_service.dart (/v1/contact),
       lib/features/support/support_page.dart, lib/core/diagnose/diagnose.dart,
       lib/core/kontakt/kontext.dart; Haken standardmäßig AUS
 
@@ -198,13 +240,16 @@ fremde_dienste:
   - name: Lizenzdienst unter license.fehlerfuchs.eu
     wofuer: Aktivierung und Prüfung der Firmenlizenz (Arbeitsplatz-Zählung)
     wann: bei Aktivierung und Online-Prüfung
+  - name: Kontaktdienst unter license.fehlerfuchs.eu
+    wofuer: Annahme der Anfragen aus dem Support- und Kontaktformular
+    wann: nur wenn der Nutzer das Formular absendet
 # Kein Firebase, keine Analytics, kein Absturzdienst, keine Werbe-SDKs im Projekt.
 # Am 25.09.2026 am gebauten Artefakt 1.4.0+53 bestätigt: weder Play-Billing noch die
 # Google-Telemetrie (DataTransport) sind enthalten - 0 Treffer.
 # Seit 16.09.2026 zusätzlich im Projekt: device_info_plus und package_info_plus.
 # Sie LESEN nur auf dem Gerät und NUR beim Öffnen der Support-Seite
 # (Android-Fassung, Hersteller/Modell, App-Fassung). Sie senden selbst nichts;
-# übertragen wird ausschließlich das, was der Nutzer per Mail abschickt.
+# übertragen wird ausschließlich das, was der Nutzer mit dem Formular abschickt.
 # Das bleibt KEIN Tracking und KEIN Absturzdienst - nichts läuft im Hintergrund.
 
 konto_noetig: false
@@ -292,9 +337,10 @@ auslieferung: >-
 vorhandener_text: lib/features/privacy/privacy_page.dart (In-App, gemeinsam mit der Consumer-Ausgabe; im Router ohne Ausgaben-Bedingung eingebunden, also auch in Enterprise erreichbar); Website fehlerfuchs.eu/datenschutz.html
 
 entwicklungsstand: >-
-  Der veröffentlichte Datenschutzstand ist seit dem 17.12.2026 1.5.4+59 – auf
-  beiden Wegen aus demselben App-Stand 36ba37e, datenschutzseitig unverändert
-  gegenüber 1.5.2+57 (17.11.2026, Bilder-Ablage) und 1.5.3+58 (19.11.2026).
+  Der veröffentlichte Datenschutzstand ist seit dem 23.12.2026 1.5.5+63 – auf
+  beiden Wegen aus demselben App-Stand 123f795, datenschutzseitig unverändert
+  gegenüber 1.5.4+59 (17.12.2026), 1.5.3+58 (19.11.2026) und 1.5.2+57
+  (17.11.2026, Bilder-Ablage).
   Davor 1.5.1+55 (30.10.2026, App-Stand 63a67aaa), datenschutzseitig unverändert
   gegenüber 1.5.0+54 (26.09.2026, Commit 61cb618f; davor 1.4.0+53, 23.09.2026,
   Commit c6faf2b3). Die früher hier genannte
