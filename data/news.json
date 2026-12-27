@@ -1,8 +1,22 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-27T15:31:44+01:00",
+  "generiert": "2026-12-27T16:30:43+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
+    {
+      "id": "haushaltsmanager-1-1-8",
+      "typ": "update",
+      "produkt": "haushaltsmanager",
+      "version": "1.1.8",
+      "titel": "HaushaltsManager 1.1.8: Richtige Stromsummen, klarere Diagramme",
+      "text": "HaushaltsManager 1.1.8 ist da. Trägst du beim Strom Zählerstände von Hand ein und nutzt zusätzlich PowerFox, Enpal oder gespeicherte Monatswerte, konnten „Tage“, „Monate“ und „Jahre“ für denselben Zeitraum verschiedene Summen zeigen. Jetzt stimmen sie überein. Linien-Diagramme beginnen bei 0, und Achsenzahlen überlagern sich nicht mehr. Die Datenbank-Bibliothek SQLite ist auf neuem Stand, das schließt mehrere bekannte Sicherheitslücken. An deinen gespeicherten Daten ändert sich nichts. Angezeigte Stromsummen können sich durch die Berichtigung ändern.",
+      "datum": "2026-12-27",
+      "datumQuelle": "Release 1.1.8",
+      "wege": {
+        "download": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/haushaltsmanager-v1.1.8/FehlerFuchs_HaushaltsManager_Setup_1.1.8.exe",
+        "kauf": "https://www.checkout-ds24.com/product/721203"
+      }
+    },
     {
       "id": "pdfuchsreader-1-4-3",
       "typ": "update",

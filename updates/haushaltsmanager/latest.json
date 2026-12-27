@@ -1,6 +1,6 @@
 {
-  "version": "1.1.7",
-  "download_url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/haushaltsmanager-v1.1.7/FehlerFuchs_HaushaltsManager_Setup_1.1.7.exe",
-  "sha256": "78bb20d8ac1044d706900c0c9ea7511a8ab4c70bf744316652e1b4a8cb319425",
-  "notes": "HaushaltsManager 1.1.7 – Diagramme, Jahresvergleich und Druck\n- Behoben: Ein Monat ohne Messwert zählt nicht mehr als 0. Linien setzen dort aus, Durchschnitt und Jahresvergleich rechnen nur mit echten Werten.\n- Verbessert: Der Vergleich zum Vorjahr zeigt die Jahreszahlen und rechnet die Prozentzahl nur über Monate, die in beiden Jahren einen Wert haben. Wie viele Monate das sind, steht dabei.\n- Verbessert: Diagramme schreiben Zahlen deutsch („2.000“ statt „2K“). Die Durchschnittswerte stehen über dem Diagramm und nicht mehr in den Linien.\n- Behoben: Beim Drucken einer Grafik richtet sich die Seite nach dem Format im Druckdialog (Vorgabe quer). Der Durchschnitt steht mit der richtigen Einheit da, bei Wasser also in m³.\n- Behoben: Im Haushaltsbuch sind die vier Kacheln, lange Einträge in Auswahlfeldern und Etiketten auch in kleineren Fenstern lesbar.\n- An deinen Daten ändert sich nichts."
+  "version": "1.1.8",
+  "download_url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/haushaltsmanager-v1.1.8/FehlerFuchs_HaushaltsManager_Setup_1.1.8.exe",
+  "sha256": "3bf7b69f7d5093c2c3d31e26c831be6c2c2b4a40d95c40066833f7f4a35aec9a",
+  "notes": "HaushaltsManager 1.1.8 – Richtige Stromsummen, klarere Diagramme\n- Berichtigt: Beim Strom konnten in den Auswertungen „Tage“, „Monate“ und „Jahre“ für denselben Zeitraum verschiedene Summen zeigen, wenn du Zählerstände von Hand einträgst und zusätzlich PowerFox, Enpal oder gespeicherte Monatswerte nutzt. Jetzt stimmen die Summen überein.\n- Aktualisiert: Die Datenbank-Bibliothek SQLite ist auf Fassung 3.55.0, das schließt mehrere bekannte Sicherheitslücken.\n- An deinen gespeicherten Daten ändert sich nichts. Angezeigte Stromsummen können sich durch die Berichtigung ändern.\n- Alle Neuerungen: fehlerfuchs.eu/produkte/haushaltsmanager"
 }

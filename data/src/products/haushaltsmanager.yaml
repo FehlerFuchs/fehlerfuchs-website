@@ -78,6 +78,48 @@ editions:
 # Erste öffentliche, signierte Windows-Fassung. sha256/Bytes lokal am signierten
 # Artefakt UND gegen das GitHub-Asset gegengeprüft (byte-identisch, signtool /pa OK).
 releases:
+  # 1.1.8 (27.12.2026, App 1.1.8+55): P5 [FF_16] (MELDUNG 16:29:36, #16326), veröffentlicht 16:28:55 auf „push HaushaltsManager“ von
+  # Matthias; FREIGABE [FF_00] #16318, Texte Wort Matthias #16284. Datenschutztext vorher live (#16325). Von [FF_10] nachgemessen: kein
+  # Entwurf, keine Vorabversion, ein Asset, öffentlicher Download 20.911.216 B, sha256 3bf7b69f…5aec9a = Angabe [FF_16]. Installer +50,
+  # +51, +53 und +54 heißen gleich, wurden nicht veröffentlicht. notes: NUR der Kurztext (638 Zeichen), weil 1.1.7 lange Texte im
+  # Update-Fenster abschneidet (#16259): NICHT verlängern. notes_seite: voller Text. Beide wortgleich aus RELEASE-INFO (P8).
+  - version: "1.1.8"
+    date: "2026-12-27"
+    channel: stable
+    os: windows
+    url: https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/haushaltsmanager-v1.1.8/FehlerFuchs_HaushaltsManager_Setup_1.1.8.exe
+    filename: FehlerFuchs_HaushaltsManager_Setup_1.1.8.exe
+    size:
+      bytes: 20911216
+      label: "19,9 MB"
+      source: GitHub-Release-Asset
+    sha256: "3bf7b69f7d5093c2c3d31e26c831be6c2c2b4a40d95c40066833f7f4a35aec9a"
+    signed: true
+    notes: |-
+      HaushaltsManager 1.1.8 – Richtige Stromsummen, klarere Diagramme
+      - Berichtigt: Beim Strom konnten in den Auswertungen „Tage“, „Monate“ und „Jahre“ für denselben Zeitraum verschiedene Summen zeigen, wenn du Zählerstände von Hand einträgst und zusätzlich PowerFox, Enpal oder gespeicherte Monatswerte nutzt. Jetzt stimmen die Summen überein.
+      - Aktualisiert: Die Datenbank-Bibliothek SQLite ist auf Fassung 3.55.0, das schließt mehrere bekannte Sicherheitslücken.
+      - An deinen gespeicherten Daten ändert sich nichts. Angezeigte Stromsummen können sich durch die Berichtigung ändern.
+      - Alle Neuerungen: fehlerfuchs.eu/produkte/haushaltsmanager
+    notes_seite: |-
+      HaushaltsManager 1.1.8 – Richtige Stromsummen, klarere Diagramme
+      - Berichtigt: Beim Strom konnten in den Auswertungen „Tage“, „Monate“ und „Jahre“ für denselben Zeitraum verschiedene Summen zeigen, wenn du Zählerstände von Hand einträgst und zusätzlich PowerFox, Enpal oder gespeicherte Monatswerte nutzt. Mal fehlte ein Teil, mal zählte ein Teil doppelt. Das betraf auch Trend, Vorjahresvergleich und Bericht, schon in 1.1.7 und davor. Jetzt stimmen die Summen überein. Lässt sich ein Monatswert nicht auf Tage aufteilen, sagt dir die Seite, wie viel in der Tagesansicht fehlt. Deine gespeicherten Daten sind nicht betroffen.
+      - Behoben: „Heizperioden im Vergleich“ fiel aus, wenn Gasstände eingetragen waren, aber keine Wetterdaten vorlagen. Jetzt siehst du den Verbrauch und einen Hinweis. Der Wert je Heizgradtag erscheint nur noch, wenn das Wetter vollständig vorliegt.
+      - Behoben: Im Haushaltsbuch legt dir „Jetzt prüfen“ auch veraltete Einnahmen vor.
+      - Behoben: Tageszahlen stimmen jetzt auch über die Umstellung auf die Sommerzeit. Das betrifft die Kündigungsfrist in der Übersicht, den „Abstand“ bei Gas und Wasser und den gewählten Zeitraum im Solarverlauf.
+      - Behoben: Beim Strom steht „Tagesbezug“ nur noch da, wenn der Wert wirklich zu einem Tag gehört. Sonst heißt es „Letzter Bezug“.
+      - Behoben: „Ø Bezug je Tag“ steht nur noch da, wenn die Werte wirklich zu einzelnen Tagen gehören. Sonst heißt es „je Wert“.
+      - Behoben: Der gedruckte Verbrauchsverlauf hat keine fast leere letzte Seite mehr.
+      - Behoben: Im gedruckten Jahresvergleich beginnen die Balken des Vorjahres alle an derselben Stelle.
+      - Verbessert: Linien-Diagramme beginnen bei 0, gleichbleibende Werte sehen nicht mehr aus wie 0.
+      - Verbessert: Ohne Internet sagt dir der Wetterabruf verständlich, was los ist.
+      - Verbessert: Achsenzahlen in Diagrammen überlagern sich nicht mehr, der Verbrauchsverlauf nennt die richtige Zahl der Messzeiträume, und im Haushaltsbuch ist „Sparen“ vollständig lesbar.
+      - Behoben: Auf kleinen Bildschirmen passt das Fenster jetzt beim Start auf den Bildschirm, und das Programm merkt sich, ob es maximiert war.
+      - Verbessert: Datumsangaben und Bezeichnungen sind einheitlich, und die Kacheln sind auch bei schmalem Fenster vollständig lesbar.
+      - Aktualisiert: Die Datenbank-Bibliothek SQLite ist auf Fassung 3.55.0, das schließt mehrere bekannte Sicherheitslücken.
+      - Berichtigt: Die Datenschutzhinweise im Programm nennen jetzt auch, dass beim Aktivieren und Prüfen der Lizenz die Programmversion mitgesendet wird. Haushaltsdaten werden dabei nicht übertragen.
+      - Berichtigt: Hilfetexte und Schreibweisen.
+      - An deinen gespeicherten Daten ändert sich nichts. Angezeigte Stromsummen können sich durch die Berichtigung ändern.
   # 1.1.7 (18.12.2026, App 1.1.7+49): ERGEBNIS P5 [FF_16] 06:51:33 (Release haushaltsmanager-v1.1.7 veröffentlicht 06:49:08 auf
   # „push HM“ von Matthias, #14788; Release-Text FREIGABE [FF_00] #14785). AUFTRAG [FF_00] 07:04:40. Von [FF_10] gegen GitHub
   # nachgemessen: kein Entwurf, keine Vorabversion, ein Asset 20.899.296 B, GitHub-Digest sha256 78bb20d8…9425 = Angabe [FF_16].

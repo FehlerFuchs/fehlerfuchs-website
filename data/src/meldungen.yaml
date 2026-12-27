@@ -29,6 +29,21 @@
 
 meldungen:
 
+  # HaushaltsManager 1.1.8, Windows: GitHub-Release 27.12.2026 16:28 (P5 [FF_16] #16326). An den releases-Eintrag gebunden. Text nur aus
+  # dem freigegebenen „Was ist neu“ (#16284), für Besucher gekürzt, nichts erfunden (P8). KEINE Buildnummer. Parameter Nr. 14; live nur
+  # mit Klick Matthias (Nr. 15).
+  - id: haushaltsmanager-1-1-8
+    typ: update
+    produkt: haushaltsmanager
+    version: "1.1.8"
+    titel: "HaushaltsManager 1.1.8: Richtige Stromsummen, klarere Diagramme"
+    text: >-
+      HaushaltsManager 1.1.8 ist da. Trägst du beim Strom Zählerstände von Hand ein und nutzt zusätzlich PowerFox, Enpal
+      oder gespeicherte Monatswerte, konnten „Tage“, „Monate“ und „Jahre“ für denselben Zeitraum verschiedene Summen
+      zeigen. Jetzt stimmen sie überein. Linien-Diagramme beginnen bei 0, und Achsenzahlen überlagern sich nicht mehr. Die
+      Datenbank-Bibliothek SQLite ist auf neuem Stand, das schließt mehrere bekannte Sicherheitslücken. An deinen
+      gespeicherten Daten ändert sich nichts. Angezeigte Stromsummen können sich durch die Berichtigung ändern.
+
   # PDFuchs Reader 1.4.3 (versionCode 16). Play-Store-App: kein Release im Modell. Live seit 27.12.2026 15:04 (Console), P5-Meldung
   # [FF_13] 15:28 (#16210); Store-Seite von [FF_10] am 27.12.2026 15:31 gelesen (1.4.3). Text aus „Was ist neu“ im Store (freigegeben
   # #16174), für Besucher geschrieben, nichts erfunden (P8). KEINE Buildnummer. Parameter Nr. 14; live nur mit Klick Matthias (Nr. 15).
