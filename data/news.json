@@ -1,8 +1,20 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-27T14:34:37+01:00",
+  "generiert": "2026-12-27T15:31:44+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
+    {
+      "id": "pdfuchsreader-1-4-3",
+      "typ": "update",
+      "produkt": "pdfuchsreader",
+      "datum": "2026-12-27",
+      "titel": "PDFuchs Reader 1.4.3: Wichtiges Update für vertrauliche PDFs",
+      "text": "PDFuchs Reader 1.4.3 ist im Play Store. Beim Löschen von Seiten konnten Bilder und manche Formulareingaben einer gelöschten Seite bisher unsichtbar in der gespeicherten Kopie bleiben. Sie werden jetzt mit entfernt. Kopien aus älteren Fassungen erstelle bei vertraulichen Inhalten bitte aus dem Original neu. Die Text-Ansicht beginnt auf deiner Seite und arbeitet besser mit TalkBack, der Sprachausgabe von Android. Die Unterschrift ist im Querformat gleich sichtbar. Öffnest du eine Datei erneut, bleibt deine Lesestelle. Im E-Book bleibt Hell, Sepia oder Dunkel gespeichert, und die Statusleiste ist besser lesbar.",
+      "datumQuelle": "eigene Angabe",
+      "wege": {
+        "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.pdfuchsreader"
+      }
+    },
     {
       "id": "pdfuchs-1-0-2",
       "typ": "update",

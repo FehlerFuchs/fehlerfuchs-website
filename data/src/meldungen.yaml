@@ -29,6 +29,22 @@
 
 meldungen:
 
+  # PDFuchs Reader 1.4.3 (versionCode 16). Play-Store-App: kein Release im Modell. Live seit 27.12.2026 15:04 (Console), P5-Meldung
+  # [FF_13] 15:28 (#16210); Store-Seite von [FF_10] am 27.12.2026 15:31 gelesen (1.4.3). Text aus „Was ist neu“ im Store (freigegeben
+  # #16174), für Besucher geschrieben, nichts erfunden (P8). KEINE Buildnummer. Parameter Nr. 14; live nur mit Klick Matthias (Nr. 15).
+  - id: pdfuchsreader-1-4-3
+    typ: update
+    produkt: pdfuchsreader
+    datum: "2026-12-27"
+    titel: "PDFuchs Reader 1.4.3: Wichtiges Update für vertrauliche PDFs"
+    text: >-
+      PDFuchs Reader 1.4.3 ist im Play Store. Beim Löschen von Seiten konnten Bilder und manche Formulareingaben einer
+      gelöschten Seite bisher unsichtbar in der gespeicherten Kopie bleiben. Sie werden jetzt mit entfernt. Kopien aus
+      älteren Fassungen erstelle bei vertraulichen Inhalten bitte aus dem Original neu. Die Text-Ansicht beginnt auf
+      deiner Seite und arbeitet besser mit TalkBack, der Sprachausgabe von Android. Die Unterschrift ist im Querformat
+      gleich sichtbar. Öffnest du eine Datei erneut, bleibt deine Lesestelle. Im E-Book bleibt Hell, Sepia oder Dunkel
+      gespeichert, und die Statusleiste ist besser lesbar.
+
   # PDFuchs 1.0.2, Windows: GitHub-Release 27.12.2026 14:30 (P5 [FF_16] #16289). An den releases-Eintrag gebunden. Text nur aus dem
   # freigegebenen „Was ist neu“ (#16273), für Besucher gekürzt, nichts erfunden (P8). KEINE Buildnummer. Parameter Nr. 14; live nur
   # mit Klick Matthias (Nr. 15).
