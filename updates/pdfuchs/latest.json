@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "download_url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/pdfuchs-v1.0.1/FehlerFuchs_PDFuchs_Setup_1.0.1.exe",
-  "sha256": "99275359542538deba35eb0570e82c2b123502fd3721a42708d88f8eb7fc5186",
-  "notes": "PDFuchs 1.0.1\n- Sicherheitsupdate: Eine präparierte PDF-Datei konnte PDFuchs hängen lassen oder sehr viel Arbeitsspeicher belegen. Die zuständige Bibliothek (pypdf) ist auf eine Fassung ohne diese bekannten Fehler aktualisiert.\n- Nach Updates suchen: Im Menü Hilfe fragt PDFuchs auf deinen Klick bei fehlerfuchs.eu nach der neuesten Fassung und führt dich bei Bedarf auf die Downloadseite. Ohne deinen Klick verbindet sich PDFuchs weiterhin mit nichts, und es lädt nichts selbst herunter.\n- Aufgeräumt: Ein nie genutzter Programmteil für eine KI-Formularerkennung ist entfernt; die Formularerkennung arbeitet wie bisher.\n- Offline-Status nennt jetzt alle Wege, auf denen PDFuchs auf deinen Wunsch eine Verbindung herstellt.\n- Lesbarer: Ausgewählte Filterknöpfe zeigen ihre Schrift jetzt in Weiß, und die Kopfleiste bleibt beim Rollen ruhig weiß."
+  "version": "1.0.2",
+  "download_url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/pdfuchs-v1.0.2/FehlerFuchs_PDFuchs_Setup_1.0.2.exe",
+  "sha256": "48e3c68780d8e55e82f8eec0e48a16a438a26c5de6650bf9b7e9e5b3d8893042",
+  "notes": "- Wichtig, wenn du vertrauliche PDFs weitergibst: Bis Version 1.0.1 konnten nach „Schwärzen“, „Seiten entfernen“, „Teilen“ und einigen weiteren Werkzeugen Inhalte unsichtbar in der neuen Datei zurückbleiben. Das ist behoben. Erstelle so bearbeitete Dateien bitte aus dem Original neu. Hast du sie schon weitergegeben, bitte die Empfänger, die alte Datei zu löschen.\n- Sicherheitsupdate: Mitgelieferte Programmteile für PDF- und Office-Dateien sind auf Fassungen ohne die bekannten Lücken gebracht.\n- Alle Neuerungen: fehlerfuchs.eu/produkte/pdfuchs"
 }

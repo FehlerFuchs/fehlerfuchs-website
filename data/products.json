@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-27T11:43:55+01:00",
+  "generiert": "2026-12-27T14:34:37+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "produkte": [
     {
@@ -3724,7 +3724,7 @@
           "since": "2026-10-20",
           "hinweis": {
             "wenn": "verfuegbar",
-            "text": "Wer schon PDFuchs 1.0.0 nutzt, lädt 1.0.1 und installiert es darüber."
+            "text": "Wer schon PDFuchs 1.0.1 nutzt, lädt 1.0.2 und installiert es darüber."
           }
         }
       ],
@@ -3737,6 +3737,7 @@
         "offline-faehig"
       ],
       "windowsDisplayNames": [
+        "PDFuchs 1.0.2+30",
         "PDFuchs 1.0.1+26",
         "PDFuchs 1.0.0+25"
       ],
@@ -3752,6 +3753,23 @@
         }
       ],
       "releases": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-27",
+          "channel": "stable",
+          "os": "windows",
+          "url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/pdfuchs-v1.0.2/FehlerFuchs_PDFuchs_Setup_1.0.2.exe",
+          "filename": "FehlerFuchs_PDFuchs_Setup_1.0.2.exe",
+          "size": {
+            "bytes": 485010336,
+            "label": "463 MB",
+            "source": "GitHub-Release-Asset"
+          },
+          "sha256": "48e3c68780d8e55e82f8eec0e48a16a438a26c5de6650bf9b7e9e5b3d8893042",
+          "signed": true,
+          "notes": "- Wichtig, wenn du vertrauliche PDFs weitergibst: Bis Version 1.0.1 konnten nach „Schwärzen“, „Seiten entfernen“, „Teilen“ und einigen weiteren Werkzeugen Inhalte unsichtbar in der neuen Datei zurückbleiben. Das ist behoben. Erstelle so bearbeitete Dateien bitte aus dem Original neu. Hast du sie schon weitergegeben, bitte die Empfänger, die alte Datei zu löschen.\n- Sicherheitsupdate: Mitgelieferte Programmteile für PDF- und Office-Dateien sind auf Fassungen ohne die bekannten Lücken gebracht.\n- Alle Neuerungen: fehlerfuchs.eu/produkte/pdfuchs",
+          "notes_seite": "- Wichtig, wenn du vertrauliche PDFs weitergibst: Bis Version 1.0.1 konnten nach „Schwärzen“, „Seiten entfernen“, „Teilen“, beim Export einzelner Seiten und bei einigen weiteren Werkzeugen Inhalte in der neuen Datei zurückbleiben. Zu sehen waren sie nicht, mit passenden Programmen aber auslesbar:\n  - Schwärzen: das ursprüngliche Bild der Seite, wenn sich mehrere Seiten eine Bilderliste teilen. Das kommt zum Beispiel bei Dateien aus LibreOffice vor. Auch der Wert eines geschwärzten Formularfelds konnte bleiben.\n  - Seiten entfernen und Teilen: Text, Formularwerte, Kommentare und Bilder der entfernten Seiten, wenn ein Link oder Formularfeld auf sie verwies oder wenn sich Seiten eine Bilderliste teilen.\n  - Export einzelner Seiten, Seiten im Seiteneditor entfernen, einzelne Seiten aus einer anderen PDF einfügen: dasselbe wie beim Entfernen.\n  - Bild löschen und Scan korrigieren: das alte Bild, wenn sich Seiten eine Bilderliste teilen.\n\nAb dieser Version bleibt davon nichts mehr zurück. „Schwärzen“ prüft die fertige Datei und speichert nichts, falls doch etwas übrig wäre. Bitte tu das: Erstelle vertrauliche Dateien, die du mit einer älteren Version so bearbeitet hast, aus dem Original neu. Hast du sie schon weitergegeben, bitte die Empfänger, die alte Datei zu löschen.\n- Sicherheitsupdate: Eine präparierte PDF-Datei konnte beim Lesen des Textes sehr viel Arbeitsspeicher belegen. Die zuständige Bibliothek (pypdf) ist auf eine Fassung ohne diesen bekannten Fehler aktualisiert. Auch der Programmteil, der die PDF-Seiten zeichnet (PDFium), ist auf eine Fassung ohne die bekannten Lücken gebracht, ebenso das mitgelieferte LibreOffice, das Office-Dateien umwandelt.\n- Text-Export: Was in der PDF in einer Zeile steht, bleibt jetzt auch in der Textdatei in einer Zeile.\n- Nach Updates suchen funktioniert jetzt auch auf frisch eingerichteten Windows-Rechnern, auf denen bisher „Keine Verbindung“ erschien.\n- Anmerkungen verschieben: Beim Verschieben zeigt PDFuchs die Anmerkung nicht mehr doppelt an, und die Kommentarliste lädt nach „Speichern unter“ schneller.\n- Kommentare speichern: Wer sehr schnell nach dem Öffnen speicherte, konnte in der gespeicherten Datei schon vorhandene Kommentare verlieren. PDFuchs wartet jetzt, bis alle gelesen sind. Das Original war nie betroffen.\n- Formulare bleiben ausfüllbar: Nach „Seiten entfernen“, „Teilen“, „Sortieren“, „Zuschneiden“ und weiteren Seitenwerkzeugen waren Formularfelder in der neuen Datei zwar zu sehen, aber nicht mehr ausfüllbar. Jetzt bleiben sie erhalten, ebenso Lesezeichen und angehängte Dateien.\n- Teilen ohne Anhänge: Angehängte Dateien kommen beim Teilen und beim Export einzelner Seiten nicht mehr mit. So gibst du mit einem Blatt nicht unbemerkt alles andere weiter. Die Meldung sagt es dir.\n- Zusammenführen: Die Anhänge aller Dateien bleiben erhalten. Gleichnamige Formularfelder aus verschiedenen Dateien ändern sich beim Ausfüllen nicht mehr gegenseitig; das zweite heißt dann zum Beispiel „Name_2“.\n- Formular erstellen behält vorhandene Felder und gedrehte Seiten.\n- Scan bereinigen behält Titel, Autor, Lesezeichen und angehängte Dateien und sagt, was nur im Original bleibt.\n- Seitenzählung und Sprache einer PDF bleiben bei den Seitenwerkzeugen erhalten.\n- Schneller auf Rechnern ohne Grafikkarte: Die Wartanzeige brauchte dort so viel Rechenzeit, dass Werkzeuge wie „PDF teilen“ und das Speichern ausgefüllter Formulare sehr lange dauerten oder nicht fertig wurden. Das ist behoben.\n- Schwärzen mit „Dokument bereinigen“ entfernt jetzt immer Titel, Autor, weitere Angaben wie die Firma und alle Lesezeichen. Bisher gingen sie nur weg, wenn sie den geschwärzten Text wörtlich enthielten. Willst du sie behalten, nimm den Haken heraus.\n- Lesestelle und Lesezeichen: Wer sofort nach dem Öffnen blätterte und dann nicht weiter, dessen Lesestelle wurde nicht gemerkt. Und kamen zwei Einstellungen im selben Augenblick zusammen, konnte eine davon verloren gehen. Beides ist behoben.\n- Formular ausfüllen und kommentieren: Hattest du beides offen, ging beim Speichern des einen das andere verloren. Jetzt steht alles in einer Datei. Und während PDFuchs speichert, nimmt die Seite kurz keine Eingaben an, damit nichts untergeht.\n- Zwei Fenster: Lesezeichen und Lesestellen aus dem einen Fenster gehen nicht mehr verloren, wenn du im anderen weiterliest.\n- Word-, Excel- und PowerPoint-Dateien als PDF ablegen: „Speichern“ legt die umgewandelte Datei jetzt direkt als PDF ab.\n- Exportieren: „Seitenbereich als neue PDF“ blieb gesperrt, auch wenn Seiten eingetragen waren. Das ist behoben.\n- Update bei geöffnetem PDFuchs: Das Setup bittet dich jetzt, deine Arbeit zu sichern und PDFuchs zu beenden, statt mit einer Fehlermeldung anzuhalten.\n- Klarere Meldungen beim Entfernen von Seiten, beim Verkleinern, beim Scannen und bei „Werkzeuge prüfen“.\n- Lange, durchgehend verlinkte Dokumente: Führt in einer PDF jede Seite per Link zur nächsten, brachen „Seiten entfernen“, „Teilen“, „Schwärzen“ und andere Werkzeuge ab etwa 150 Seiten ab. Das ist behoben.\n- „Speichern unter …“ im Menü „Datei“ funktioniert jetzt auch, wenn der Bereich „Kommentieren“ noch nicht offen war.\n- F9 blendet die Seitenleiste nur noch um, wenn ein Dokument zu sehen ist."
+        },
         {
           "version": "1.0.1",
           "date": "2026-12-13",

@@ -29,6 +29,22 @@
 
 meldungen:
 
+  # PDFuchs 1.0.2, Windows: GitHub-Release 27.12.2026 14:30 (P5 [FF_16] #16289). An den releases-Eintrag gebunden. Text nur aus dem
+  # freigegebenen „Was ist neu“ (#16273), für Besucher gekürzt, nichts erfunden (P8). KEINE Buildnummer. Parameter Nr. 14; live nur
+  # mit Klick Matthias (Nr. 15).
+  - id: pdfuchs-1-0-2
+    typ: update
+    produkt: pdfuchs
+    version: "1.0.2"
+    titel: "PDFuchs 1.0.2: Wichtiges Update für vertrauliche PDFs"
+    text: >-
+      Bis PDFuchs 1.0.1 konnten nach „Schwärzen“, „Seiten entfernen“, „Teilen“ und einigen weiteren Werkzeugen Inhalte
+      unsichtbar in der neuen Datei zurückbleiben. Das ist mit PDFuchs 1.0.2 behoben. Erstelle vertrauliche Dateien, die du
+      mit einer älteren Version so bearbeitet hast, bitte aus dem Original neu. Hast du sie schon weitergegeben, bitte die
+      Empfänger, die alte Datei zu löschen. Mitgelieferte Programmteile für PDF- und Office-Dateien sind auf Fassungen ohne
+      die bekannten Lücken gebracht. Außerdem bleiben Formularfelder nach „Seiten entfernen“, „Teilen“ und weiteren
+      Seitenwerkzeugen ausfüllbar, und PDFuchs arbeitet schneller auf Rechnern ohne Grafikkarte.
+
   # GewerbePro 1.1.10 – Windows-Release 27.12.2026 11:41 (signiert, P5 [FF_16] #16262). 'version: 1.1.10' bindet die Meldung an den
   # releases-Eintrag. Text aus dem freigegebenen Release-Text (#16252), für Besucher gekürzt, nichts erfunden (P8). Parameter Nr. 14;
   # live nur mit Klick Matthias (Nr. 15).

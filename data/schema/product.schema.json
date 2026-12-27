@@ -524,8 +524,8 @@
           },
           "notes_seite": {
             "type": "string",
-            "maxLength": 4000,
-            "description": "Wenn die Produktseite eine andere Anrede braucht als die App (Firmenprodukte siezen, die App-Hinweise duzen): Wortlaut für die Anzeige auf der Produktseite. Gleicher Inhalt wie notes, nur die Anrede. Seit 27.12.2026 (#16253, #16255) auch, wenn das Update-Fenster der App nur einen Kurztext verträgt: dann steht hier der volle freigegebene Text, deshalb bis 4000 Zeichen; notes bleibt bei 1200. Fehlt das Feld, zeigt die Seite notes. Die Update-Dateien (latest.json, versions.json) tragen immer notes."
+            "maxLength": 6000,
+            "description": "Wenn die Produktseite eine andere Anrede braucht als die App (Firmenprodukte siezen, die App-Hinweise duzen): Wortlaut für die Anzeige auf der Produktseite. Gleicher Inhalt wie notes, nur die Anrede. Seit 27.12.2026 (#16253, #16255) auch, wenn das Update-Fenster der App nur einen Kurztext verträgt: dann steht hier der volle freigegebene Text, deshalb bis 6000 Zeichen (PDFuchs 1.0.2: 5228, #16273); notes bleibt bei 1200. Fehlt das Feld, zeigt die Seite notes. Die Update-Dateien (latest.json, versions.json) tragen immer notes."
           },
           "ohne_meldung": {
             "type": "string",

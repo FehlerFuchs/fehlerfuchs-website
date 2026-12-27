@@ -23,19 +23,22 @@ platforms:
     requirements: Windows 10/11, 64-Bit
     distribution: github-release
     since: "2026-10-20"
+    # hinweis 27.12.2026 ([FF_10]): auf 1.0.2 gezogen; Update über 1.0.1 im Nachtest 1.0.2+30 gemessen (#16266). Vorher:
     # hinweis 14.12.2026 ([FF_10], INFO [FF_26] 10:15, Download-Lauf #14153): auf 1.0.1 gezogen; Drüberinstallieren 1.0.0+25 -> 1.0.1
     # gemessen im P1-Lauf 13.12.2026 (#14105, r101p1_ergebnis.txt: ExitCode 0, danach 1.0.1+26). Vorher: Stand-25-Hinweis vom 31.10.2026.
     hinweis:
       wenn: verfuegbar
       text: >-
-        Wer schon PDFuchs 1.0.0 nutzt, lädt 1.0.1 und installiert es darüber.
+        Wer schon PDFuchs 1.0.1 nutzt, lädt 1.0.2 und installiert es darüber.
 
 privacy: [inhalte-lokal, keine-cloud, kein-konto, kein-tracking, werbefrei, offline-faehig]
 
 # Registry-Anzeigename des Installers, am installierten Programm gemessen ([FF_26] 20.10.2026).
 # windowsDisplayNames 14.12.2026: gemessen von [FF_26] im P1-Lauf 13.12.2026 (#14105, Registry Uninstall DisplayName;
 # ANTWORT [FF_26] 14.12. 08:49): Muster „PDFuchs <Version>+<Build>“ aus installer_flutter.iss. Vorher stand ungemessen „PDFuchs 1.0.0“.
+# 27.12.2026: „PDFuchs 1.0.2+30“ gemessen im Nachtest #16266 (UEBERGABE [FF_26] 12:51:25).
 windowsDisplayNames:
+  - PDFuchs 1.0.2+30
   - PDFuchs 1.0.1+26
   - PDFuchs 1.0.0+25
 
@@ -47,6 +50,57 @@ editions:
     price: { model: kostenlos }
 
 releases:
+  # 1.0.2 (Build 1.0.2+30): GitHub-Release pdfuchs-v1.0.2 am 27.12.2026 14:30:03 auf „push PDFuchs“ von Matthias (Chat [FF_16]),
+  # P5 [FF_16] 14:32 (#16289), Freigabe #16273. Von [FF_10] nachgemessen 14:33: kein Entwurf, keine Vorabversion, ein Asset
+  # 485.010.336 B, öffentlicher Download sha256 48e3c687…93042 = Meldung. notes: NUR der Kurztext, ohne Zeile „PDFuchs 1.0.2“ davor,
+  # weil das Update-Fenster genau damit gemessen ist (#16258): NICHT verlängern. notes_seite: der volle freigegebene Text wörtlich.
+  - version: "1.0.2"
+    date: "2026-12-27"
+    channel: stable
+    os: windows
+    url: https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/pdfuchs-v1.0.2/FehlerFuchs_PDFuchs_Setup_1.0.2.exe
+    filename: FehlerFuchs_PDFuchs_Setup_1.0.2.exe
+    size:
+      bytes: 485010336
+      label: "463 MB"
+      source: GitHub-Release-Asset
+    sha256: "48e3c68780d8e55e82f8eec0e48a16a438a26c5de6650bf9b7e9e5b3d8893042"
+    signed: true
+    notes: |-
+      - Wichtig, wenn du vertrauliche PDFs weitergibst: Bis Version 1.0.1 konnten nach „Schwärzen“, „Seiten entfernen“, „Teilen“ und einigen weiteren Werkzeugen Inhalte unsichtbar in der neuen Datei zurückbleiben. Das ist behoben. Erstelle so bearbeitete Dateien bitte aus dem Original neu. Hast du sie schon weitergegeben, bitte die Empfänger, die alte Datei zu löschen.
+      - Sicherheitsupdate: Mitgelieferte Programmteile für PDF- und Office-Dateien sind auf Fassungen ohne die bekannten Lücken gebracht.
+      - Alle Neuerungen: fehlerfuchs.eu/produkte/pdfuchs
+    notes_seite: |-
+      - Wichtig, wenn du vertrauliche PDFs weitergibst: Bis Version 1.0.1 konnten nach „Schwärzen“, „Seiten entfernen“, „Teilen“, beim Export einzelner Seiten und bei einigen weiteren Werkzeugen Inhalte in der neuen Datei zurückbleiben. Zu sehen waren sie nicht, mit passenden Programmen aber auslesbar:
+        - Schwärzen: das ursprüngliche Bild der Seite, wenn sich mehrere Seiten eine Bilderliste teilen. Das kommt zum Beispiel bei Dateien aus LibreOffice vor. Auch der Wert eines geschwärzten Formularfelds konnte bleiben.
+        - Seiten entfernen und Teilen: Text, Formularwerte, Kommentare und Bilder der entfernten Seiten, wenn ein Link oder Formularfeld auf sie verwies oder wenn sich Seiten eine Bilderliste teilen.
+        - Export einzelner Seiten, Seiten im Seiteneditor entfernen, einzelne Seiten aus einer anderen PDF einfügen: dasselbe wie beim Entfernen.
+        - Bild löschen und Scan korrigieren: das alte Bild, wenn sich Seiten eine Bilderliste teilen.
+
+      Ab dieser Version bleibt davon nichts mehr zurück. „Schwärzen“ prüft die fertige Datei und speichert nichts, falls doch etwas übrig wäre. Bitte tu das: Erstelle vertrauliche Dateien, die du mit einer älteren Version so bearbeitet hast, aus dem Original neu. Hast du sie schon weitergegeben, bitte die Empfänger, die alte Datei zu löschen.
+      - Sicherheitsupdate: Eine präparierte PDF-Datei konnte beim Lesen des Textes sehr viel Arbeitsspeicher belegen. Die zuständige Bibliothek (pypdf) ist auf eine Fassung ohne diesen bekannten Fehler aktualisiert. Auch der Programmteil, der die PDF-Seiten zeichnet (PDFium), ist auf eine Fassung ohne die bekannten Lücken gebracht, ebenso das mitgelieferte LibreOffice, das Office-Dateien umwandelt.
+      - Text-Export: Was in der PDF in einer Zeile steht, bleibt jetzt auch in der Textdatei in einer Zeile.
+      - Nach Updates suchen funktioniert jetzt auch auf frisch eingerichteten Windows-Rechnern, auf denen bisher „Keine Verbindung“ erschien.
+      - Anmerkungen verschieben: Beim Verschieben zeigt PDFuchs die Anmerkung nicht mehr doppelt an, und die Kommentarliste lädt nach „Speichern unter“ schneller.
+      - Kommentare speichern: Wer sehr schnell nach dem Öffnen speicherte, konnte in der gespeicherten Datei schon vorhandene Kommentare verlieren. PDFuchs wartet jetzt, bis alle gelesen sind. Das Original war nie betroffen.
+      - Formulare bleiben ausfüllbar: Nach „Seiten entfernen“, „Teilen“, „Sortieren“, „Zuschneiden“ und weiteren Seitenwerkzeugen waren Formularfelder in der neuen Datei zwar zu sehen, aber nicht mehr ausfüllbar. Jetzt bleiben sie erhalten, ebenso Lesezeichen und angehängte Dateien.
+      - Teilen ohne Anhänge: Angehängte Dateien kommen beim Teilen und beim Export einzelner Seiten nicht mehr mit. So gibst du mit einem Blatt nicht unbemerkt alles andere weiter. Die Meldung sagt es dir.
+      - Zusammenführen: Die Anhänge aller Dateien bleiben erhalten. Gleichnamige Formularfelder aus verschiedenen Dateien ändern sich beim Ausfüllen nicht mehr gegenseitig; das zweite heißt dann zum Beispiel „Name_2“.
+      - Formular erstellen behält vorhandene Felder und gedrehte Seiten.
+      - Scan bereinigen behält Titel, Autor, Lesezeichen und angehängte Dateien und sagt, was nur im Original bleibt.
+      - Seitenzählung und Sprache einer PDF bleiben bei den Seitenwerkzeugen erhalten.
+      - Schneller auf Rechnern ohne Grafikkarte: Die Wartanzeige brauchte dort so viel Rechenzeit, dass Werkzeuge wie „PDF teilen“ und das Speichern ausgefüllter Formulare sehr lange dauerten oder nicht fertig wurden. Das ist behoben.
+      - Schwärzen mit „Dokument bereinigen“ entfernt jetzt immer Titel, Autor, weitere Angaben wie die Firma und alle Lesezeichen. Bisher gingen sie nur weg, wenn sie den geschwärzten Text wörtlich enthielten. Willst du sie behalten, nimm den Haken heraus.
+      - Lesestelle und Lesezeichen: Wer sofort nach dem Öffnen blätterte und dann nicht weiter, dessen Lesestelle wurde nicht gemerkt. Und kamen zwei Einstellungen im selben Augenblick zusammen, konnte eine davon verloren gehen. Beides ist behoben.
+      - Formular ausfüllen und kommentieren: Hattest du beides offen, ging beim Speichern des einen das andere verloren. Jetzt steht alles in einer Datei. Und während PDFuchs speichert, nimmt die Seite kurz keine Eingaben an, damit nichts untergeht.
+      - Zwei Fenster: Lesezeichen und Lesestellen aus dem einen Fenster gehen nicht mehr verloren, wenn du im anderen weiterliest.
+      - Word-, Excel- und PowerPoint-Dateien als PDF ablegen: „Speichern“ legt die umgewandelte Datei jetzt direkt als PDF ab.
+      - Exportieren: „Seitenbereich als neue PDF“ blieb gesperrt, auch wenn Seiten eingetragen waren. Das ist behoben.
+      - Update bei geöffnetem PDFuchs: Das Setup bittet dich jetzt, deine Arbeit zu sichern und PDFuchs zu beenden, statt mit einer Fehlermeldung anzuhalten.
+      - Klarere Meldungen beim Entfernen von Seiten, beim Verkleinern, beim Scannen und bei „Werkzeuge prüfen“.
+      - Lange, durchgehend verlinkte Dokumente: Führt in einer PDF jede Seite per Link zur nächsten, brachen „Seiten entfernen“, „Teilen“, „Schwärzen“ und andere Werkzeuge ab etwa 150 Seiten ab. Das ist behoben.
+      - „Speichern unter …“ im Menü „Datei“ funktioniert jetzt auch, wenn der Bereich „Kommentieren“ noch nicht offen war.
+      - F9 blendet die Seitenleiste nur noch um, wenn ein Dokument zu sehen ist.
   # 1.0.1 (Build 1.0.1+26): GitHub-Release pdfuchs-v1.0.1 am 13.12.2026 16:39:12 auf „push PDFuchs“ von Matthias (Chat [FF_16]),
   # P5 [FF_16] 16:41 (#14110), P1 bestanden (#14108). Von [FF_10] gegen GitHub geprüft (gh release view: kein Entwurf, keine
   # Vorabversion, Latest, ein Asset 483.798.600 B, Digest sha256 99275359…5186 = Meldung). notes: freigegebener Text „Was ist neu“
