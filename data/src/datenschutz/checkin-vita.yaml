@@ -1,8 +1,8 @@
 slug: checkin-vita
 name: CheckInVita
-stand: "2026-11-22"
+stand: "2026-12-26"
 geprueft_von: 23_CheckInVita
-fassung: "Ausgeliefert: Android 1.1.0 (versionCode 7) bei Google Play seit 23.11.2026, 04:31. Vorher 1.0.2 (versionCode 6) seit 17.11.2026 (erste öffentliche Fassung 1.0.0 seit 11.10.2026, 05:22). Der Text unten gilt ab Version 1.1.0. Windows wird nicht ausgeliefert."
+fassung: "Ausgeliefert: Android 1.1.1 (versionCode 10) bei Google Play seit 23.12.2026, 13:06. Vorher 1.1.0 (versionCode 7) seit 23.11.2026, 04:31 (erste öffentliche Fassung 1.0.0 seit 11.10.2026, 05:22). Der Text unten gilt ab Version 1.1.0; 1.1.1 ändert daran nichts (keine neue Berechtigung, keine neue Verbindung; das neue „Auf dem Gerät speichern“ der Sicherung legt die Datei an einem vom Nutzer gewählten Speicherort ab). Windows wird nicht ausgeliefert."
 
 # Ohne aktives Zutun des Nutzers verlässt kein Datum das Gerät.
 # Das Support-Formular sendet auf Wunsch an license.fehlerfuchs.eu; deshalb false
@@ -33,7 +33,7 @@ auf_dem_geraet:
     beleg: lib/data/documents/document_service.dart
   - was: vom Nutzer selbst erzeugte Export- und Backup-Dateien (CSV, JSON, Excel-Tabelle, ZIP-Backup (Format 4) mit Einträgen, Einstellungen, Injektionspackungen, Gabe-Zuordnungen, Fotos und PDFs; einzelne Bereiche über „Daten austauschen“; das Protokoll im Austausch (CSV/JSON) trägt eine optionale Spalte „clicks“)
     wo: vom Nutzer gewählter Speicherort
-    beleg: lib/shared/utils/file_share.dart, lib/data/backup/backup_service.dart (buildArchive), lib/data/exchange/exchange_service.dart
+    beleg: lib/base/file_share.dart, lib/data/backup/backup_service.dart (buildArchive), lib/data/exchange/exchange_service.dart
   - was: Dateien im Austauschordner des Entwicklerzugriffs (JSON, CSV; Gesundheitsdaten im Klartext möglich), nur solange der Schalter an ist
     wo: eigener Ordner der App im externen Speicher (Android/data/eu.fehlerfuchs.checkinvita/files/austausch)
     beleg: lib/data/exchange/adb_folder.dart
@@ -110,7 +110,7 @@ loeschung: >-
   Entwicklerzugriffs und geplante Erinnerungen unwiderruflich. Beim Deinstallieren der App verschwinden alle
   Daten mit. Selbst erzeugte Export- und Backup-Dateien liegen dort, wo der
   Nutzer sie abgelegt hat; sie müssen von ihm selbst gelöscht werden.
-loeschung_beleg: lib/data/maintenance/data_eraser.dart
+loeschung_beleg: lib/core/maintenance/data_eraser.dart
 
 besonderheiten: >-
   CheckInVita ist ein Gesundheits-Tagebuch und ausdrücklich kein Medizinprodukt
@@ -188,5 +188,4 @@ vorhandener_text: lib/features/legal/legal_screen.dart (kPrivacyText und kImpres
 
 offene_fragen: >-
   Für die Windows-Fassung ist noch nicht abschließend entschieden, ob sie bei
-  Veröffentlichung eine Aktualisierungsprüfung erhält; heute enthält sie keine.
   Veröffentlichung eine Aktualisierungsprüfung erhält; heute enthält sie keine.
