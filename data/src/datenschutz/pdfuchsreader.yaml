@@ -1,12 +1,16 @@
 slug: pdfuchsreader
 name: PDFuchs Reader
-stand: "2026-12-26"
+stand: "2026-12-27"
 geprueft_von: >-
   26_PDFuchs (Slug-Eigentümer seit 18.08.2026). Windows-Teil am 06.11.2026
   entfernt (Auftrag [FF_00], Befund 2 der Webseiten-Sichtung, LogBuch #9228):
   Unter Windows gibt es seit 20.10.2026 kein eigenes Reader-Programm mehr, die
   Nutzungsbedingungen nennen nur Android. Der Steckbrief beschreibt jetzt allein
   die Android-App.
+# 27.12.2026: Lesethema im E-Book ergänzt, gespeichert ab 1.4.3 (Matthias im
+# Klick-Dialog, FREIGABE [FF_00], LogBuch #16174). Vorfassung in
+# pdfuchsreader.yaml.vor-Aenderung_2026-12-27. Der Block „fassung“ bleibt auf
+# 1.4.2, bis 1.4.3 im Store ist.
 # Fassung 1.4.2: live seit 26.12.2026 20:41, voller Rollout (ERGEBNIS [FF_13],
 # LogBuch #15969). Code-Stand 50035c5 im Mobile-Repo, Berechtigungen aus
 # 09_Releases/1.4.2_vc15/Berechtigungen_1.4.2.txt. Nachzug nach B8, Auftrag
@@ -39,8 +43,9 @@ auf_dem_geraet:
     beleg: 05_App/pdfuchsreader_mobile/lib/core/recent/recent_store.dart
   - was: >-
       Einstellungen: Anzeigemodus (Hell/Dunkel/System), Sprache der Oberfläche,
-      Blätterart, Doppelseite im Querformat; dazu die Kennzeichen „Anleitung zum
-      Blättern gesehen“ und „Fassung des Handbuchs“
+      Blätterart, Doppelseite im Querformat und, ab Version 1.4.3, Lesethema im
+      E-Book (Hell, Sepia, Dunkel); dazu die Kennzeichen „Anleitung zum Blättern
+      gesehen“ und „Fassung des Handbuchs“
     wo: im Einstellungsspeicher der App auf dem Gerät
     beleg: 05_App/pdfuchsreader_mobile/lib/features/settings/settings_controller.dart; lib/features/viewer/blaettern_anleitung.dart; lib/core/onboarding/handbook_seeder.dart
   - was: Kopie des mitgelieferten Handbuch-PDFs + einmaliges Onboarding-Kennzeichen

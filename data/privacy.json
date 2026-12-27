@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-27T03:57:42+01:00",
+  "generiert": "2026-12-27T07:46:23+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "steckbriefe": [
     {
@@ -1700,7 +1700,7 @@
     {
       "slug": "pdfuchsreader",
       "name": "PDFuchs Reader",
-      "stand": "2026-12-26",
+      "stand": "2026-12-27",
       "geprueft_von": "26_PDFuchs (Slug-Eigentümer seit 18.08.2026). Windows-Teil am 06.11.2026 entfernt (Auftrag [FF_00], Befund 2 der Webseiten-Sichtung, LogBuch #9228): Unter Windows gibt es seit 20.10.2026 kein eigenes Reader-Programm mehr, die Nutzungsbedingungen nennen nur Android. Der Steckbrief beschreibt jetzt allein die Android-App.",
       "fassung": "Android-Fassung 1.4.2 (versionCode 15, Paket eu.fehlerfuchs.pdfuchsreader): seit 26.12.2026 in Google Play veröffentlicht, voller Rollout. Vorher auf einem Galaxy S8+ und einem Galaxy XCover 5 geprüft. Geprüft am Code und am Manifest der veröffentlichten Fassung. 1.4.2 ändert an den Berechtigungen, an den Übertragungen und an den Speicherorten nichts: Das Manifest im Release-APK 1.4.2 (15) unterscheidet sich von 1.4.1 (10) nur in der Versionsangabe, und die Rechtstexte in der App sind wortgleich. 1.4.2 behebt Fehler beim Bearbeiten von Seiten, bei Links und beim Blättern, meldet leere oder beschädigte Dateien verständlich (sie kommen nicht mehr in „Zuletzt geöffnet“) und bringt neuere Fassungen der Bibliotheken für PDF-Anzeige und Dateiauswahl.",
       "lokal_only": false,
@@ -1711,7 +1711,7 @@
           "beleg": "05_App/pdfuchsreader_mobile/lib/core/recent/recent_store.dart"
         },
         {
-          "was": "Einstellungen: Anzeigemodus (Hell/Dunkel/System), Sprache der Oberfläche, Blätterart, Doppelseite im Querformat; dazu die Kennzeichen „Anleitung zum Blättern gesehen“ und „Fassung des Handbuchs“",
+          "was": "Einstellungen: Anzeigemodus (Hell/Dunkel/System), Sprache der Oberfläche, Blätterart, Doppelseite im Querformat und, ab Version 1.4.3, Lesethema im E-Book (Hell, Sepia, Dunkel); dazu die Kennzeichen „Anleitung zum Blättern gesehen“ und „Fassung des Handbuchs“",
           "wo": "im Einstellungsspeicher der App auf dem Gerät",
           "beleg": "05_App/pdfuchsreader_mobile/lib/features/settings/settings_controller.dart; lib/features/viewer/blaettern_anleitung.dart; lib/core/onboarding/handbook_seeder.dart"
         },
