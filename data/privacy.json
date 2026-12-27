@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-27T12:51:57+01:00",
+  "generiert": "2026-12-27T16:17:00+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "steckbriefe": [
     {
@@ -918,9 +918,9 @@
       "slug": "haushaltsmanager",
       "slug_vorschlag": false,
       "name": "HaushaltsManager",
-      "stand": "2026-12-18",
+      "stand": "2026-12-27",
       "geprueft_von": "36_HaushaltsManager Markt",
-      "fassung": "Gilt für 1.1.7. Am gebauten Produkt 1.1.7+49 geprüft (Quellstand 48eb648); 1.1.7 ändert Anzeige, Diagramme und Druck, der Umgang mit Daten ist unverändert (Produktfassung ohne private Daten, sauberer Vermarktungs-Fork). Windows-Desktop-Tool (Flutter/Dart), lokal. Installer, Programmdatei, Deinstaller und alle mitgelieferten Programmbibliotheken sind mit der FehlerFuchs-Signatur versehen (zweistufig signiert). Neu ggü. 1.1.1: eigener Datenordner (%APPDATA%\\FehlerFuchs\\HaushaltsManager\\) mit eigenem verschlüsselten Speicher, Knopf „Alle Lizenzen anzeigen“ in der App, Tray-Symbol mit Menü und Schließen-Kreuz arbeiten wieder wie vorgesehen, nur eine Programminstanz je Benutzer, automatische Neuanmeldung des Geräts beim Online-Prüfen der Lizenz (keine zusätzlichen Angaben). Neu ggü. 1.1.2: Lässt sich der verschlüsselte Speicher nicht lesen, zeigt die App einen Hinweis; die beschädigte Datei bleibt als Kopie im Datenordner erhalten (keine neuen Datenarten, keine Übermittlung). Neu ggü. 1.1.3: Beim Lizenzabgleich wird die Programmversion mitgesendet. Findet die App im früheren Datenordner noch Daten, zeigt sie einen Hinweis; sie liest diese Daten nicht aus und überträgt nichts. Neu ggü. 1.1.4: Das Setup erklärt vorher, was bei fehlender Laufzeitbibliothek und bei der Abfrage nach Administratorrechten geschieht (keine neue Verarbeitung, keine Übermittlung). Drei Texte in der App nennen die Ablage der Zugangsdaten jetzt richtig: verschlüsselt in einer geschützten Datei im Programmdatenordner. Neu ggü. 1.1.5: Das Setup liefert die drei Dateien der Microsoft-Visual-C++-Laufzeit (unverändert, von Microsoft signiert) im Programmordner mit und lädt nichts mehr von Microsoft nach; damit entfällt auch die Abfrage von Windows nach Administratorrechten. Die Dateien stehen unter „Alle Lizenzen anzeigen“. Keine neue Verarbeitung von Nutzerdaten; eine Datenverbindung (Download der Laufzeit) weniger. Neu ggü. 1.1.6: Korrekturen an Diagrammen, Jahresvergleich, Druckansicht und Haushaltsbuch-Anzeige. Keine neue Verarbeitung, keine neue Datenverbindung, keine Übermittlung.",
+      "fassung": "Gilt für 1.1.8. Am gebauten Produkt 1.1.8+55 geprüft (Quellstand 810bcad); 1.1.8 berichtigt Stromsummen, Anzeige, Diagramme und Druck, der Umgang mit Haushaltsdaten ist unverändert (Produktfassung ohne private Daten, sauberer Vermarktungs-Fork). Windows-Desktop-Tool (Flutter/Dart), lokal. Installer, Programmdatei, Deinstaller und alle mitgelieferten Programmbibliotheken sind mit der FehlerFuchs-Signatur versehen (zweistufig signiert). Neu ggü. 1.1.1: eigener Datenordner (%APPDATA%\\FehlerFuchs\\HaushaltsManager\\) mit eigenem verschlüsselten Speicher, Knopf „Alle Lizenzen anzeigen“ in der App, Tray-Symbol mit Menü und Schließen-Kreuz arbeiten wieder wie vorgesehen, nur eine Programminstanz je Benutzer, automatische Neuanmeldung des Geräts beim Online-Prüfen der Lizenz (keine zusätzlichen Angaben). Neu ggü. 1.1.2: Lässt sich der verschlüsselte Speicher nicht lesen, zeigt die App einen Hinweis; die beschädigte Datei bleibt als Kopie im Datenordner erhalten (keine neuen Datenarten, keine Übermittlung). Neu ggü. 1.1.3: Beim Lizenzabgleich wird die Programmversion mitgesendet. Findet die App im früheren Datenordner noch Daten, zeigt sie einen Hinweis; sie liest diese Daten nicht aus und überträgt nichts. Neu ggü. 1.1.4: Das Setup erklärt vorher, was bei fehlender Laufzeitbibliothek und bei der Abfrage nach Administratorrechten geschieht (keine neue Verarbeitung, keine Übermittlung). Drei Texte in der App nennen die Ablage der Zugangsdaten jetzt richtig: verschlüsselt in einer geschützten Datei im Programmdatenordner. Neu ggü. 1.1.5: Das Setup liefert die drei Dateien der Microsoft-Visual-C++-Laufzeit (unverändert, von Microsoft signiert) im Programmordner mit und lädt nichts mehr von Microsoft nach; damit entfällt auch die Abfrage von Windows nach Administratorrechten. Die Dateien stehen unter „Alle Lizenzen anzeigen“. Keine neue Verarbeitung von Nutzerdaten; eine Datenverbindung (Download der Laufzeit) weniger. Neu ggü. 1.1.6: Korrekturen an Diagrammen, Jahresvergleich, Druckansicht und Haushaltsbuch-Anzeige. Keine neue Verarbeitung, keine neue Datenverbindung, keine Übermittlung. Neu ggü. 1.1.7: Das Programm merkt sich in der kleinen Datei fenster.ini, ob das Fenster zuletzt maximiert war. Keine neue Datenverbindung, keine Übermittlung.",
       "lokal_only": false,
       "auf_dem_geraet": [
         {
@@ -946,6 +946,10 @@
         {
           "was": "Kopie einer beschädigten verschlüsselten Ablage – nur wenn die Ablage (Zugangsdaten, Lizenzangaben) einmal nicht lesbar war; sie behält ihren verschlüsselten Inhalt (nur Windows kann ihn für dein Benutzerkonto entschlüsseln) und liegt zur Ansicht neben der neuen Ablage",
           "wo": "lokal, im Datenordner (%APPDATA%\\FehlerFuchs\\HaushaltsManager\\), Dateiname flutter_secure_storage.dat.beschaedigt-<Datum>-<Zeit>"
+        },
+        {
+          "was": "Merkdatei für das Programmfenster – sie hält nur fest, ob das Fenster zuletzt maximiert war, und enthält keine Haushaltsdaten",
+          "wo": "lokal, im Datenordner (%APPDATA%\\FehlerFuchs\\HaushaltsManager\\), Dateiname fenster.ini; sie wird zusammen mit dem Datenordner entfernt"
         }
       ],
       "berechtigungen": [
@@ -971,6 +975,13 @@
           "wann": "nur bei aktivierter PowerFox-Anbindung, beim Abruf/Sync durch den Nutzer oder im eingestellten Intervall",
           "freiwillig": true,
           "beleg": "Standardmäßig aus (powerfox_cloud_auto_sync = 0), opt-in; vom Nutzer selbst beauftragte Verbindung zu seinem eigenen Konto"
+        },
+        {
+          "wohin": "PowerFox-Gerät im Heimnetz unter der vom Nutzer eingetragenen Adresse (IP-Adresse oder Hostname)",
+          "was": "Verbindungstest: Die App ruft vom eigenen Gerät einmal die aktuellen Messwerte ab und zeigt die Leistung an. Es werden keine Zugangsdaten und keine Haushaltsdaten gesendet, die Messwerte werden nicht gespeichert. Der Abruf läuft unverschlüsselt (http).",
+          "wann": "nur wenn der Nutzer eine Adresse einträgt und „Verbindung testen“ anklickt",
+          "freiwillig": true,
+          "beleg": "Ohne eingetragene Adresse findet kein Abruf statt; keine Verbindung zu Servern von PowerFox"
         },
         {
           "wohin": "ENPAL / InfluxDB unter der vom Nutzer eingetragenen Adresse (gewöhnlich im eigenen Heimnetz, IP + Token)",
