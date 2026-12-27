@@ -83,6 +83,45 @@ editions:
     price: { model: offen }
 
 releases:
+  # 1.1.10 (27.12.2026): P5 [FF_16] (ERGEBNIS 11:42:22, #16262), veröffentlicht 11:41:21 auf Wort Matthias #16252. Nachziehen nach
+  # Parameter Nr. 14. Von [FF_10] nachgemessen 11:43: kein Entwurf, keine Vorabversion, ein Asset 168.248.248 B, öffentlicher Download
+  # sha256 87619e28…7cf917 = Angabe [FF_16] und [FF_29]. notes: NUR der Kurztext (Entscheidung [FF_00] #16255), weil das Update-Fenster
+  # bis 1.1.10 nicht scrollt (#16253): NICHT verlängern. notes_seite: die 16 freigegebenen Punkte wörtlich, ohne Fettdruck-Zeichen.
+  - version: "1.1.10"
+    date: "2026-12-27"
+    channel: stable
+    os: windows
+    url: https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/gewerbepro-v1.1.10/FehlerFuchs_GewerbePro_Setup_1.1.10.exe
+    filename: FehlerFuchs_GewerbePro_Setup_1.1.10.exe
+    size:
+      bytes: 168248248
+      label: "160,5 MB"
+      source: GitHub-Release-Asset
+    sha256: "87619e28f10a2c24e00d0bb691bbb0074bb3741e14cd0d1fb246e77a727cf917"
+    signed: true
+    notes: |-
+      Neu in GewerbePro 1.1.10
+      - Sicherheit: Mitgelieferte Programmteile für PDF-Dateien, Bilder und gesicherte Verbindungen sind auf neuem Stand. Damit sind bekannte Sicherheitslücken geschlossen. Wir empfehlen das Update.
+      - PDFuchs, „Seiten entfernen“ und „Teilen“: Bisher konnten Inhalte einer entfernten Seite unsichtbar in der neuen Datei gespeichert bleiben. Das ist behoben. Hast du mit einer früheren Fassung Seiten mit vertraulichem Inhalt entfernt oder eine PDF geteilt und das Ergebnis weitergegeben, erstelle die Datei bitte aus dem Original neu.
+      - Mehr dazu und alle 16 Neuerungen: fehlerfuchs.eu/produkte/gewerbepro
+    notes_seite: |-
+      Neu in GewerbePro 1.1.10
+      - Sicherheit: Mitgelieferte Programmteile für PDF-Dateien, Bilder und gesicherte Verbindungen sind auf neuem Stand. Damit sind bekannte Sicherheitslücken geschlossen. Wir empfehlen das Update.
+      - PDFuchs, „Seiten entfernen“ und „Teilen“: Bisher konnten Inhalte einer entfernten Seite unsichtbar in der neuen Datei gespeichert bleiben. Das betraf vor allem Bilder, zum Beispiel in PDFs aus LibreOffice, und ganze Seiten, auf die ein Link in der PDF zeigt. Beim Öffnen war davon nichts zu sehen, mit geeigneten Programmen ließ es sich aber auslesen. Das ist behoben. Hast du mit einer früheren Fassung Seiten mit vertraulichem Inhalt entfernt oder eine PDF geteilt und das Ergebnis weitergegeben, erstelle die Datei bitte aus dem Original neu.
+      - PDFuchs, „Komprimieren“: Das Werkzeug verkleinert jetzt Text und Zeichnungen in einer PDF. Bisher blieb die Kopie fast gleich groß. Fotos und Scans bleiben in ihrer Qualität unverändert und werden nicht kleiner.
+      - PDFuchs, Formularfelder und Anhänge: Formularfelder bleiben jetzt beim Komprimieren, Drehen, Entfernen, Teilen und Zusammenführen ausfüllbar. Beim Zusammenführen kommen die Anhänge aller Dateien mit, zum Beispiel die Rechnungsdaten einer E-Rechnung. Beim Teilen bleiben Anhänge nur im Original, GewerbePro weist darauf hin.
+      - PDFuchs, Scannen: Der Weg über die Scanner-Schnittstelle von Windows (WIA) startet jetzt. Ist kein Scanner da oder klappt ein Scan nicht, nennt GewerbePro den Grund. Ob ein Scanner da ist, prüft es jetzt, bevor du einen Speicherort wählst.
+      - PDFuchs, „Scan bereinigen“ und „OCR“: Das Seitenformat bleibt erhalten, große dunkle Fotos führen nicht mehr zu abgeschnittenem Inhalt. Nach dem Bereinigen nennt GewerbePro, was nur noch im Original steht, zum Beispiel Formularfelder und Links. Die Texterkennung lässt Seiten, die schon Text enthalten, unverändert.
+      - PDFuchs, „Text extrahieren“: Auch bei mehr als 50 Seiten kommt der ganze Text an, und die Spalten einer Tabellenzeile bleiben in einer Zeile zusammen.
+      - PDFuchs, Seitenangaben: Gibt es eine angegebene Seite nicht, sagt GewerbePro das, statt sie still zu übergehen. Beim Drehen und Entfernen erfährst du es gleich bei der Eingabe.
+      - PDFuchs, Formulare: „Formular erzeugen“ lässt Felder und Anhänge, die schon in der PDF sind, unverändert. Angekreuzte Kästchen sind auch in anderen PDF-Programmen sichtbar, der Reader zeigt ausgefüllte Felder.
+      - Verschlüsselung einrichten: Bei der Kontrolle kannst du dir deinen Wiederherstellungs-Schlüssel noch einmal ansehen. Ist die Datenbank noch nicht verschlüsselt, sagt GewerbePro das jetzt deutlich.
+      - Sicherung wiederherstellen: Ist die gewählte Datei keine Sicherung von GewerbePro, erfährst du das sofort, meist schon vor der Frage nach dem Passwort.
+      - Fenster und Dateiauswahl: Das Startfenster passt sich kleinen Bildschirmen an. Die Dateiauswahl beginnt beim ersten Mal in „Dokumente“. Eine alte Fehlermeldung verschwindet, sobald du etwas Neues öffnest.
+      - Ruhigere Ladeanzeigen: Während Listen laden, belastet die Anzeige den PC deutlich weniger. Das hilft vor allem Rechnern ohne eigene Grafikkarte, zum Beispiel bei der Rechnungsliste.
+      - Datenschutzhinweise ergänzt: Die Texte im Programm nennen jetzt auch das Diagnose-Protokoll und die Lizenzdatei, die GewerbePro auf deinem PC ablegt.
+      - Diagnose-Protokoll sparsamer: Es hält nur noch bekannte Dateiendungen wie „.pdf“ fest, alles andere heißt „Ordner/sonstiges“.
+      - Vergleich der Editionen genauer: Die Übersicht nennt die Auswertungen jetzt einzeln.
   # 1.1.9 (17.12.2026, 1.1.9+24): P5 [FF_16] (ERGEBNIS 16:43:08, #14712), veröffentlicht 16:42:14 auf „push GewerbePro“ von Matthias
   # 16:40 im Chat von [FF_16]. Nachziehen nach Parameter Nr. 14/17. Von [FF_10] bei GitHub nachgemessen: kein Entwurf, keine Vorabversion,
   # ein Asset 167.217.632 B, GitHub-Digest sha256:526a554d…a8539 = Angabe [FF_16]. notes: Release-Text wörtlich, ohne Fettdruck-Zeichen.

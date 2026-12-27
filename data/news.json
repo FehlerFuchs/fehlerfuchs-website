@@ -1,8 +1,22 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-27T04:54:42+01:00",
+  "generiert": "2026-12-27T11:43:55+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
+    {
+      "id": "gewerbepro-1-1-10",
+      "typ": "update",
+      "produkt": "gewerbepro",
+      "version": "1.1.10",
+      "titel": "GewerbePro 1.1.10: Mehr Sicherheit, PDFuchs verbessert",
+      "text": "GewerbePro 1.1.10 bringt die mitgelieferten Programmteile für PDF-Dateien, Bilder und gesicherte Verbindungen auf neuen Stand und schließt damit bekannte Sicherheitslücken. Wir empfehlen das Update. In PDFuchs konnten bei „Seiten entfernen“ und „Teilen“ bisher Inhalte einer entfernten Seite unsichtbar in der neuen Datei gespeichert bleiben. Das ist behoben. Hast du mit einer früheren Fassung Seiten mit vertraulichem Inhalt entfernt oder eine PDF geteilt und das Ergebnis weitergegeben, erstelle die Datei bitte aus dem Original neu. Außerdem verkleinert „Komprimieren“ jetzt Text und Zeichnungen in einer PDF, und Formularfelder bleiben beim Bearbeiten ausfüllbar.",
+      "datum": "2026-12-27",
+      "datumQuelle": "Release 1.1.10",
+      "wege": {
+        "download": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/gewerbepro-v1.1.10/FehlerFuchs_GewerbePro_Setup_1.1.10.exe",
+        "kauf": "https://www.checkout-ds24.com/product/723253"
+      }
+    },
     {
       "id": "gewerbepro-companion-1-0-4",
       "typ": "update",

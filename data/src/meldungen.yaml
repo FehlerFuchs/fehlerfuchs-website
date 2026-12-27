@@ -29,6 +29,23 @@
 
 meldungen:
 
+  # GewerbePro 1.1.10 – Windows-Release 27.12.2026 11:41 (signiert, P5 [FF_16] #16262). 'version: 1.1.10' bindet die Meldung an den
+  # releases-Eintrag. Text aus dem freigegebenen Release-Text (#16252), für Besucher gekürzt, nichts erfunden (P8). Parameter Nr. 14;
+  # live nur mit Klick Matthias (Nr. 15).
+  - id: gewerbepro-1-1-10
+    typ: update
+    produkt: gewerbepro
+    version: "1.1.10"
+    titel: "GewerbePro 1.1.10: Mehr Sicherheit, PDFuchs verbessert"
+    text: >-
+      GewerbePro 1.1.10 bringt die mitgelieferten Programmteile für PDF-Dateien, Bilder und gesicherte
+      Verbindungen auf neuen Stand und schließt damit bekannte Sicherheitslücken. Wir empfehlen das Update.
+      In PDFuchs konnten bei „Seiten entfernen“ und „Teilen“ bisher Inhalte einer entfernten Seite unsichtbar
+      in der neuen Datei gespeichert bleiben. Das ist behoben. Hast du mit einer früheren Fassung Seiten mit
+      vertraulichem Inhalt entfernt oder eine PDF geteilt und das Ergebnis weitergegeben, erstelle die Datei
+      bitte aus dem Original neu. Außerdem verkleinert „Komprimieren“ jetzt Text und Zeichnungen in einer PDF,
+      und Formularfelder bleiben beim Bearbeiten ausfüllbar.
+
   # GewerbePro Companion 1.0.4 (versionCode 6). Play-Store-App: kein Release im Modell. Live seit 27.12.2026 04:25
   # (Console), P5-Meldung [FF_13] 04:53 (#16169); Store-Seite von [FF_10] am 27.12.2026 04:54 gelesen (1.0.4). Text aus
   # „Was ist neu“ im Store (freigegeben #16123), für Besucher geschrieben, nichts erfunden (P8). KEINE Buildnummer.

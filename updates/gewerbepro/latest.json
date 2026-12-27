@@ -1,6 +1,6 @@
 {
-  "version": "1.1.9",
-  "download_url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/gewerbepro-v1.1.9/FehlerFuchs_GewerbePro_Setup_1.1.9.exe",
-  "sha256": "526a554d0d7c2e3ceb5df528da36c4a51edf08e7ca7ce22a94a8720a017a8539",
-  "notes": "Neu in GewerbePro 1.1.9\n- Firmenname im PDF: Ohne Logo steht oben dein Firmenname. Ein langer Name bricht jetzt sauber auf zwei Zeilen um, ohne dass sich die Zeilen berühren."
+  "version": "1.1.10",
+  "download_url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/gewerbepro-v1.1.10/FehlerFuchs_GewerbePro_Setup_1.1.10.exe",
+  "sha256": "87619e28f10a2c24e00d0bb691bbb0074bb3741e14cd0d1fb246e77a727cf917",
+  "notes": "Neu in GewerbePro 1.1.10\n- Sicherheit: Mitgelieferte Programmteile für PDF-Dateien, Bilder und gesicherte Verbindungen sind auf neuem Stand. Damit sind bekannte Sicherheitslücken geschlossen. Wir empfehlen das Update.\n- PDFuchs, „Seiten entfernen“ und „Teilen“: Bisher konnten Inhalte einer entfernten Seite unsichtbar in der neuen Datei gespeichert bleiben. Das ist behoben. Hast du mit einer früheren Fassung Seiten mit vertraulichem Inhalt entfernt oder eine PDF geteilt und das Ergebnis weitergegeben, erstelle die Datei bitte aus dem Original neu.\n- Mehr dazu und alle 16 Neuerungen: fehlerfuchs.eu/produkte/gewerbepro"
 }
