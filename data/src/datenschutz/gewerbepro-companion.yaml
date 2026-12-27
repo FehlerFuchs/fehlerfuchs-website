@@ -1,8 +1,8 @@
 slug: gewerbepro-companion
 name: GewerbePro Companion
-stand: "2026-10-19"
+stand: "2026-12-27"
 geprueft_von: 29-1_GewerbePro Companion
-fassung: "1.0.1"
+fassung: "1.0.4"
 
 # FREIGEGEBEN von Matthias Schacht am 26.09.2026, 11:23 (Endabnahme Rechtstext-Paket, F1) — übernommen von [FF_00].
 # Ergänzt 26.09.2026, 14:50:41: Absatz „Löschen beim Lizenzserver“ in loeschung (Wortlaut von Matthias freigegeben, Play-Lösch-URL).
@@ -11,6 +11,7 @@ fassung: "1.0.1"
 # Ergänzt 13.10.2026 von [FF_29-1] (Eigentümer, B9): loeschung – Lizenzserver-Angaben um die beim Kauf hinterlegten Angaben (E-Mail-Adresse, Bestellnummer) ergänzt, vorher im Quellstand des Lizenzservers geprüft (11_Lizenzserver/adapter, 5b8525b); Eintrag „keine Cloud-Sicherung …“ mit leerem Ort aus auf_dem_geraet nach besonderheiten verschoben (Webseiten-Sichtung Nr. 2 und 4, Entscheidung Matthias „A“, #5933, AUFTRAG [FF_00] 13.10.2026).
 # Ergänzt 13.10.2026 abends von [FF_29-1] (Eigentümer, B9): loeschung – Löschsatz klargestellt (E-Mail-Adresse und Geräteaktivierungen werden gelöscht, Lizenz gesperrt, Schlüssel und Bestellnummer bis zum Ende der Verjährungsfrist), vorher im Quellstand des Lizenzservers geprüft (11_Lizenzserver/adapter/app/dsgvo.py, 5b8525b); Webseiten-Sichtung Abend Nr. 2, Entscheidung Matthias „A“, AUFTRAG [FF_00] 13.10.2026, 21:23.
 # Ergänzt 19.10.2026 von [FF_29-1] (Eigentümer, B9): auf_dem_geraet, Löschmarken – Verb berichtigt („bleibt“ → „bleiben“, drei Dinge: Typ, zufällige Satzkennung, Zeitpunkt); am Code geprüft (lib/data/db.dart, Tabelle loeschmarken: typ, companion_uuid, am); Webseiten-Sichtung Hinweis 4, Entscheidung Matthias „A“, AUFTRAG [FF_00] 15.10.2026, Baufreigabe 19.10.2026.
+# Ergänzt 27.12.2026 von [FF_29-1] (Eigentümer, B9): Fassung 1.0.4 – Löschmarken in auf_dem_geraet und loeschung: ab 1.0.4 bleiben nach der Bestätigung des PCs Satzkennung und Zeitpunkt gespeichert; am Code geprüft (lib/data/db.dart, 536 bis 545 und 1336, Stand d8d991d); überholter Punkt 1 (Veröffentlichung, Play-Formular) aus offene_fragen gestrichen. Wortlaut von Matthias freigegeben (#16123, FREIGABE [FF_00] 27.12.2026).
 # Ersetzt die Fassungen vom 17.08. (lokal) und 20.08. (00-1). Jede Angabe ist im
 # Code oder am Gerät gemessen; die Belege stehen je Eintrag.
 # Geschäfts-/Kundendaten bleiben auf dem Gerät bzw. gehen nur an den eigenen PC.
@@ -51,9 +52,12 @@ auf_dem_geraet:
     wo: im eigenen Speicherbereich der App
     beleg: lib/services/branding_store.dart (Ordner „branding“, Einstellung branding_json; Stammdaten werden unverändert übernommen); Feldliste aus GewerbePro 1.1.1 20_Engine/gewerbepro_core/engine_api.py (companion_branding_export, Stand 19d9a09); am AVD gemessen 08.10.2026 (inhaber, telefon angekommen)
   - was: Löschmarken – wird ein schon an den PC übergebener Satz am Handy gelöscht,
-      bleiben bis zur Bestätigung des PCs nur Typ, zufällige Satzkennung und Zeitpunkt
+      bleiben bis zur Bestätigung des PCs nur Typ, zufällige Satzkennung und Zeitpunkt.
+      Ab Version 1.0.4 bleiben danach die zufällige Satzkennung und der Zeitpunkt der
+      Bestätigung gespeichert, damit ältere Daten vom PC den Satz nicht zurückbringen;
+      Inhalte des Satzes sind nicht dabei
     wo: in der App auf dem Gerät
-    beleg: lib/data/db.dart (Tabelle loeschmarken)
+    beleg: lib/data/db.dart (Tabelle loeschmarken; ab 1.0.4 app_settings, geloescht_am_<Satzkennung>)
   - was: Lizenzschlüssel, das vom Lizenzserver erhaltene signierte Token und eine
       zufällig erzeugte Gerätekennung (UUID, ohne Hardware-Merkmale)
     wo: im geschützten Schlüsselspeicher von Android (Keystore); ältere Werte aus
@@ -238,7 +242,10 @@ loeschung: >-
   und Sicherungsdateien, geteilte PDFs und angelegte Kontakte. Einzelne Kunden,
   Entwürfe, Fahrten, Aufgaben und Termine lassen sich in der App löschen; war ein
   Satz schon beim PC, geht eine Löschmarke mit dem nächsten Paket an den PC (dort
-  wird er nur markiert, nicht gelöscht). Am PC bestätigte Sätze lassen sich nach
+  wird er nur markiert, nicht gelöscht). Ab Version 1.0.4 bleiben auf dem Handy nach
+  der Bestätigung des PCs nur die zufällige Satzkennung und der Zeitpunkt der
+  Bestätigung, bis die Daten der App gelöscht werden, etwa beim Deinstallieren.
+  Am PC bestätigte Sätze lassen sich nach
   Rückfrage aufräumen. Erzeugte PDFs können unter Einstellungen entfernt werden.
   Die handschriftliche Unterschrift wird nie im Datensatz gespeichert, nur im
   Quittungs-PDF.
@@ -280,9 +287,7 @@ vorhandener_text: >-
   A-11.6 (offline, Stand 95c3716) mit Link auf https://fehlerfuchs.eu/datenschutz/.
 
 offene_fragen: >-
-  1. Die App ist nicht veröffentlicht; das Play-Datenschutzformular ist noch nicht
-  ausgefüllt. Die Vorlage liegt in der Lieferung an [FF_00] vom 26.09.2026.
-  2. Das Branding kommt nur noch verschlüsselt an (E2). Dafür muss GewerbePro in
+  Das Branding kommt nur noch verschlüsselt an (E2). Dafür muss GewerbePro in
   einer Version mit verschlüsseltem Branding-Export vorliegen ([FF_29], 1.1.0).
   (Erledigt seit dem 20.08.: das Release-Manifest ist nachgemessen; der USB-Weg in
   beide Richtungen ist gebaut und mit [FF_29] am AVD und an einem echten Gerät geprüft.)

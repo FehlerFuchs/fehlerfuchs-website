@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-27T00:01:23+01:00",
+  "generiert": "2026-12-27T03:57:42+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "steckbriefe": [
     {
@@ -695,9 +695,9 @@
     {
       "slug": "gewerbepro-companion",
       "name": "GewerbePro Companion",
-      "stand": "2026-10-19",
+      "stand": "2026-12-27",
       "geprueft_von": "29-1_GewerbePro Companion",
-      "fassung": "1.0.1",
+      "fassung": "1.0.4",
       "lokal_only": false,
       "auf_dem_geraet": [
         {
@@ -741,9 +741,9 @@
           "beleg": "lib/services/branding_store.dart (Ordner „branding“, Einstellung branding_json; Stammdaten werden unverändert übernommen); Feldliste aus GewerbePro 1.1.1 20_Engine/gewerbepro_core/engine_api.py (companion_branding_export, Stand 19d9a09); am AVD gemessen 08.10.2026 (inhaber, telefon angekommen)"
         },
         {
-          "was": "Löschmarken – wird ein schon an den PC übergebener Satz am Handy gelöscht, bleiben bis zur Bestätigung des PCs nur Typ, zufällige Satzkennung und Zeitpunkt",
+          "was": "Löschmarken – wird ein schon an den PC übergebener Satz am Handy gelöscht, bleiben bis zur Bestätigung des PCs nur Typ, zufällige Satzkennung und Zeitpunkt. Ab Version 1.0.4 bleiben danach die zufällige Satzkennung und der Zeitpunkt der Bestätigung gespeichert, damit ältere Daten vom PC den Satz nicht zurückbringen; Inhalte des Satzes sind nicht dabei",
           "wo": "in der App auf dem Gerät",
-          "beleg": "lib/data/db.dart (Tabelle loeschmarken)"
+          "beleg": "lib/data/db.dart (Tabelle loeschmarken; ab 1.0.4 app_settings, geloescht_am_<Satzkennung>)"
         },
         {
           "was": "Lizenzschlüssel, das vom Lizenzserver erhaltene signierte Token und eine zufällig erzeugte Gerätekennung (UUID, ohne Hardware-Merkmale)",
@@ -908,10 +908,10 @@
       "werbung": false,
       "absturzberichte": false,
       "daten_an_dritte_verkauft": false,
-      "loeschung": "Die Daten in der App (Datenbank, PDFs, Branding) liegen im app-eigenen Speicher und gehen weder in eine Cloud-Sicherung noch beim Gerätewechsel mit; beim Deinstallieren löscht Android sie. Die Lizenzdaten im Schlüsselspeicher löscht „Lizenz lösen“. NICHT gelöscht werden beim Deinstallieren: die Dateien im Ordner Documents/GewerbePro-Sync (companion-hello.json, ggf. Pakete), abgelegte Austausch- und Sicherungsdateien, geteilte PDFs und angelegte Kontakte. Einzelne Kunden, Entwürfe, Fahrten, Aufgaben und Termine lassen sich in der App löschen; war ein Satz schon beim PC, geht eine Löschmarke mit dem nächsten Paket an den PC (dort wird er nur markiert, nicht gelöscht). Am PC bestätigte Sätze lassen sich nach Rückfrage aufräumen. Erzeugte PDFs können unter Einstellungen entfernt werden. Die handschriftliche Unterschrift wird nie im Datensatz gespeichert, nur im Quittungs-PDF. Löschen beim Lizenzserver: Beim Lizenzserver liegen dein Lizenzschlüssel, die zufällige Gerätekennung der App und die beim Kauf hinterlegten Angaben (E-Mail-Adresse, Bestellnummer), solange die Lizenz gilt. „Lizenz lösen“ in der App entfernt die Gerätebindung auch auf dem Server. Die Löschung von E-Mail-Adresse und Geräteaktivierungen kannst du jederzeit über fehlerfuchs.eu/datenschutz/loeschantrag/ oder per E-Mail an admin@fehlerfuchs.eu verlangen; die Lizenz wird dann gesperrt, Schlüssel und Bestellnummer bleiben bis zum Ende der Verjährungsfrist gespeichert. „Kopplung lösen“ entfernt den Kopplungsschlüssel vom Handy.",
+      "loeschung": "Die Daten in der App (Datenbank, PDFs, Branding) liegen im app-eigenen Speicher und gehen weder in eine Cloud-Sicherung noch beim Gerätewechsel mit; beim Deinstallieren löscht Android sie. Die Lizenzdaten im Schlüsselspeicher löscht „Lizenz lösen“. NICHT gelöscht werden beim Deinstallieren: die Dateien im Ordner Documents/GewerbePro-Sync (companion-hello.json, ggf. Pakete), abgelegte Austausch- und Sicherungsdateien, geteilte PDFs und angelegte Kontakte. Einzelne Kunden, Entwürfe, Fahrten, Aufgaben und Termine lassen sich in der App löschen; war ein Satz schon beim PC, geht eine Löschmarke mit dem nächsten Paket an den PC (dort wird er nur markiert, nicht gelöscht). Ab Version 1.0.4 bleiben auf dem Handy nach der Bestätigung des PCs nur die zufällige Satzkennung und der Zeitpunkt der Bestätigung, bis die Daten der App gelöscht werden, etwa beim Deinstallieren. Am PC bestätigte Sätze lassen sich nach Rückfrage aufräumen. Erzeugte PDFs können unter Einstellungen entfernt werden. Die handschriftliche Unterschrift wird nie im Datensatz gespeichert, nur im Quittungs-PDF. Löschen beim Lizenzserver: Beim Lizenzserver liegen dein Lizenzschlüssel, die zufällige Gerätekennung der App und die beim Kauf hinterlegten Angaben (E-Mail-Adresse, Bestellnummer), solange die Lizenz gilt. „Lizenz lösen“ in der App entfernt die Gerätebindung auch auf dem Server. Die Löschung von E-Mail-Adresse und Geräteaktivierungen kannst du jederzeit über fehlerfuchs.eu/datenschutz/loeschantrag/ oder per E-Mail an admin@fehlerfuchs.eu verlangen; die Lizenz wird dann gesperrt, Schlüssel und Bestellnummer bleiben bis zum Ende der Verjährungsfrist gespeichert. „Kopplung lösen“ entfernt den Kopplungsschlüssel vom Handy.",
       "besonderheiten": "Die App ist ein Erfassungs-Begleiter zu GewerbePro. Gerechnet und endgültig erzeugt wird am PC. Die Erfassung läuft offline; Internet braucht die App nur für die Lizenz – dabei gehen Lizenzschlüssel, eine zufällige Gerätekennung, App-Name, Plattform und der feste Text „Companion“ an den FehlerFuchs-Lizenzserver, keine Kundendaten. Ein Benutzerkonto gibt es nicht. Die Daten der App gehen weder in eine Cloud-Sicherung von Android noch beim Gerätewechsel mit. Der Austausch mit dem PC läuft nur lokal: als Datei an einem Ort, den der Nutzer wählt, oder über das USB-Kabel. Am Kabel kann GewerbePro die Erfassungen anfordern; die App legt sie dann ohne Handgriff am Handy verschlüsselt in den Sync-Ordner, solange sie im Vordergrund ist. Katalog, Kunden, Aufgaben und das Branding vom PC übernimmt sie von dort ebenso automatisch. Handy und PC werden einmal gekoppelt; alle Pakete sind danach mit AES-256-GCM und einem Schlüssel verschlüsselt, den nur diese beiden Geräte kennen. Unverschlüsselt ist die Datei companion-hello.json, mit der sich das Gerät beim PC meldet (zufällige Kennung, Gerätename, App- und Protokollversion, nach der Kopplung deren Kennung, Zeitpunkt). Während der Kopplung liegen außerdem kurz das Angebot des PCs und die Antwort des Handys unverschlüsselt im Sync-Ordner (Kennungen, öffentliche Schlüsselteile, Gerätename, keine erfassten Daten); die App löscht beide, sobald die Kopplung abgeschlossen, abgebrochen oder abgelaufen ist. Firmenlogo, Absender, Steuernummer, Bankverbindung und Unterschrift übernimmt die App verschlüsselt aus GewerbePro, damit Quittungen vor Ort im gewohnten Aussehen entstehen. Da Kundendaten und Unterschriften erfasst werden, verarbeitet der Nutzer personenbezogene Daten seiner eigenen Kunden in eigener Verantwortung.",
       "vorhandener_text": "In der App unter „Mehr → Impressum & Rechtliches“: Datenschutz-Kurzfassung nach A-11.6 (offline, Stand 95c3716) mit Link auf https://fehlerfuchs.eu/datenschutz/.",
-      "offene_fragen": "1. Die App ist nicht veröffentlicht; das Play-Datenschutzformular ist noch nicht ausgefüllt. Die Vorlage liegt in der Lieferung an [FF_00] vom 26.09.2026. 2. Das Branding kommt nur noch verschlüsselt an (E2). Dafür muss GewerbePro in einer Version mit verschlüsseltem Branding-Export vorliegen ([FF_29], 1.1.0). (Erledigt seit dem 20.08.: das Release-Manifest ist nachgemessen; der USB-Weg in beide Richtungen ist gebaut und mit [FF_29] am AVD und an einem echten Gerät geprüft.)",
+      "offene_fragen": "Das Branding kommt nur noch verschlüsselt an (E2). Dafür muss GewerbePro in einer Version mit verschlüsseltem Branding-Export vorliegen ([FF_29], 1.1.0). (Erledigt seit dem 20.08.: das Release-Manifest ist nachgemessen; der USB-Weg in beide Richtungen ist gebaut und mit [FF_29] am AVD und an einem echten Gerät geprüft.)",
       "art": "anwendung"
     },
     {
