@@ -1,8 +1,20 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-26T20:56:03+01:00",
+  "generiert": "2026-12-27T04:54:42+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
+    {
+      "id": "gewerbepro-companion-1-0-4",
+      "typ": "update",
+      "produkt": "gewerbepro-companion",
+      "datum": "2026-12-27",
+      "titel": "GewerbePro Companion 1.0.4: Gelöschtes bleibt gelöscht",
+      "text": "GewerbePro Companion 1.0.4 ist im Play Store. Was du am Handy löschst, taucht nicht wieder auf, wenn der PC noch einen älteren Stand schickt. „Zurück“ fragt nach, bevor ein ausgefülltes Formular verworfen wird. Die Abgleich-Seite zeigt immer den aktuellen Stand, und die Meldungen sind klarer. Außerdem stehen in der Liste längere Kundennamen, dazu kommt technische Pflege.",
+      "datumQuelle": "eigene Angabe",
+      "wege": {
+        "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.gewerbepro_companion"
+      }
+    },
     {
       "id": "snapfuchs-1-2-6",
       "typ": "update",

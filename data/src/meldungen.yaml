@@ -29,6 +29,21 @@
 
 meldungen:
 
+  # GewerbePro Companion 1.0.4 (versionCode 6). Play-Store-App: kein Release im Modell. Live seit 27.12.2026 04:25
+  # (Console), P5-Meldung [FF_13] 04:53 (#16169); Store-Seite von [FF_10] am 27.12.2026 04:54 gelesen (1.0.4). Text aus
+  # „Was ist neu“ im Store (freigegeben #16123), für Besucher geschrieben, nichts erfunden (P8). KEINE Buildnummer.
+  # Nachgezogen nach Parameter Nr. 14; live nur mit Klick Matthias (Nr. 15).
+  - id: gewerbepro-companion-1-0-4
+    typ: update
+    produkt: gewerbepro-companion
+    datum: "2026-12-27"
+    titel: "GewerbePro Companion 1.0.4: Gelöschtes bleibt gelöscht"
+    text: >-
+      GewerbePro Companion 1.0.4 ist im Play Store. Was du am Handy löschst, taucht nicht wieder auf, wenn der
+      PC noch einen älteren Stand schickt. „Zurück“ fragt nach, bevor ein ausgefülltes Formular verworfen wird.
+      Die Abgleich-Seite zeigt immer den aktuellen Stand, und die Meldungen sind klarer. Außerdem stehen in der
+      Liste längere Kundennamen, dazu kommt technische Pflege.
+
   # SnapFuchs 1.2.6 (versionCode 16). Play-Store-App: kein Release im Modell. Live seit 26.12.2026 20:30 (Console),
   # P5-Meldung [FF_13] 20:49 (#15969); Store-Seite von [FF_10] am 26.12.2026 gelesen (1.2.6, „Neu in 1.2.6“). Text aus
   # den sieben Punkten im Store (freigegeben #15941), für Besucher geschrieben, nichts erfunden (P8). KEINE Buildnummer.
