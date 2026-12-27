@@ -4,9 +4,10 @@ name: PDFuchs
 # NACHTRAG 27.10.2026 ([FF_26], Entscheidung Matthias über [FF_00], Logbuch #7987, Webseiten-Sichtung L6): Kurzsatz in besonderheiten auf die drei vom Nutzer ausgelösten Verbindungen erweitert (V1); Sprachstelle in der Ansichtswahl „im Lese- und E-Book-Modus“ (V2).
 # NACHTRAG 13.12.2026 ([FF_26], FF26-D2, Freigabe [FF_00] M4, KS-2026-12-13-01): stand auf das Datum der letzten Prüfung und Änderung (10.12.2026, #13460) nachgezogen; sonst unverändert.
 # NACHTRAG 14.12.2026 ([FF_26], Entscheidung Matthias E3 A über [FF_00], Logbuch #14069, Baufreigabe #14136): Fassung 1.0.1 (GitHub-Release 13.12.2026, Webseite 14.12.2026); neue Übertragung „Nach Updates suchen“; besonderheiten um diesen Weg ergänzt; stand und fassung nachgezogen. Sicherung: pdfuchs.yaml.vor-Aenderung_2026-12-14.
-stand: "2026-12-14"
+# NACHTRAG 27.12.2026 ([FF_26], Freigabe Matthias über [FF_00], Logbuch #16273): Absatz zu den Arbeitsdateien im Windows-Temp-Ordner ergänzt; stand und fassung auf 1.0.2. Sicherung: pdfuchs.yaml.vor-Aenderung_2026-12-27.
+stand: "2026-12-27"
 geprueft_von: 26_PDFuchs
-fassung: "1.0.1 (veröffentlicht am 13.12.2026)"
+fassung: "1.0.2 (Build 30, signiert am 27.12.2026)"
 # 0.2.0: Ergänzungen im Wortlaut freigegeben von Matthias am 15.10.2026, 20:59:23
 # (Vorlage „Offene Fragen 0.2.0“, Frage 4 „ok“), siehe vorhandener_text.
 
@@ -52,6 +53,8 @@ auf_dem_geraet:
   - was: Zwischendateien bei der Bearbeitung (PDF-Umwandlung von Word-, Excel- oder Textdateien, Seitenbilder für die Vorschau, interne Zwischenstände der Formularerkennung; wiederverwendet, solange sich die Datei nicht ändert; Einträge älter als sieben Tage löscht PDFuchs selbst)
     wo: "Zwischenspeicher %LOCALAPPDATA%\\PDFuchs\\Umwandlung"
     beleg: 05_Engine/pdfuchs_core/pdfuchs_core/zwischenspeicher.py (ZWISCHENSPEICHER_TAGE = 7), docx_to_pdf.py, engine_api.py (render_preview), pdf_tools.py, pipeline.py; Entscheidungen Matthias 09.10.2026 E1/E2 (#5694) und 14.10.2026 "A" (#6212)
+  - was: Arbeitsdateien während einer Bearbeitung (Arbeitskopien und Seitenbilder) im Windows-Temp-Ordner %TEMP%, die Namen beginnen mit „pdfuchs_“. PDFuchs löscht sie nach dem Vorgang. Nach einem Abbruch können einzelne liegen bleiben; sie lassen sich von Hand löschen.
+    beleg: 05_Engine/pdfuchs_core/pdfuchs_core/zwischenspeicher.py (TEMP_PRAEFIXE, hausputz), 11_App_Flutter/pdfuchs_desktop/lib/reader/anmerkungen.dart; Logbuch #16271
   - was: Angaben zu erkannten Scannern (Gerätename, Hersteller, Gerätekennung, Fähigkeiten) und selbst angelegte Scanprofile
     wo: "zwei Dateien im Ordner %APPDATA%\\PDFuchs\\scanner (bis 0.2.0 in Dokumente\\PDFuchs; beim ersten Zugriff übernommen)"
     beleg: 05_Engine/pdfuchs_core/pdfuchs_core/scanner.py (_scanner_datei), config.py (nutzer_daten_ordner); AUDIT#05 F-013, Entscheidung Matthias 16.10.2026 „Jetzt zur 1.0.0“
@@ -178,7 +181,7 @@ besonderheiten: >-
   erst auf Klick den Browser; PDFuchs sendet dabei nichts.
   Wird ein Scanner benutzt, werden Angaben zum
   angeschlossenen Gerät lokal gespeichert, damit die Scanprofile dazu passen.
-  Der beschriebene Stand ist die veröffentlichte Fassung 1.0.1. Für die Anzeige „Offline-Status“ prüft PDFuchs nur auf dem Rechner
+  Der beschriebene Stand ist die veröffentlichte Fassung 1.0.2. Für die Anzeige „Offline-Status“ prüft PDFuchs nur auf dem Rechner
   mit dem Windows-Befehl netstat, ob PDFuchs selbst Verbindungen offen hat;
   dabei wird nichts übertragen.
 
