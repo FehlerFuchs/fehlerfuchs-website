@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-27T16:17:25+01:00",
+  "generiert": "2026-12-29T09:40:19+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "steckbriefe": [
     {
@@ -1163,7 +1163,7 @@
     {
       "slug": "mobilereport-enterprise",
       "name": "MobileReport Enterprise",
-      "stand": "2026-12-26",
+      "stand": "2026-12-29",
       "geprueft_von": "20_MobileReport",
       "fassung": "1.5.5+63 (Release-Bau aus Commit 123f795; als Direkt-APK über das GitHub-Release seit 23.12.2026, 12:14 (LogBuch #15494); über Managed Google Play veröffentlicht am 23.12.2026 um 12:41 (Console, gelesen von [FF_15]: Einreichung 9, Produktion, Status „Veröffentlicht“; LogBuch #15505)). Davor ausgeliefert: 1.5.4+59 (Release-Bau aus Commit 36ba37e; über Managed Google Play veröffentlicht am 17.12.2026 um 16:29 (Console, gemessen von [FF_15] am 22.12.2026: Track Produktion aktiv, Release 59 (1.5.4), 0 Installationen; LogBuch #15286); als Direkt-APK über das GitHub-Release seit 17.12.2026, 16:21 (LogBuch #14697)). Davor ausgeliefert: 1.5.3+58 (seit 19.11.2026 auf beiden Wegen). Davor 1.5.2+57 (gebaut am 17.11.2026 mit Flutter 3.50.0; Matthias hat sie am 17.11.2026 um 12:04 bei Managed Google Play eingereicht; Status „Veröffentlicht“ um 12:05 (Console, gemessen von [FF_15] um 12:47: Track Produktion aktiv, Release 57 (1.5.2), 0 Installationen; Meldung [FF_15] 12:48, Wort Matthias 12:44:56, LogBuch [FF_00] #10258); die Direkt-APK ist nicht Teil dieser Fassung, +56 vom 13.11.2026 wurde nie ausgeliefert). Davor ausgeliefert: 1.5.1+55 (ausgeliefert seit 30.10.2026 auf zwei Wegen: Direkt-Download als APK über das GitHub-Release (20:50) UND Managed Google Play (20:37), privat an die Kundenorganisation gebunden – öffentlich nicht gelistet). Vorgänger 1.5.0+54 vom 26.09.2026.",
       "lokal_only": false,
@@ -1222,7 +1222,7 @@
       "uebertragungen": [
         {
           "wohin": "license.fehlerfuchs.eu",
-          "was": "Lizenzschlüssel, zufällige Geräte-Kennung, optional ein selbst vergebener Gerätename und die Angabe „Android“. Ausdrücklich KEINE Meldungen, Bilder, PDFs oder Einstellungen.",
+          "was": "Lizenzschlüssel, zufällige Geräte-Kennung und bei der Anmeldung des Geräts die Angabe „Android“. Ausdrücklich KEINE Meldungen, Bilder, PDFs oder Einstellungen.",
           "wann": "bei Aktivierung, Online-Prüfung und Freigabe eines Arbeitsplatzes",
           "freiwillig": false,
           "beleg": "lib/enterprise/license_service.dart (Zeilen 63-79; /v1/activate, /v1/validate, /v1/deactivate)"
