@@ -145,7 +145,7 @@ media:
     height: 1280
     dauer: 26
     alt: "Standbild aus dem Kurzfilm: Deine Einträge öffnen."
-    beschreibung: "Werte eintragen statt merken, die letzte Woche vergleichen, den Praxisbesuch vorbereiten. CheckInVita dokumentiert und bewertet keine Werte: Es ist kein Medizinprodukt und ersetzt keine ärztliche Beratung, Diagnose oder Therapie. Die Einträge bleiben bei dir."
+    beschreibung: "Werte eintragen statt merken, die letzte Woche vergleichen, den Praxisbesuch vorbereiten. CheckInVita dokumentiert Werte, bewertet sie aber nicht: Es ist kein Medizinprodukt und ersetzt keine ärztliche Beratung, Diagnose oder Therapie. Die Einträge bleiben bei dir."
   lockup:
     src: /img/lockups/checkin-vita.svg
     alt: CheckInVita – von FehlerFuchs

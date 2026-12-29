@@ -1,8 +1,20 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-27T20:54:45+01:00",
+  "generiert": "2026-12-29T09:23:32+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
+    {
+      "id": "checkin-vita-1-1-2",
+      "typ": "update",
+      "produkt": "checkin-vita",
+      "datum": "2026-12-29",
+      "titel": "CheckInVita 1.1.2: Export direkt auf dem Gerät speichern",
+      "text": "CheckInVita 1.1.2 ist jetzt im Play Store. Den CSV- und Excel-Export kannst du jetzt direkt auf dem Gerät speichern oder teilen, wie beim Backup. Danach siehst du, ob die Datei gespeichert wurde. Vorlesehilfen wie TalkBack nennen den Hintergrund von Eingabefenstern jetzt „Schließen“ statt „Gitter“. Außerdem haben wir einen Baustein der App auf einen neueren Stand gebracht und damit die Sicherheit verbessert. Deine Einträge bleiben beim Update erhalten.",
+      "datumQuelle": "eigene Angabe",
+      "wege": {
+        "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.checkinvita"
+      }
+    },
     {
       "id": "haushaltsmanager-1-1-8",
       "typ": "update",

@@ -29,6 +29,20 @@
 
 meldungen:
 
+  # CheckInVita 1.1.2 (versionCode 12). Play-Store-App: kein Release im Modell. Live seit 29.12.2026 02:45 (Console), P5-Meldung
+  # [FF_13] 05:45 (#16380). Text aus „Was ist neu“ im Store, nichts erfunden (P8). KEINE Buildnummer. Baufreigabe [FF_00] #16392;
+  # live nur mit Klick Matthias (Parameter Nr. 15), dabei zeigt [FF_10] den vollständigen Wortlaut.
+  - id: checkin-vita-1-1-2
+    typ: update
+    produkt: checkin-vita
+    datum: "2026-12-29"
+    titel: "CheckInVita 1.1.2: Export direkt auf dem Gerät speichern"
+    text: >-
+      CheckInVita 1.1.2 ist jetzt im Play Store. Den CSV- und Excel-Export kannst du jetzt direkt auf dem Gerät speichern
+      oder teilen, wie beim Backup. Danach siehst du, ob die Datei gespeichert wurde. Vorlesehilfen wie TalkBack nennen den
+      Hintergrund von Eingabefenstern jetzt „Schließen“ statt „Gitter“. Außerdem haben wir einen Baustein der App auf einen
+      neueren Stand gebracht und damit die Sicherheit verbessert. Deine Einträge bleiben beim Update erhalten.
+
   # HaushaltsManager 1.1.8, Windows: GitHub-Release 27.12.2026 16:28 (P5 [FF_16] #16326). An den releases-Eintrag gebunden. Text nur aus
   # dem freigegebenen „Was ist neu“ (#16284), für Besucher gekürzt, nichts erfunden (P8). KEINE Buildnummer. Parameter Nr. 14; live nur
   # mit Klick Matthias (Nr. 15).

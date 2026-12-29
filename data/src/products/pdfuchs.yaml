@@ -89,7 +89,7 @@ releases:
       - Formular erstellen behält vorhandene Felder und gedrehte Seiten.
       - Scan bereinigen behält Titel, Autor, Lesezeichen und angehängte Dateien und sagt, was nur im Original bleibt.
       - Seitenzählung und Sprache einer PDF bleiben bei den Seitenwerkzeugen erhalten.
-      - Schneller auf Rechnern ohne Grafikkarte: Die Wartanzeige brauchte dort so viel Rechenzeit, dass Werkzeuge wie „PDF teilen“ und das Speichern ausgefüllter Formulare sehr lange dauerten oder nicht fertig wurden. Das ist behoben.
+      - Schneller auf Rechnern ohne Grafikkarte: Die Warteanzeige brauchte dort so viel Rechenzeit, dass Werkzeuge wie „PDF teilen“ und das Speichern ausgefüllter Formulare sehr lange dauerten oder nicht fertig wurden. Das ist behoben.
       - Schwärzen mit „Dokument bereinigen“ entfernt jetzt immer Titel, Autor, weitere Angaben wie die Firma und alle Lesezeichen. Bisher gingen sie nur weg, wenn sie den geschwärzten Text wörtlich enthielten. Willst du sie behalten, nimm den Haken heraus.
       - Lesestelle und Lesezeichen: Wer sofort nach dem Öffnen blätterte und dann nicht weiter, dessen Lesestelle wurde nicht gemerkt. Und kamen zwei Einstellungen im selben Augenblick zusammen, konnte eine davon verloren gehen. Beides ist behoben.
       - Formular ausfüllen und kommentieren: Hattest du beides offen, ging beim Speichern des einen das andere verloren. Jetzt steht alles in einer Datei. Und während PDFuchs speichert, nimmt die Seite kurz keine Eingaben an, damit nichts untergeht.
