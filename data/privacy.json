@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-29T09:40:19+01:00",
+  "generiert": "2026-12-29T20:46:13+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "steckbriefe": [
     {
@@ -212,9 +212,9 @@
     {
       "slug": "checkin-vita",
       "name": "CheckInVita",
-      "stand": "2026-12-26",
+      "stand": "2026-12-29",
       "geprueft_von": "23_CheckInVita",
-      "fassung": "Ausgeliefert: Android 1.1.1 (versionCode 10) bei Google Play seit 23.12.2026, 13:06. Vorher 1.1.0 (versionCode 7) seit 23.11.2026, 04:31 (erste öffentliche Fassung 1.0.0 seit 11.10.2026, 05:22). Der Text unten gilt ab Version 1.1.0; 1.1.1 ändert daran nichts (keine neue Berechtigung, keine neue Verbindung; das neue „Auf dem Gerät speichern“ der Sicherung legt die Datei an einem vom Nutzer gewählten Speicherort ab). Windows wird nicht ausgeliefert.",
+      "fassung": "Ausgeliefert: Android 1.1.2 (versionCode 12) bei Google Play seit 29.12.2026, 02:45. Vorher 1.1.1 (versionCode 10) seit 23.12.2026, 13:06 (erste öffentliche Fassung 1.0.0 seit 11.10.2026, 05:22). Der Text unten gilt ab Version 1.1.0; 1.1.1 und 1.1.2 ändern daran nichts (keine neue Berechtigung, keine neue Verbindung; „Auf dem Gerät speichern“, seit 1.1.1 für die Sicherung und seit 1.1.2 auch für CSV und Excel, legt die Datei an einem vom Nutzer gewählten Speicherort ab). Windows wird nicht ausgeliefert.",
       "lokal_only": false,
       "auf_dem_geraet": [
         {
@@ -1873,7 +1873,7 @@
     {
       "slug": "snapfuchs",
       "name": "SnapFuchs",
-      "stand": "2026-12-26",
+      "stand": "2026-12-29",
       "geprueft_von": "30_SnapFuchs",
       "fassung": "1.2.6 (versionCode 16)",
       "lokal_only": false,
@@ -1966,6 +1966,13 @@
           "beleg": "lib/utils/pro_check.dart"
         },
         {
+          "wohin": "firebaselogging.googleapis.com (Google)",
+          "was": "Technische Betriebsdaten der Google-Abrechnungsbibliothek, die Google mit dieser Bibliothek ausliefert. Scans, PDFs, erkannter Text und deine Eingaben sind davon nicht betroffen. Welche Einzelwerte Google dabei erhebt, legt Google fest und ist von außen nicht einsehbar.",
+          "wann": "ohne Zutun des Nutzers beim Start der App, weil sie dort den Kaufstatus abgleicht, und beim Kauf; der Versand kann zeitversetzt im Hintergrund folgen",
+          "freiwillig": false,
+          "beleg": "Am 29.12.2026 an der signierten 1.2.6 (16) nachgesehen (09_Releases/FehlerFuchs_SnapFuchs_v1.2.6_16.apk), statisch am Paket, nicht am Netzwerk gemessen. Manifest: com.google.android.datatransport.cct.CctBackendFactory, TransportBackendDiscovery, JobInfoSchedulerService, AlarmManagerSchedulerBroadcastReceiver (deshalb „zeitversetzt“). Code (classes.dex): Kennung „datatransport/3.1.8“, Transportname „PLAY_BILLING_LIBRARY“, Zieladresse verschraenkt abgelegt; angelegt wird nur das Ziel firebaselogging.googleapis.com, die zweite Adresse firebaselogging-pa.googleapis.com liegt als Bruchstueck im Code und wird nicht benutzt. Transitiv ueber in_app_purchase_android -> com.android.billingclient 8.0.0. Keine firebase-analytics-, measurement- oder Crashlytics-Klassen im Paket. Ausloeser: lib/app/app.dart (proProvider app-weit), lib/utils/pro_check.dart (_init: restorePurchases, queryPastPurchases). Am Netzwerk beobachtet von [FF_10] im Juli 2026 (03_Doku/ANTWORT_Firebase-Verbindung_SnapFuchs.md). In der App benannt: lib/features/settings/settings_screen.dart, lib/features/info/transparenz_screen.dart."
+        },
+        {
           "wohin": "license.fehlerfuchs.eu",
           "was": "Nachrichtentext, freiwillig Name und E-Mail-Adresse, App-Name sowie optional angehängte Bilder. Nur wenn der Nutzer den Haken „Diagnosedaten mitsenden“ setzt, kommen zusätzlich App-Version, Android-Version und Gerätemodell mit sowie eine Diagnosedatei mit Technikdaten und dem App-eigenen Fehlerlog",
           "wann": "nur wenn der Nutzer das Feedback-Formular aktiv absendet",
@@ -1999,6 +2006,11 @@
           "name": "Google Play Billing (Paket in_app_purchase)",
           "wofuer": "einmaliger In-App-Kauf der Pro-Fassung und dessen Wiederherstellung",
           "wann": "beim App-Start (Statusabfrage) und beim Kauf"
+        },
+        {
+          "name": "Betriebsdaten-Baustein von Google in der Abrechnungsbibliothek",
+          "wofuer": "von Google mitgelieferter Bestandteil der Play-Abrechnung; sendet Betriebsdaten an Google. Nicht von FehlerFuchs eingebaut und derzeit nicht abschaltbar, ohne die Abrechnung anzufassen",
+          "wann": "ohne Zutun, sobald die Abrechnung angesprochen wird"
         },
         {
           "name": "Kontakt-Weiterleitung auf dem FehlerFuchs-Lizenzserver (EU, IONOS)",

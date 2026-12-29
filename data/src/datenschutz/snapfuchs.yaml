@@ -1,12 +1,17 @@
 slug: snapfuchs
 name: SnapFuchs
-stand: "2026-12-26"
+stand: "2026-12-29"
 geprueft_von: 30_SnapFuchs
 fassung: "1.2.6 (versionCode 16)"
 
 # Beim App-Start fragt die Pro-Freischaltung automatisch den Kaufstatus bei
 # Google Play ab (restorePurchases). Nutzerinhalte (Scans, PDFs, erkannter
 # Text) verlassen das Geraet dabei NICHT.
+# 2026-12-29 (Auftrag [FF_00] #16483, Befund [FF_10] #16481): Die Betriebsdaten
+# der Google-Abrechnungsbibliothek stehen wieder unter uebertragungen und
+# fremde_dienste. Entscheidung Matthias 21.07.2026 („Die Telemetrie bleibt
+# drin, und wir benennen sie.“); der Eintrag fehlte seit der Uebernahme vom
+# 06.08.2026. Geprueft an der signierten 1.2.6 (16).
 lokal_only: false
 
 auf_dem_geraet:
@@ -84,6 +89,36 @@ uebertragungen:
     wann: automatisch beim App-Start (Wiederherstellung) und beim Kauf
     freiwillig: false
     beleg: lib/utils/pro_check.dart
+  - wohin: firebaselogging.googleapis.com (Google)
+    was: >-
+      Technische Betriebsdaten der Google-Abrechnungsbibliothek, die Google mit
+      dieser Bibliothek ausliefert. Scans, PDFs, erkannter Text und deine
+      Eingaben sind davon nicht betroffen. Welche Einzelwerte Google dabei
+      erhebt, legt Google fest und ist von außen nicht einsehbar.
+    wann: >-
+      ohne Zutun des Nutzers beim Start der App, weil sie dort den Kaufstatus
+      abgleicht, und beim Kauf; der Versand kann zeitversetzt im Hintergrund
+      folgen
+    freiwillig: false
+    beleg: >-
+      Am 29.12.2026 an der signierten 1.2.6 (16) nachgesehen
+      (09_Releases/FehlerFuchs_SnapFuchs_v1.2.6_16.apk), statisch am Paket,
+      nicht am Netzwerk gemessen. Manifest:
+      com.google.android.datatransport.cct.CctBackendFactory,
+      TransportBackendDiscovery, JobInfoSchedulerService,
+      AlarmManagerSchedulerBroadcastReceiver (deshalb „zeitversetzt“). Code
+      (classes.dex): Kennung „datatransport/3.1.8“, Transportname
+      „PLAY_BILLING_LIBRARY“, Zieladresse verschraenkt abgelegt; angelegt wird
+      nur das Ziel firebaselogging.googleapis.com, die zweite Adresse
+      firebaselogging-pa.googleapis.com liegt als Bruchstueck im Code und wird
+      nicht benutzt. Transitiv ueber in_app_purchase_android ->
+      com.android.billingclient 8.0.0. Keine firebase-analytics-,
+      measurement- oder Crashlytics-Klassen im Paket. Ausloeser:
+      lib/app/app.dart (proProvider app-weit), lib/utils/pro_check.dart
+      (_init: restorePurchases, queryPastPurchases). Am Netzwerk beobachtet
+      von [FF_10] im Juli 2026 (03_Doku/ANTWORT_Firebase-Verbindung_SnapFuchs.md).
+      In der App benannt: lib/features/settings/settings_screen.dart,
+      lib/features/info/transparenz_screen.dart.
   - wohin: license.fehlerfuchs.eu
     was: Nachrichtentext, freiwillig Name und E-Mail-Adresse, App-Name sowie optional angehängte Bilder. Nur wenn der Nutzer den Haken „Diagnosedaten mitsenden“ setzt, kommen zusätzlich App-Version, Android-Version und Gerätemodell mit sowie eine Diagnosedatei mit Technikdaten und dem App-eigenen Fehlerlog
     wann: nur wenn der Nutzer das Feedback-Formular aktiv absendet
@@ -109,6 +144,12 @@ fremde_dienste:
   - name: Google Play Billing (Paket in_app_purchase)
     wofuer: einmaliger In-App-Kauf der Pro-Fassung und dessen Wiederherstellung
     wann: beim App-Start (Statusabfrage) und beim Kauf
+  - name: Betriebsdaten-Baustein von Google in der Abrechnungsbibliothek
+    wofuer: >-
+      von Google mitgelieferter Bestandteil der Play-Abrechnung; sendet
+      Betriebsdaten an Google. Nicht von FehlerFuchs eingebaut und derzeit
+      nicht abschaltbar, ohne die Abrechnung anzufassen
+    wann: ohne Zutun, sobald die Abrechnung angesprochen wird
   - name: Kontakt-Weiterleitung auf dem FehlerFuchs-Lizenzserver (EU, IONOS)
     wofuer: nimmt das Feedback entgegen und leitet es per E-Mail weiter
     wann: nur beim aktiven Absenden des Formulars

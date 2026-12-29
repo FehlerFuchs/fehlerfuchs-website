@@ -1,8 +1,8 @@
 slug: checkin-vita
 name: CheckInVita
-stand: "2026-12-26"
+stand: "2026-12-29"
 geprueft_von: 23_CheckInVita
-fassung: "Ausgeliefert: Android 1.1.1 (versionCode 10) bei Google Play seit 23.12.2026, 13:06. Vorher 1.1.0 (versionCode 7) seit 23.11.2026, 04:31 (erste öffentliche Fassung 1.0.0 seit 11.10.2026, 05:22). Der Text unten gilt ab Version 1.1.0; 1.1.1 ändert daran nichts (keine neue Berechtigung, keine neue Verbindung; das neue „Auf dem Gerät speichern“ der Sicherung legt die Datei an einem vom Nutzer gewählten Speicherort ab). Windows wird nicht ausgeliefert."
+fassung: "Ausgeliefert: Android 1.1.2 (versionCode 12) bei Google Play seit 29.12.2026, 02:45. Vorher 1.1.1 (versionCode 10) seit 23.12.2026, 13:06 (erste öffentliche Fassung 1.0.0 seit 11.10.2026, 05:22). Der Text unten gilt ab Version 1.1.0; 1.1.1 und 1.1.2 ändern daran nichts (keine neue Berechtigung, keine neue Verbindung; „Auf dem Gerät speichern“, seit 1.1.1 für die Sicherung und seit 1.1.2 auch für CSV und Excel, legt die Datei an einem vom Nutzer gewählten Speicherort ab). Windows wird nicht ausgeliefert."
 
 # Ohne aktives Zutun des Nutzers verlässt kein Datum das Gerät.
 # Das Support-Formular sendet auf Wunsch an license.fehlerfuchs.eu; deshalb false
