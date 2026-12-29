@@ -316,8 +316,10 @@ faq:
   - question: Wo liegen unsere Daten?
     answer: >-
       Ausschließlich lokal auf dem Gerät – keine Cloud, kein Konto, kein Tracking durch FehlerFuchs.
-      Nach außen gehen nur die Lizenzprüfung (Lizenzschlüssel und eine anonyme Geräte-Kennung) und
-      ein Update-Hinweis. Anders als die Consumer-App enthält Enterprise keinen In-App-Kauf und damit
+      Von selbst sendet die App nur die Lizenzprüfung (Lizenzschlüssel, eine zufällige Geräte-Kennung und
+      bei der Anmeldung des Geräts die Angabe „Android“) und bei Direkt-Installation die Abfrage nach einer
+      neueren Fassung. Alles andere geht nur hinaus, wenn Sie es auslösen, zum Beispiel eine E-Mail mit dem
+      PDF oder das Support-Formular. Anders als die Consumer-App enthält Enterprise keinen In-App-Kauf und damit
       auch keine Abrechnungs-Telemetrie.
   - question: Wie funktioniert die Lizenzierung für mehrere Mitarbeitende?
     answer: >-
