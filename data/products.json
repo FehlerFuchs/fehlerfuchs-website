@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-29T09:25:18+01:00",
+  "generiert": "2026-12-30T18:55:38+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "produkte": [
     {
@@ -4123,7 +4123,7 @@
       "name": "PDFuchs Reader",
       "fullName": "FehlerFuchs PDFuchs Reader",
       "seoTitel": "PDFuchs Reader – PDF-Reader für Android ohne Werbung",
-      "seoBeschreibung": "Kostenloser, werbefreier PDF- & E-Book-Reader für Android: PDF und EPUB lesen, Lesezeichen, Volltextsuche, teilen, drucken – ohne Konto, alles auf dem Gerät.",
+      "seoBeschreibung": "Kostenloser, werbefreier PDF- & E-Book-Reader für Android: PDF und EPUB lesen, Lesezeichen, Volltextsuche, teilen, drucken – ohne Konto, arbeitet lokal.",
       "tags": [
         "PDF-Reader",
         "E-Book-Reader",
@@ -4136,7 +4136,7 @@
       ],
       "kind": "produkt",
       "tagline": "Der kostenlose, werbefreie PDF- & E-Book-Reader für Android – PDFs und EPUBs lesen, mit Lesezeichen, Suche, Seitenbearbeitung und Mini-Editor.",
-      "description": "PDF- und E-Book-Reader für Android, der ohne Konto und ohne Werbung auskommt: PDFs lesen, durchsuchen, teilen, drucken, Seiten bearbeiten und mit dem Mini-Editor Anmerkungen setzen – und EPUB-E-Books mit anpassbarem Textfluss, Schriftgröße, Lesethema und Lesezeichen. Alles passiert lokal auf dem Gerät. Der mobile Zwilling der PDFuchs-Familie. Unter Windows gibt es kein eigenes Reader-Programm: PDFuchs öffnet PDFs direkt in der Leseansicht.",
+      "description": "PDF- und E-Book-Reader für Android, der ohne Konto und ohne Werbung auskommt: PDFs lesen, durchsuchen, teilen, drucken, Seiten bearbeiten und mit dem Mini-Editor Anmerkungen setzen – und EPUB-E-Books mit anpassbarem Textfluss, Schriftgröße, Lesethema und Lesezeichen. Die App arbeitet lokal und lädt deine Dokumente nicht von sich aus hoch. Der mobile Zwilling der PDFuchs-Familie. Unter Windows gibt es kein eigenes Reader-Programm: PDFuchs öffnet PDFs direkt in der Leseansicht.",
       "audience": [
         "privat",
         "selbststaendige",
@@ -4309,7 +4309,7 @@
               "values": {
                 "standard": "ja"
               },
-              "note": "Verlustfrei; die Ausgangsdatei wird nie überschrieben."
+              "note": "Verlustfrei, in einem Ordner deiner Wahl. Eine vorhandene Datei wird nur ersetzt, wenn du sie beim Speichern selbst auswählst."
             }
           ]
         },
@@ -4323,7 +4323,7 @@
               }
             },
             {
-              "name": "Handbuch in der App erklärt alle Funktionen",
+              "name": "Handbuch in der App erklärt alle Funktionen, auf Deutsch und Englisch",
               "values": {
                 "standard": "ja"
               }

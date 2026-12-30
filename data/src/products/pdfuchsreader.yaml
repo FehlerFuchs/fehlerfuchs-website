@@ -3,14 +3,15 @@ name: PDFuchs Reader
 fullName: FehlerFuchs PDFuchs Reader
 # SEO (2026-08-09)
 seoTitel: "PDFuchs Reader – PDF-Reader für Android ohne Werbung"
-seoBeschreibung: "Kostenloser, werbefreier PDF- & E-Book-Reader für Android: PDF und EPUB lesen, Lesezeichen, Volltextsuche, teilen, drucken – ohne Konto, alles auf dem Gerät."
+seoBeschreibung: "Kostenloser, werbefreier PDF- & E-Book-Reader für Android: PDF und EPUB lesen, Lesezeichen, Volltextsuche, teilen, drucken – ohne Konto, arbeitet lokal."
 tags: ["PDF-Reader", "E-Book-Reader", "EPUB", "PDF-Viewer", "Android", "werbefrei", "kostenlos", "ohne Konto"]
 kind: produkt
 tagline: Der kostenlose, werbefreie PDF- & E-Book-Reader für Android – PDFs und EPUBs lesen, mit Lesezeichen, Suche, Seitenbearbeitung und Mini-Editor.
 description: >-
   PDF- und E-Book-Reader für Android, der ohne Konto und ohne Werbung auskommt: PDFs lesen,
   durchsuchen, teilen, drucken, Seiten bearbeiten und mit dem Mini-Editor Anmerkungen setzen – und EPUB-E-Books mit anpassbarem
-  Textfluss, Schriftgröße, Lesethema und Lesezeichen. Alles passiert lokal auf dem Gerät.
+  Textfluss, Schriftgröße, Lesethema und Lesezeichen. Die App arbeitet lokal und lädt deine Dokumente nicht von sich
+  aus hoch.
   Der mobile Zwilling der PDFuchs-Familie. Unter Windows gibt es kein eigenes Reader-Programm:
   PDFuchs öffnet PDFs direkt in der Leseansicht.
 audience: [privat, selbststaendige, unternehmen]
@@ -99,13 +100,13 @@ features:
         note: Die Unterschrift wird gezeichnet.
       - name: Als Kopie speichern – das Original bleibt unverändert
         values: { standard: ja }
-        note: Verlustfrei; die Ausgangsdatei wird nie überschrieben.
+        note: Verlustfrei, in einem Ordner deiner Wahl. Eine vorhandene Datei wird nur ersetzt, wenn du sie beim Speichern selbst auswählst.
 
   - group: Sprache und Hilfe
     items:
       - name: Die App gibt es auch auf Englisch
         values: { standard: ja }
-      - name: Handbuch in der App erklärt alle Funktionen
+      - name: Handbuch in der App erklärt alle Funktionen, auf Deutsch und Englisch
         values: { standard: ja }
 
   - group: Bewusst nicht dabei
