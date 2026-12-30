@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-30T18:55:38+01:00",
+  "generiert": "2026-12-30T18:58:28+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "produkte": [
     {
@@ -4486,7 +4486,7 @@
       "name": "SnapFuchs",
       "fullName": "FehlerFuchs SnapFuchs",
       "seoTitel": "SnapFuchs – Dokumentenscanner-App ohne Cloud fürs Handy",
-      "seoBeschreibung": "Dokumente scannen, per OCR erkennen und als PDF ablegen – alles auf dem Gerät, ohne Cloud. Die datenschutzfreundliche CamScanner-Alternative für Android.",
+      "seoBeschreibung": "Dokumente scannen, per OCR erkennen und als PDF ablegen – alles auf dem Gerät, ohne Cloud. Die datenschutzfreundliche Scanner-App für Android.",
       "tags": [
         "Dokumentenscanner",
         "OCR",
