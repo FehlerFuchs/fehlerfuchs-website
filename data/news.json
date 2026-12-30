@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-30T20:28:46+01:00",
+  "generiert": "2026-12-30T20:53:20+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
     {
@@ -765,7 +765,7 @@
       "produkt": "orgafuchs",
       "datum": "2026-09-27",
       "titel": "OrgaFuchs 1.9.4: Widgets mit Tagesansicht",
-      "text": "OrgaFuchs 1.9.4 ist für Android im Play Store da. Die Widgets für Monat und Woche zeigen wieder alle Einträge; im Widget lässt sich blättern und zwischen Tag, Woche und Monat umschalten. Neu ist eine Tagesansicht im Widget: Dienste, Termine und Notizen als Liste mit Uhrzeit und wem es gehört. Der Sync verbindet sich nach längeren Ausfällen von selbst wieder, und entfernte Geräte erfahren es klar und verbinden sich ohne Datenverlust neu.",
+      "text": "OrgaFuchs 1.9.4 ist für Android im Play Store da. Die Widgets für Monat und Woche zeigen wieder alle Einträge; im Widget lässt sich blättern und zwischen Tag, Woche und Monat umschalten. Neu ist eine Tagesansicht im Widget: Dienste, Termine und Notizen als Liste mit Uhrzeit und der Angabe, wem sie gehören. Der Sync verbindet sich nach längeren Ausfällen von selbst wieder, und entfernte Geräte erfahren es klar und verbinden sich ohne Datenverlust neu.",
       "datumQuelle": "eigene Angabe",
       "wege": {
         "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.orgafuchs"

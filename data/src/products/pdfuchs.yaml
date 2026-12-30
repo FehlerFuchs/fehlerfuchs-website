@@ -83,7 +83,7 @@ releases:
       - Nach Updates suchen funktioniert jetzt auch auf frisch eingerichteten Windows-Rechnern, auf denen bisher „Keine Verbindung“ erschien.
       - Anmerkungen verschieben: Beim Verschieben zeigt PDFuchs die Anmerkung nicht mehr doppelt an, und die Kommentarliste lädt nach „Speichern unter“ schneller.
       - Kommentare speichern: Wer sehr schnell nach dem Öffnen speicherte, konnte in der gespeicherten Datei schon vorhandene Kommentare verlieren. PDFuchs wartet jetzt, bis alle gelesen sind. Das Original war nie betroffen.
-      - Formulare bleiben ausfüllbar: Nach „Seiten entfernen“, „Teilen“, „Sortieren“, „Zuschneiden“ und weiteren Seitenwerkzeugen waren Formularfelder in der neuen Datei zwar zu sehen, aber nicht mehr ausfüllbar. Jetzt bleiben sie erhalten, ebenso Lesezeichen und angehängte Dateien.
+      - Formulare bleiben ausfüllbar: Nach „Seiten entfernen“, „Teilen“, „Sortieren“, „Zuschneiden“ und weiteren Seitenwerkzeugen waren Formularfelder in der neuen Datei zwar zu sehen, aber nicht mehr ausfüllbar. Jetzt bleiben sie erhalten, ebenso Lesezeichen und, außer beim Teilen, angehängte Dateien.
       - Teilen ohne Anhänge: Angehängte Dateien kommen beim Teilen und beim Export einzelner Seiten nicht mehr mit. So gibst du mit einem Blatt nicht unbemerkt alles andere weiter. Die Meldung sagt es dir.
       - Zusammenführen: Die Anhänge aller Dateien bleiben erhalten. Gleichnamige Formularfelder aus verschiedenen Dateien ändern sich beim Ausfüllen nicht mehr gegenseitig; das zweite heißt dann zum Beispiel „Name_2“.
       - Formular erstellen behält vorhandene Felder und gedrehte Seiten.

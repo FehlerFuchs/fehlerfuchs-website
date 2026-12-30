@@ -914,7 +914,7 @@ meldungen:
       OrgaFuchs 1.9.4 ist für Android im Play Store da. Die Widgets für Monat und Woche
       zeigen wieder alle Einträge; im Widget lässt sich blättern und zwischen Tag, Woche und
       Monat umschalten. Neu ist eine Tagesansicht im Widget: Dienste, Termine und Notizen als
-      Liste mit Uhrzeit und wem es gehört. Der Sync verbindet sich nach längeren Ausfällen von
+      Liste mit Uhrzeit und der Angabe, wem sie gehören. Der Sync verbindet sich nach längeren Ausfällen von
       selbst wieder, und entfernte Geräte erfahren es klar und verbinden sich ohne Datenverlust
       neu.
 
