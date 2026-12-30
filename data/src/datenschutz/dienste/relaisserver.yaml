@@ -1,6 +1,6 @@
 slug: relaisserver
 name: FehlerFuchs Relaisserver (Dienst – Relais und Push)
-stand: "2026-12-10"
+stand: "2026-12-30"
 geprueft_von: Relaisserver
 fassung: "Stand 23.10.2026 – relay-orgafuchs-ofsp1, relay-fcm 0.4, ntfy v2.28.0, relay-admin, relay-sicht-signer, Caddy 2. Das Rückfall-Relay relay-orgafuchs ist am 23.10.2026 abgebaut; relay-dateiwaechter (Relais der beendeten Anwendung DateiWächter) ist am 23.10.2026 stillgelegt (Container gestoppt, nicht gelöscht, nicht mehr über den Reverse-Proxy erreichbar)"
 
@@ -19,7 +19,7 @@ serverseitig:
   - was: FCM-Weck-Registry (pseudonym) – je registriertem Gerät eine Zeile
     wo: kleine SQLite-Datei im Volume des Sidecars relay-fcm auf dem eigenen Server bei IONOS, Rechenzentrum Deutschland (Berlin; laut IONOS-Angaben bei der Einrichtung am 13.07.2026); Felder – vom Client vergebene Gerätekennung, FCM-Gerätetoken (Google-Zustelladresse), Prüfwert (SHA-256) der zufällig erzeugten Kennung des Familienplans (kein Kennwort; aus dem Prüfwert lässt sich die Kennung nicht zurückrechnen), Plattform, actorKey (nur Selbst-Ausschluss), Zeitstempel der letzten Anmeldung. Keine Namen, keine Konten, keine Anmeldung mit Identität
     beleg: 05_Server/apps/relay-fcm/app.py (Tabelle tokens; Zeilen 17 und 100-114 Löschung nach 90 Tagen ohne Erneuerung, einmal täglich)
-  - was: Push-Meldungen auf zwei pseudonymen Themen je Gruppe (Themenname aus einem Hash des Gruppen-Tokens) – Änderungsmeldung (sinngemäß „es gibt Änderungen“, keine Nutzdaten) und Präsenzmeldung (Geräte-ID, Rolle in der Gruppe, Zeitstempel)
+  - was: Push-Meldungen auf zwei pseudonymen Themen je Gruppe (Themenname aus einem Hash des Gruppen-Tokens) – Änderungsmeldung (sinngemäß „es gibt Änderungen“, keine Nutzdaten) und den vom Nutzer vergebenen Gerätenamen und eine je Gruppe verschiedene Absenderkennung; bis einschließlich OrgaFuchs 1.15.5 zusätzlich den Haushaltsnamen, die Geräte-ID und eine Präsenzmeldung (Geräte-ID, Gerätename, Zeitpunkt)
     wo: Zwischenspeicher des Push-Dienstes, höchstens 12 Stunden
     beleg: 05_Server/compose/docker-compose.yml (NTFY_CACHE_DURATION=12h, NTFY_CACHE_FILE); 32_OrgaFuchs/05_App/orgafuchs/lib/services/push_ntfy.dart (themaFuer, praesenzMelden)
   - was: Zugriffsprotokolle des Reverse-Proxy (Client-IP, Zeitpunkt, User-Agent, aufgerufener Pfad ohne Query-Parameter – der Teil ab dem Fragezeichen wird vor dem Schreiben entfernt)
