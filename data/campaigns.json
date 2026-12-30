@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-27T20:54:45+01:00",
+  "generiert": "2026-12-30T20:58:32+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "aktionen": [
     {
@@ -33,7 +33,7 @@
         "titel": "Geschenkt – 50 Codes für MobileReport Pro",
         "text": "Zum Start einer kleinen Aktion verschenke ich 50 Codes für MobileReport Pro. Eine Frage beantworten, Alias und E-Mail angeben, Code bekommen – mehr ist es nicht. Wer einlöst, behält Pro dauerhaft: kein Abo, keine Folgekosten. Solange der Vorrat reicht."
       },
-      "danach": "Alle Codes sind verteilt – danke fürs Mitmachen. Wer einen bekommen hat, behält Pro dauerhaft. MobileReport gibt es weiterhin kostenlos im Play Store; Pro ist dort ein einmaliger Kauf, kein Abo.",
+      "danach": "Die Aktion ist beendet – danke fürs Mitmachen. Wer seinen Code eingelöst hat, behält Pro dauerhaft. MobileReport gibt es weiterhin kostenlos im Play Store; Pro ist dort ein einmaliger Kauf, kein Abo.",
       "knopftext": "Zur MobileReport Promo",
       "vorfrage": "Bevor du darfst, ein winziger Test:",
       "loesungshinweis": "Die Lösung steht auf der Startseite.",
