@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-30T17:20:17+01:00",
+  "generiert": "2026-12-30T20:28:46+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
     {
@@ -174,7 +174,7 @@
       "produkt": "appinsight",
       "datum": "2026-12-17",
       "titel": "AppInsight 1.0.4: besser lesbar, auch bei großer Schrift",
-      "text": "AppInsight 1.0.4 ist im Play Store. Die Ampelfarben sind im dunklen Design gut lesbar und im hellen Design kontrastreicher. Bei großer Schrift bleiben Bewertungsring, Ampel-Zählung und App-Liste vollständig lesbar, und TalkBack liest den Schalter für System-Apps und die App-Angaben vollständig vor. Neue Berechtigungen braucht AppInsight dafür nicht.",
+      "text": "AppInsight 1.0.4 ist im Play Store. Die Ampelfarben sind im dunklen Design gut lesbar und im hellen Design kontrastreicher. Bei großer Schrift bleiben Bewertungsring, Ampel-Zählung und App-Liste vollständig lesbar. Der Schalter für System-Apps und die App-Angaben sind für Bildschirmleser beschriftet. Neue Berechtigungen braucht AppInsight dafür nicht.",
       "datumQuelle": "eigene Angabe",
       "wege": {
         "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.appinsight"
