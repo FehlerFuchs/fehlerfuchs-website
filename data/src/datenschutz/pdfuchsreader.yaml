@@ -7,14 +7,15 @@ geprueft_von: >-
   Unter Windows gibt es seit 20.10.2026 kein eigenes Reader-Programm mehr, die
   Nutzungsbedingungen nennen nur Android. Der Steckbrief beschreibt jetzt allein
   die Android-App.
-# 30.12.2026: Ergänzt für 1.4.4 (Text [FF_26-1], eingetragen von [FF_00]). Vorfassung in
-# pdfuchsreader.yaml.vor-Aenderung_2026-12-30. Grundlage: Master mit
+# 30.12.2026: Ergänzt für 1.4.4 (Text [FF_26-1], eingetragen von [FF_00]). Vorfassungen in
+# pdfuchsreader.yaml.vor-Aenderung_2026-12-30 und _2026-12-30b. Grundlage: Master mit
 # SHA-256 548969c0…c78f. Drei Stellen neu, jede mit „ab Version 1.4.4“: Eintrag in
 # auf_dem_geraet, Eintrag in uebertragungen, Satz in loeschung. Inhalt: die zwei
 # Sätze, die Matthias am 30.12.2026, 14:28:38 freigegeben hat (LogBuch #16715).
 # Satz zum Ersetzen einer vorhandenen Datei: Matthias 30.12.2026, LogBuch #16731.
 # Drei Aussagen zur Google-Sicherung (uebertragungen, loeschung, besonderheiten):
-# Matthias 30.12.2026, LogBuch #16735.
+# Matthias 30.12.2026, LogBuch #16735. Sätze zum Speichern in einen Ordner in der
+# Fassung vom 30.12.2026, LogBuch #16753 (ersetzt den Wortlaut aus #16715, #16731).
 # Alles darüber hinaus steht nur in pdfuchsreader_1.4.4_Vorschlag_Begleitblatt.md.
 # 27.12.2026: Lesethema im E-Book ergänzt, gespeichert ab 1.4.3 (Matthias im
 # Klick-Dialog, FREIGABE [FF_00], LogBuch #16174). Vorfassung in
@@ -72,7 +73,8 @@ auf_dem_geraet:
       Mal eine weitere Datei anzulegen.
     beleg: 05_App/pdfuchsreader_mobile/lib/features/editor/seiten_editor_screen.dart; lib/features/editor/seiten_zusammenstellen.dart; lib/core/anmerkungen/arbeitskopie.dart; lib/core/anmerkungen/pdf_anmerkungen.dart
   - was: >-
-      Ab Version 1.4.4: Kopien, die der Nutzer mit „In Ordner speichern“ ablegt
+      Ab Version 1.4.4: Kopien, die der Nutzer in einem selbst gewählten Ordner
+      speichert
     wo: >-
       In dem Ordner, den der Nutzer auswählt. Diese Kopien bleiben auch nach dem
       Deinstallieren erhalten.
@@ -150,9 +152,9 @@ uebertragungen:
     freiwillig: true
     beleg: 05_App/pdfuchsreader_mobile/lib/features/viewer/viewer_screen.dart (Zeile 173, 186)
   - wohin: Ab Version 1.4.4 – Anbieter des Cloud-Dienstes, dessen Ordner der Nutzer auswählt
-    was: Die Kopie, die der Nutzer mit „In Ordner speichern“ ablegt
+    was: Die Kopie, die der Nutzer in diesem Ordner speichert
     wann: >-
-      Nur wenn der Nutzer bei „In Ordner speichern“ den Ordner eines
+      Nur wenn der Nutzer beim Speichern den Ordner eines
       Cloud-Dienstes wählt. Dann überträgt dessen App die Datei an den Anbieter.
     freiwillig: true
     beleg: 05_App/pdfuchsreader_mobile/lib/core/speichern/in_ordner_speichern.dart; android/app/src/main/kotlin/eu/fehlerfuchs/pdfuchsreader/MainActivity.kt (waehleOrdner, schreibeNach)
@@ -191,8 +193,8 @@ loeschung: >-
   Nutzer in einen eigenen Ordner gespeichert hat, bleiben auch nach dem
   Deinstallieren erhalten. Die eigenen Dokumente des Nutzers bleiben
   unangetastet – Originale werden nie überschrieben. Ab Version 1.4.4: Eine
-  vorhandene Datei wird nur ersetzt, wenn der Nutzer sie bei „In Ordner
-  speichern“ selbst auswählt. Eine Google-Sicherung aus Version 1.4.3 oder älter
+  vorhandene Datei wird nur ersetzt, wenn der Nutzer sie beim
+  Speichern selbst auswählt. Eine Google-Sicherung aus Version 1.4.3 oder älter
   verwaltet der Nutzer in seinem Google-Konto.
 
 besonderheiten: >-
