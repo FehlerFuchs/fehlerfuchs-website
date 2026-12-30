@@ -1,8 +1,20 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-29T09:23:32+01:00",
+  "generiert": "2026-12-30T17:20:17+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
+    {
+      "id": "pdfuchsreader-1-4-4",
+      "typ": "update",
+      "produkt": "pdfuchsreader",
+      "datum": "2026-12-30",
+      "titel": "PDFuchs Reader 1.4.4: Bearbeitete PDFs im Ordner deiner Wahl speichern",
+      "text": "PDFuchs Reader 1.4.4 ist im Play Store. Bearbeitete PDFs legst du jetzt in einem Ordner deiner Wahl ab, und die Kopien bleiben in „Zuletzt geöffnet“. Auf dem Tablet haben E-Books angenehm kurze Zeilen. Handbuch und Rechtstexte gibt es jetzt auch auf Englisch. Behoben: Nach der Suche und beim Wechsel der Blätterart bleibt die Ansicht, wie sie war.",
+      "datumQuelle": "eigene Angabe",
+      "wege": {
+        "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.pdfuchsreader"
+      }
+    },
     {
       "id": "checkin-vita-1-1-2",
       "typ": "update",

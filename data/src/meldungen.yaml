@@ -29,6 +29,20 @@
 
 meldungen:
 
+  # PDFuchs Reader 1.4.4 (versionCode 17). Play-Store-App: kein Release im Modell. Live seit 30.12.2026 16:53 (Console), P5-Meldung
+  # [FF_13] 17:15 (#16767); Store-Seite von [FF_10] am 30.12.2026 17:16 gelesen (1.4.4). Text aus „Was ist neu“ im Store (freigegeben
+  # #16719), für Besucher geschrieben, nichts erfunden (P8). KEINE Buildnummer. Parameter Nr. 14; live nur mit Klick Matthias (Nr. 15).
+  - id: pdfuchsreader-1-4-4
+    typ: update
+    produkt: pdfuchsreader
+    datum: "2026-12-30"
+    titel: "PDFuchs Reader 1.4.4: Bearbeitete PDFs im Ordner deiner Wahl speichern"
+    text: >-
+      PDFuchs Reader 1.4.4 ist im Play Store. Bearbeitete PDFs legst du jetzt in einem Ordner deiner Wahl ab, und die
+      Kopien bleiben in „Zuletzt geöffnet“. Auf dem Tablet haben E-Books angenehm kurze Zeilen. Handbuch und Rechtstexte
+      gibt es jetzt auch auf Englisch. Behoben: Nach der Suche und beim Wechsel der Blätterart bleibt die Ansicht, wie sie
+      war.
+
   # CheckInVita 1.1.2 (versionCode 12). Play-Store-App: kein Release im Modell. Live seit 29.12.2026 02:45 (Console), P5-Meldung
   # [FF_13] 05:45 (#16380). Text aus „Was ist neu“ im Store, nichts erfunden (P8). KEINE Buildnummer. Baufreigabe [FF_00] #16392;
   # live nur mit Klick Matthias (Parameter Nr. 15), dabei zeigt [FF_10] den vollständigen Wortlaut.
