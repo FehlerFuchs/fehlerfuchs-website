@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-15T10:52:57+01:00",
+  "generiert": "2026-12-30T09:38:27+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "dienste": [
     {
@@ -63,13 +63,13 @@
       "uebermittelt": [
         "eine pseudonyme Themenkennung der Gruppe (ein Hashwert, nicht der Gruppenname)",
         "der Hinweis „es gibt Änderungen“ – ohne Inhalt",
-        "eine Präsenzmeldung – Gerätekennung, Rolle in der Gruppe, Zeitpunkt"
+        "der vom Nutzer vergebene Gerätename und eine je Gruppe verschiedene Absenderkennung; bis einschließlich OrgaFuchs 1.15.5 zusätzlich der Haushaltsname, die Geräte-ID und eine Präsenzmeldung (Geräte-ID, Gerätename, Zeitpunkt)"
       ],
       "aufbewahrung": "Hinweise und Präsenzmeldungen liegen höchstens 12 Stunden im Zwischenspeicher und verfallen dann.",
       "produkte": [
         "orgafuchs"
       ],
-      "hinweis": "Zum zuverlässigen Wecken der App aus dem Ruhezustand kommt auf Android zusätzlich ein inhaltsloser Weck-Push über Google Firebase (siehe Eintrag „Weck-Push“). Wer Benachrichtigungen ausgeschaltet lässt, spricht beides nicht an."
+      "hinweis": "Zum zuverlässigen Wecken der App aus dem Ruhezustand kommt auf Android zusätzlich ein inhaltsloser Weck-Push über Google Firebase (siehe Eintrag „Weck-Push“). Wer Benachrichtigungen ausgeschaltet lässt, spricht beides nicht an. Ausnahme bis einschließlich OrgaFuchs 1.15.5: Ist ein ntfy-Server eingetragen, geht der Hinweis auf eine Familiennachricht auch bei ausgeschalteten Benachrichtigungen hinaus."
     },
     {
       "id": "fcm",

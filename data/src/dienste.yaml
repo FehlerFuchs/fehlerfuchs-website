@@ -153,7 +153,7 @@ dienste:
     uebermittelt:
       - eine pseudonyme Themenkennung der Gruppe (ein Hashwert, nicht der Gruppenname)
       - der Hinweis „es gibt Änderungen“ – ohne Inhalt
-      - eine Präsenzmeldung – Gerätekennung, Rolle in der Gruppe, Zeitpunkt
+      - der vom Nutzer vergebene Gerätename und eine je Gruppe verschiedene Absenderkennung; bis einschließlich OrgaFuchs 1.15.5 zusätzlich der Haushaltsname, die Geräte-ID und eine Präsenzmeldung (Geräte-ID, Gerätename, Zeitpunkt)
     aufbewahrung: >-
       Hinweise und Präsenzmeldungen liegen höchstens 12 Stunden im Zwischenspeicher und
       verfallen dann.
@@ -165,6 +165,8 @@ dienste:
       Zum zuverlässigen Wecken der App aus dem Ruhezustand kommt auf Android
       zusätzlich ein inhaltsloser Weck-Push über Google Firebase (siehe Eintrag
       „Weck-Push“). Wer Benachrichtigungen ausgeschaltet lässt, spricht beides nicht an.
+      Ausnahme bis einschließlich OrgaFuchs 1.15.5: Ist ein ntfy-Server eingetragen, geht der
+      Hinweis auf eine Familiennachricht auch bei ausgeschalteten Benachrichtigungen hinaus.
 
   # Seit dem FCM-Livegang 13.08.2026 (Android). Bewusst als eigener Eintrag neben
   # 'push'/'relaisserver' (Entscheidung Matze 17.08.2026, E1): Betreiber der Registry
