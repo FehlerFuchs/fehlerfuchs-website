@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-30T18:58:28+01:00",
+  "generiert": "2026-12-30T19:13:13+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "produkte": [
     {
@@ -1867,7 +1867,7 @@
           },
           {
             "src": "/img/screenshots/gewerbepro-companion/handy-08-abgleich.png",
-            "alt": "Werbebild „Abgleich per USB“: Abgleich-Seite der Companion-App mit dem Hinweis, das Handy per USB-Kabel an den PC anzuschließen",
+            "alt": "Werbebild „Abgleich per USB“: Abgleich-Seite der Companion-App: GewerbePro meldet sich, das Handy ist mit dem PC gekoppelt, alles ist übertragen",
             "width": 620,
             "height": 1242,
             "geraet": "handy",
@@ -3107,7 +3107,7 @@
           },
           {
             "src": "/img/screenshots/mobilereport-enterprise/handy-03-pdf-vorschau.png",
-            "alt": "Werbebild „PDF entsteht auf dem Gerät“: PDF-Vorschau eines Meldungsberichts in MobileReport Enterprise mit den Knöpfen Drucken und Teilen",
+            "alt": "Werbebild „PDF entsteht auf dem Gerät“: PDF-Vorschau eines Meldungsberichts in MobileReport Enterprise mit den Knöpfen Drucken, Teilen und E-Mail vorbereiten",
             "width": 620,
             "height": 1242,
             "geraet": "handy",
@@ -3115,7 +3115,7 @@
           },
           {
             "src": "/img/screenshots/mobilereport-enterprise/handy-04-logbuch.png",
-            "alt": "Werbebild „Logbuch dieses Geräts“: Logbuch in MobileReport Enterprise mit drei Meldungen, eine davon als versendet markiert",
+            "alt": "Werbebild „Logbuch dieses Geräts“: Logbuch in MobileReport Enterprise mit fünf Meldungen, zwei davon als versendet markiert",
             "width": 620,
             "height": 1242,
             "geraet": "handy",
@@ -3139,7 +3139,7 @@
           },
           {
             "src": "/img/screenshots/mobilereport-enterprise/handy-07-einstellungen.png",
-            "alt": "Werbebild „Einstellungen nach Bedarf“: Einstellungen in MobileReport Enterprise mit Absender, Darstellung, Orte, Kategorien, Empfänger, Lizenz und Admin-Einstellungen",
+            "alt": "Werbebild „Einstellungen nach Bedarf“: Einstellungen in MobileReport Enterprise mit Absender, Darstellung, Bilder-Ablage, Orte und Bereiche, Meldekategorien, Empfänger, Lizenz und Admin-Einstellungen",
             "width": 620,
             "height": 1242,
             "geraet": "handy",

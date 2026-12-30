@@ -396,13 +396,13 @@ media:
       geraet: handy
       titel: "Defekt erfassen, Foto dazu"
     - src: /img/screenshots/mobilereport-enterprise/handy-03-pdf-vorschau.png
-      alt: "Werbebild „PDF entsteht auf dem Gerät“: PDF-Vorschau eines Meldungsberichts in MobileReport Enterprise mit den Knöpfen Drucken und Teilen"
+      alt: "Werbebild „PDF entsteht auf dem Gerät“: PDF-Vorschau eines Meldungsberichts in MobileReport Enterprise mit den Knöpfen Drucken, Teilen und E-Mail vorbereiten"
       width: 620
       height: 1242
       geraet: handy
       titel: "PDF entsteht auf dem Gerät"
     - src: /img/screenshots/mobilereport-enterprise/handy-04-logbuch.png
-      alt: "Werbebild „Logbuch dieses Geräts“: Logbuch in MobileReport Enterprise mit drei Meldungen, eine davon als versendet markiert"
+      alt: "Werbebild „Logbuch dieses Geräts“: Logbuch in MobileReport Enterprise mit fünf Meldungen, zwei davon als versendet markiert"
       width: 620
       height: 1242
       geraet: handy
@@ -420,7 +420,7 @@ media:
       geraet: handy
       titel: "Orte und Bereiche"
     - src: /img/screenshots/mobilereport-enterprise/handy-07-einstellungen.png
-      alt: "Werbebild „Einstellungen nach Bedarf“: Einstellungen in MobileReport Enterprise mit Absender, Darstellung, Orte, Kategorien, Empfänger, Lizenz und Admin-Einstellungen"
+      alt: "Werbebild „Einstellungen nach Bedarf“: Einstellungen in MobileReport Enterprise mit Absender, Darstellung, Bilder-Ablage, Orte und Bereiche, Meldekategorien, Empfänger, Lizenz und Admin-Einstellungen"
       width: 620
       height: 1242
       geraet: handy
