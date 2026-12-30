@@ -1,12 +1,21 @@
 slug: pdfuchsreader
 name: PDFuchs Reader
-stand: "2026-12-27"
+stand: "2026-12-30"
 geprueft_von: >-
   26_PDFuchs (Slug-Eigentümer seit 18.08.2026). Windows-Teil am 06.11.2026
   entfernt (Auftrag [FF_00], Befund 2 der Webseiten-Sichtung, LogBuch #9228):
   Unter Windows gibt es seit 20.10.2026 kein eigenes Reader-Programm mehr, die
   Nutzungsbedingungen nennen nur Android. Der Steckbrief beschreibt jetzt allein
   die Android-App.
+# 30.12.2026: Ergänzt für 1.4.4 (Text [FF_26-1], eingetragen von [FF_00]). Vorfassung in
+# pdfuchsreader.yaml.vor-Aenderung_2026-12-30. Grundlage: Master mit
+# SHA-256 548969c0…c78f. Drei Stellen neu, jede mit „ab Version 1.4.4“: Eintrag in
+# auf_dem_geraet, Eintrag in uebertragungen, Satz in loeschung. Inhalt: die zwei
+# Sätze, die Matthias am 30.12.2026, 14:28:38 freigegeben hat (LogBuch #16715).
+# Satz zum Ersetzen einer vorhandenen Datei: Matthias 30.12.2026, LogBuch #16731.
+# Drei Aussagen zur Google-Sicherung (uebertragungen, loeschung, besonderheiten):
+# Matthias 30.12.2026, LogBuch #16735.
+# Alles darüber hinaus steht nur in pdfuchsreader_1.4.4_Vorschlag_Begleitblatt.md.
 # 27.12.2026: Lesethema im E-Book ergänzt, gespeichert ab 1.4.3 (Matthias im
 # Klick-Dialog, FREIGABE [FF_00], LogBuch #16174). Vorfassung in
 # pdfuchsreader.yaml.vor-Aenderung_2026-12-27. Der Block „fassung“ bleibt auf
@@ -62,6 +71,12 @@ auf_dem_geraet:
       vom Reader selbst angelegten Arbeitskopie schreibt sie fort, statt jedes
       Mal eine weitere Datei anzulegen.
     beleg: 05_App/pdfuchsreader_mobile/lib/features/editor/seiten_editor_screen.dart; lib/features/editor/seiten_zusammenstellen.dart; lib/core/anmerkungen/arbeitskopie.dart; lib/core/anmerkungen/pdf_anmerkungen.dart
+  - was: >-
+      Ab Version 1.4.4: Kopien, die der Nutzer mit „In Ordner speichern“ ablegt
+    wo: >-
+      In dem Ordner, den der Nutzer auswählt. Diese Kopien bleiben auch nach dem
+      Deinstallieren erhalten.
+    beleg: 05_App/pdfuchsreader_mobile/lib/core/speichern/in_ordner_speichern.dart; android/app/src/main/kotlin/eu/fehlerfuchs/pdfuchsreader/MainActivity.kt (waehleOrdner, schreibeNach)
   - was: >-
       Verzeichnis der Arbeitskopien: Pfad, Dateigröße und Änderungszeit der
       Kopien, die der Reader selbst angelegt hat (damit nie ein Original als
@@ -134,6 +149,21 @@ uebertragungen:
     wann: Nur wenn der Nutzer „Teilen“ oder „Drucken“ auslöst; wohin sie geht, bestimmt der Nutzer
     freiwillig: true
     beleg: 05_App/pdfuchsreader_mobile/lib/features/viewer/viewer_screen.dart (Zeile 173, 186)
+  - wohin: Ab Version 1.4.4 – Anbieter des Cloud-Dienstes, dessen Ordner der Nutzer auswählt
+    was: Die Kopie, die der Nutzer mit „In Ordner speichern“ ablegt
+    wann: >-
+      Nur wenn der Nutzer bei „In Ordner speichern“ den Ordner eines
+      Cloud-Dienstes wählt. Dann überträgt dessen App die Datei an den Anbieter.
+    freiwillig: true
+    beleg: 05_App/pdfuchsreader_mobile/lib/core/speichern/in_ordner_speichern.dart; android/app/src/main/kotlin/eu/fehlerfuchs/pdfuchsreader/MainActivity.kt (waehleOrdner, schreibeNach)
+  - wohin: Google-Konto des Nutzers (Google-Sicherung von Android), nur bis Version 1.4.3
+    was: Die Daten der App samt bearbeiteten Kopien
+    wann: >-
+      Bis Version 1.4.3 kann Android diese Daten sichern, wenn der Nutzer die
+      Google-Sicherung eingeschaltet hat. Ab Version 1.4.4 ist die Sicherung für
+      diese App abgeschaltet.
+    freiwillig: true
+    beleg: 05_App/pdfuchsreader_mobile/android/app/src/main/AndroidManifest.xml (allowBackup, dataExtractionRules); android/app/src/main/res/xml/data_extraction_rules.xml; LogBuch #16721, #16733
 
 fremde_dienste:
   - name: PDFium (über die Bibliotheken pdfrx und pdfium_dart)
@@ -157,8 +187,13 @@ loeschung: >-
   fünf liegen im Zwischenspeicher, bei einer weiteren fällt die älteste weg. Beim
   Deinstallieren verschwinden App-Einstellungen, Zuletzt-Liste, Handbuch-Kopie,
   Lesezeichen, Wiederlesepositionen, im App-Ordner erzeugte bearbeitete Kopien
-  samt dem Verzeichnis der Arbeitskopien und der Zwischenspeicher. Die eigenen Dokumente des Nutzers bleiben
-  unangetastet – Originale werden nie überschrieben.
+  samt dem Verzeichnis der Arbeitskopien und der Zwischenspeicher. Ab Version 1.4.4: Kopien, die der
+  Nutzer in einen eigenen Ordner gespeichert hat, bleiben auch nach dem
+  Deinstallieren erhalten. Die eigenen Dokumente des Nutzers bleiben
+  unangetastet – Originale werden nie überschrieben. Ab Version 1.4.4: Eine
+  vorhandene Datei wird nur ersetzt, wenn der Nutzer sie bei „In Ordner
+  speichern“ selbst auswählt. Eine Google-Sicherung aus Version 1.4.3 oder älter
+  verwaltet der Nutzer in seinem Google-Konto.
 
 besonderheiten: >-
   Die App ist offline voll benutzbar; ohne Zutun des Nutzers entsteht
@@ -167,6 +202,9 @@ besonderheiten: >-
   In-App-Käufe. Eine Verbindung entsteht nur, wenn der
   Nutzer sie selbst auslöst – vor allem beim Absenden des
   Support-/Kontaktformulars (an license.fehlerfuchs.eu) sowie beim Öffnen externer Links.
+  Bis Version 1.4.3 ist davon die Google-Sicherung von Android ausgenommen, wenn
+  der Nutzer sie eingeschaltet hat. Ab Version 1.4.4 ist sie für diese App
+  abgeschaltet.
   Bearbeitete PDF-Dateien und Anmerkungen werden als Kopie gespeichert, die
   Ursprungsdatei bleibt unverändert; nur eine vom Reader selbst angelegte
   Arbeitskopie wird beim erneuten Speichern fortgeschrieben. Die App wird über Google Play

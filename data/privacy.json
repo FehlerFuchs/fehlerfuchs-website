@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-30T09:35:47+01:00",
+  "generiert": "2026-12-30T15:21:30+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "steckbriefe": [
     {
@@ -1715,7 +1715,7 @@
     {
       "slug": "pdfuchsreader",
       "name": "PDFuchs Reader",
-      "stand": "2026-12-27",
+      "stand": "2026-12-30",
       "geprueft_von": "26_PDFuchs (Slug-Eigentümer seit 18.08.2026). Windows-Teil am 06.11.2026 entfernt (Auftrag [FF_00], Befund 2 der Webseiten-Sichtung, LogBuch #9228): Unter Windows gibt es seit 20.10.2026 kein eigenes Reader-Programm mehr, die Nutzungsbedingungen nennen nur Android. Der Steckbrief beschreibt jetzt allein die Android-App.",
       "fassung": "Android-Fassung 1.4.2 (versionCode 15, Paket eu.fehlerfuchs.pdfuchsreader): seit 26.12.2026 in Google Play veröffentlicht, voller Rollout. Vorher auf einem Galaxy S8+ und einem Galaxy XCover 5 geprüft. Geprüft am Code und am Manifest der veröffentlichten Fassung. 1.4.2 ändert an den Berechtigungen, an den Übertragungen und an den Speicherorten nichts: Das Manifest im Release-APK 1.4.2 (15) unterscheidet sich von 1.4.1 (10) nur in der Versionsangabe, und die Rechtstexte in der App sind wortgleich. 1.4.2 behebt Fehler beim Bearbeiten von Seiten, bei Links und beim Blättern, meldet leere oder beschädigte Dateien verständlich (sie kommen nicht mehr in „Zuletzt geöffnet“) und bringt neuere Fassungen der Bibliotheken für PDF-Anzeige und Dateiauswahl.",
       "lokal_only": false,
@@ -1739,6 +1739,11 @@
           "was": "Vom Nutzer erzeugte bearbeitete PDF-Kopien (<name>_bearbeitet[_N].pdf): aus „Seiten bearbeiten“ sowie mit Anmerkungen aus dem Mini-Editor (Striche, Textfelder, Markierungen, Stempel, Unterschrift als Zeichnung)",
           "wo": "Dokumentenordner der App. Originale werden nie überschrieben. „Seiten bearbeiten“ legt immer eine neue Kopie an. Anmerkungen legen beim ersten Speichern eine neue Kopie an (Arbeitskopie); weiteres Speichern in dieser vom Reader selbst angelegten Arbeitskopie schreibt sie fort, statt jedes Mal eine weitere Datei anzulegen.",
           "beleg": "05_App/pdfuchsreader_mobile/lib/features/editor/seiten_editor_screen.dart; lib/features/editor/seiten_zusammenstellen.dart; lib/core/anmerkungen/arbeitskopie.dart; lib/core/anmerkungen/pdf_anmerkungen.dart"
+        },
+        {
+          "was": "Ab Version 1.4.4: Kopien, die der Nutzer mit „In Ordner speichern“ ablegt",
+          "wo": "In dem Ordner, den der Nutzer auswählt. Diese Kopien bleiben auch nach dem Deinstallieren erhalten.",
+          "beleg": "05_App/pdfuchsreader_mobile/lib/core/speichern/in_ordner_speichern.dart; android/app/src/main/kotlin/eu/fehlerfuchs/pdfuchsreader/MainActivity.kt (waehleOrdner, schreibeNach)"
         },
         {
           "was": "Verzeichnis der Arbeitskopien: Pfad, Dateigröße und Änderungszeit der Kopien, die der Reader selbst angelegt hat (damit nie ein Original als Arbeitskopie beschrieben wird)",
@@ -1804,6 +1809,20 @@
           "wann": "Nur wenn der Nutzer „Teilen“ oder „Drucken“ auslöst; wohin sie geht, bestimmt der Nutzer",
           "freiwillig": true,
           "beleg": "05_App/pdfuchsreader_mobile/lib/features/viewer/viewer_screen.dart (Zeile 173, 186)"
+        },
+        {
+          "wohin": "Ab Version 1.4.4 – Anbieter des Cloud-Dienstes, dessen Ordner der Nutzer auswählt",
+          "was": "Die Kopie, die der Nutzer mit „In Ordner speichern“ ablegt",
+          "wann": "Nur wenn der Nutzer bei „In Ordner speichern“ den Ordner eines Cloud-Dienstes wählt. Dann überträgt dessen App die Datei an den Anbieter.",
+          "freiwillig": true,
+          "beleg": "05_App/pdfuchsreader_mobile/lib/core/speichern/in_ordner_speichern.dart; android/app/src/main/kotlin/eu/fehlerfuchs/pdfuchsreader/MainActivity.kt (waehleOrdner, schreibeNach)"
+        },
+        {
+          "wohin": "Google-Konto des Nutzers (Google-Sicherung von Android), nur bis Version 1.4.3",
+          "was": "Die Daten der App samt bearbeiteten Kopien",
+          "wann": "Bis Version 1.4.3 kann Android diese Daten sichern, wenn der Nutzer die Google-Sicherung eingeschaltet hat. Ab Version 1.4.4 ist die Sicherung für diese App abgeschaltet.",
+          "freiwillig": true,
+          "beleg": "05_App/pdfuchsreader_mobile/android/app/src/main/AndroidManifest.xml (allowBackup, dataExtractionRules); android/app/src/main/res/xml/data_extraction_rules.xml; LogBuch"
         }
       ],
       "fremde_dienste": [
@@ -1823,8 +1842,8 @@
       "werbung": false,
       "absturzberichte": false,
       "daten_an_dritte_verkauft": false,
-      "loeschung": "Alle Daten liegen auf dem Gerät. Einträge der Liste „Zuletzt geöffnet“ lassen sich einzeln entfernen oder komplett leeren. Arbeitskopien aus „Öffnen mit“ oder „Teilen“ entfernt die App beim nächsten Start, sobald ihr Eintrag aus „Zuletzt geöffnet“ entfernt ist; höchstens fünf liegen im Zwischenspeicher, bei einer weiteren fällt die älteste weg. Beim Deinstallieren verschwinden App-Einstellungen, Zuletzt-Liste, Handbuch-Kopie, Lesezeichen, Wiederlesepositionen, im App-Ordner erzeugte bearbeitete Kopien samt dem Verzeichnis der Arbeitskopien und der Zwischenspeicher. Die eigenen Dokumente des Nutzers bleiben unangetastet – Originale werden nie überschrieben.",
-      "besonderheiten": "Die App ist offline voll benutzbar; ohne Zutun des Nutzers entsteht keine Verbindung nach draußen und keine automatische Update-Prüfung. Es gibt kein Konto, keine Anmeldung, keine Werbung, keine Nutzungsmessung und keine In-App-Käufe. Eine Verbindung entsteht nur, wenn der Nutzer sie selbst auslöst – vor allem beim Absenden des Support-/Kontaktformulars (an license.fehlerfuchs.eu) sowie beim Öffnen externer Links. Bearbeitete PDF-Dateien und Anmerkungen werden als Kopie gespeichert, die Ursprungsdatei bleibt unverändert; nur eine vom Reader selbst angelegte Arbeitskopie wird beim erneuten Speichern fortgeschrieben. Die App wird über Google Play vertrieben; Google erhält dabei die üblichen Installations- und Kontodaten des Store-Vorgangs, worauf die App selbst keinen Einfluss hat.",
+      "loeschung": "Alle Daten liegen auf dem Gerät. Einträge der Liste „Zuletzt geöffnet“ lassen sich einzeln entfernen oder komplett leeren. Arbeitskopien aus „Öffnen mit“ oder „Teilen“ entfernt die App beim nächsten Start, sobald ihr Eintrag aus „Zuletzt geöffnet“ entfernt ist; höchstens fünf liegen im Zwischenspeicher, bei einer weiteren fällt die älteste weg. Beim Deinstallieren verschwinden App-Einstellungen, Zuletzt-Liste, Handbuch-Kopie, Lesezeichen, Wiederlesepositionen, im App-Ordner erzeugte bearbeitete Kopien samt dem Verzeichnis der Arbeitskopien und der Zwischenspeicher. Ab Version 1.4.4: Kopien, die der Nutzer in einen eigenen Ordner gespeichert hat, bleiben auch nach dem Deinstallieren erhalten. Die eigenen Dokumente des Nutzers bleiben unangetastet – Originale werden nie überschrieben. Ab Version 1.4.4: Eine vorhandene Datei wird nur ersetzt, wenn der Nutzer sie bei „In Ordner speichern“ selbst auswählt. Eine Google-Sicherung aus Version 1.4.3 oder älter verwaltet der Nutzer in seinem Google-Konto.",
+      "besonderheiten": "Die App ist offline voll benutzbar; ohne Zutun des Nutzers entsteht keine Verbindung nach draußen und keine automatische Update-Prüfung. Es gibt kein Konto, keine Anmeldung, keine Werbung, keine Nutzungsmessung und keine In-App-Käufe. Eine Verbindung entsteht nur, wenn der Nutzer sie selbst auslöst – vor allem beim Absenden des Support-/Kontaktformulars (an license.fehlerfuchs.eu) sowie beim Öffnen externer Links. Bis Version 1.4.3 ist davon die Google-Sicherung von Android ausgenommen, wenn der Nutzer sie eingeschaltet hat. Ab Version 1.4.4 ist sie für diese App abgeschaltet. Bearbeitete PDF-Dateien und Anmerkungen werden als Kopie gespeichert, die Ursprungsdatei bleibt unverändert; nur eine vom Reader selbst angelegte Arbeitskopie wird beim erneuten Speichern fortgeschrieben. Die App wird über Google Play vertrieben; Google erhält dabei die üblichen Installations- und Kontodaten des Store-Vorgangs, worauf die App selbst keinen Einfluss hat.",
       "vorhandener_text": "Android: 05_App/pdfuchsreader_mobile/lib/features/legal/datenschutz_screen.dart (Datenschutztext in der App nach den sechs Fragen, verweist auf https://fehlerfuchs.eu/datenschutz/).",
       "offene_fragen": "1. (erledigt) Der Slug „pdfuchsreader“ gehört [26] PDFuchs. Die frühere Windows-Fassung ist seit 20.10.2026 entfallen, der Slug beschreibt nur noch die Android-App. 2. (geklärt, Beleg [11] Lizenzserver via [26-1], 23.08.2026) Der Kontakt-Endpunkt /v1/contact auf license.fehlerfuchs.eu speichert den Nachrichteninhalt NICHT in der Datenbank; die IP dient nur als kurzlebiger Redis-Schlüssel der Missbrauchsbremse (Stunde/Tag), es wird kein User-Agent übernommen, und bei Erfolg protokolliert der Dienst weder Anfrageinhalt noch IP. Offen bleibt allein die Aufbewahrung im E-Mail-Postfach, an das der Supportinhalt weitergeleitet wird – sie richtet sich nach dem Postfach. 3. (erledigt) Das ungenutzte Paket permission_handler wurde mit Version 1.0.1 (07.08.2026) entfernt; es hatte ohnehin keine Datenschutzwirkung. 4. (entfallen am 06.11.2026) Die früheren Fragen zur Windows-Fassung (Netzverhalten der mitgelieferten Tesseract-Binary, Zähler in license_state.json) betrafen nur die Windows-Fassung und gelten nicht mehr.",
       "art": "anwendung"
