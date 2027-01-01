@@ -1,8 +1,22 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2027-01-01T23:23:59+01:00",
+  "generiert": "2027-01-01T23:37:01+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
+    {
+      "id": "orgafuchs-1-15-6",
+      "typ": "update",
+      "produkt": "orgafuchs",
+      "version": "1.15.6",
+      "titel": "OrgaFuchs 1.15.6: Warnung und Sicherung vor dem Verbinden",
+      "text": "OrgaFuchs 1.15.6 ist für Windows da. Hat ein Gerät schon eigene Einträge, warnt OrgaFuchs vor dem Verbinden und legt vorher eine eigene Sicherung an. Personen, die du an einem verbundenen Gerät anlegst oder änderst, kommen auf allen Geräten an. Der Familienplan ist jetzt besser geschützt, wenn ihr ein Gerät entfernt habt. Aktualisiere am besten zuerst das Hauptgerät und, falls vorhanden, den NAS-Dienst, danach die übrigen Geräte. Hast du dein Gerät erst allein eingerichtet und dann mit einer Familie verbunden? Dann sieh bitte einmal unter „Einstellungen“ → „Dieses Gerät gehört“ nach, ob dort die richtige Person steht.",
+      "datum": "2027-01-01",
+      "datumQuelle": "Release 1.15.6",
+      "wege": {
+        "download": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.15.6/FehlerFuchs_OrgaFuchs_Setup_1.15.6.exe",
+        "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.orgafuchs"
+      }
+    },
     {
       "id": "pdfuchsreader-1-4-4",
       "typ": "update",

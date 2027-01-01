@@ -29,6 +29,22 @@
 
 meldungen:
 
+  # OrgaFuchs 1.15.6, Windows: veröffentlicht 01.01.2027 23:34:00 (#17141). An den releases-Eintrag gebunden. Text nur aus dem
+  # freigegebenen Download-Text (#16995, #17024), für Besucher gekürzt, nichts erfunden (P8). Android nicht genannt, KEINE Buildnummer.
+  # Parameter Nr. 14; live nur mit Klick Matthias (Nr. 15).
+  - id: orgafuchs-1-15-6
+    typ: update
+    produkt: orgafuchs
+    version: "1.15.6"
+    titel: "OrgaFuchs 1.15.6: Warnung und Sicherung vor dem Verbinden"
+    text: >-
+      OrgaFuchs 1.15.6 ist für Windows da. Hat ein Gerät schon eigene Einträge, warnt OrgaFuchs vor dem Verbinden und legt
+      vorher eine eigene Sicherung an. Personen, die du an einem verbundenen Gerät anlegst oder änderst, kommen auf allen
+      Geräten an. Der Familienplan ist jetzt besser geschützt, wenn ihr ein Gerät entfernt habt. Aktualisiere am besten
+      zuerst das Hauptgerät und, falls vorhanden, den NAS-Dienst, danach die übrigen Geräte. Hast du dein Gerät erst allein
+      eingerichtet und dann mit einer Familie verbunden? Dann sieh bitte einmal unter „Einstellungen“ → „Dieses Gerät
+      gehört“ nach, ob dort die richtige Person steht.
+
   # PDFuchs Reader 1.4.4 (versionCode 17). Play-Store-App: kein Release im Modell. Live seit 30.12.2026 16:53 (Console), P5-Meldung
   # [FF_13] 17:15 (#16767); Store-Seite von [FF_10] am 30.12.2026 17:16 gelesen (1.4.4). Text aus „Was ist neu“ im Store (freigegeben
   # #16719), für Besucher geschrieben, nichts erfunden (P8). KEINE Buildnummer. Parameter Nr. 14; live nur mit Klick Matthias (Nr. 15).

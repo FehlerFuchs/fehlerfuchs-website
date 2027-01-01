@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2027-01-01T23:23:59+01:00",
+  "generiert": "2027-01-01T23:37:01+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "produkte": [
     {
@@ -3249,6 +3249,22 @@
         }
       ],
       "releases": [
+        {
+          "version": "1.15.6",
+          "date": "2027-01-01",
+          "channel": "stable",
+          "os": "windows",
+          "url": "https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.15.6/FehlerFuchs_OrgaFuchs_Setup_1.15.6.exe",
+          "filename": "FehlerFuchs_OrgaFuchs_Setup_1.15.6.exe",
+          "size": {
+            "bytes": 18500240,
+            "label": "17,6 MB",
+            "source": "GitHub-Release-Asset"
+          },
+          "sha256": "859d5d87a184e63134f7c11f46318c35b1899b9f914ddf23824e229d57b19d2e",
+          "signed": true,
+          "notes": "OrgaFuchs 1.15.6\n\nNeu\n- Hat ein Gerät schon eigene Einträge, warnt OrgaFuchs vor dem Verbinden und legt vorher eine eigene Sicherung an.\n- Ist die NAS das Hauptgerät, kannst du am PC Geräte entfernen und neue einladen.\n- Einladung als Text kopieren, für Geräte ohne Kamera.\n\nVerbessert\n- Personen, die du an einem verbundenen Gerät anlegst oder änderst, kommen auf allen Geräten an.\n- Der Wechsel des Hauptgeräts meldet klar, ob er geklappt hat.\n- Die Startseite zeigt mehr Termine und Notizen.\n- Viele Korrekturen bei Abgleich, Drucken und Anzeige.\n\nBitte beachten\n- Der Familienplan ist jetzt besser geschützt, wenn ihr ein Gerät entfernt habt. Aktualisiere am besten zuerst das Hauptgerät und, falls vorhanden, den NAS-Dienst, danach die übrigen Geräte. Geräte mit älterer Fassung gleichen weiter ab. Ist euer Hauptgerät älter als Fassung 1.9.3, können Eingaben der anderen Geräte warten, bis ihr es aktualisiert habt.\n- Hast du dein Gerät erst allein eingerichtet und dann mit einer Familie verbunden? Dann sieh bitte einmal unter „Einstellungen“ → „Dieses Gerät gehört“ nach und wähle die richtige Person neu, falls dort jemand anderes steht."
+        },
         {
           "version": "1.15.5",
           "date": "2026-12-21",

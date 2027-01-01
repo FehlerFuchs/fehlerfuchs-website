@@ -112,6 +112,40 @@ editions:
 # (ältere Releases bleiben im Downloads-Repo). sha256/Bytes gegen das GitHub-Asset
 # gegengeprüft (gh: 17.548.488 B, sha256 a068bfbe…d76b).
 releases:
+  # 1.15.6 (01.01.2027, Windows Build 80): Wort Matthias „A push OrgaFuchs, jetzt (Recommended)“ (#17141), veröffentlicht 23:34:00,
+  # zweistufig signiert. Meldung [FF_00] 01.01.2027. Von [FF_10] geprüft: öffentlich geladen 23:34:50, 18.500.240 B,
+  # sha256 859d5d87…19d2e, kein Entwurf, keine Vorabversion, ein Asset. notes wortgleich aus 32_OrgaFuchs\09_Releases\
+  # 1.15.6_RELEASE-NOTES.md (freigegeben #16995, #17024) und der Release-Seite, 1147 Zeichen (Grenze 1200).
+  # Android folgt, wenn [FF_13] meldet.
+  - version: "1.15.6"
+    date: "2027-01-01"
+    channel: stable
+    os: windows
+    url: https://github.com/FehlerFuchs/fehlerfuchs-downloads/releases/download/orgafuchs-v1.15.6/FehlerFuchs_OrgaFuchs_Setup_1.15.6.exe
+    filename: FehlerFuchs_OrgaFuchs_Setup_1.15.6.exe
+    size:
+      bytes: 18500240
+      label: "17,6 MB"
+      source: GitHub-Release-Asset
+    sha256: "859d5d87a184e63134f7c11f46318c35b1899b9f914ddf23824e229d57b19d2e"
+    signed: true
+    notes: |-
+      OrgaFuchs 1.15.6
+
+      Neu
+      - Hat ein Gerät schon eigene Einträge, warnt OrgaFuchs vor dem Verbinden und legt vorher eine eigene Sicherung an.
+      - Ist die NAS das Hauptgerät, kannst du am PC Geräte entfernen und neue einladen.
+      - Einladung als Text kopieren, für Geräte ohne Kamera.
+
+      Verbessert
+      - Personen, die du an einem verbundenen Gerät anlegst oder änderst, kommen auf allen Geräten an.
+      - Der Wechsel des Hauptgeräts meldet klar, ob er geklappt hat.
+      - Die Startseite zeigt mehr Termine und Notizen.
+      - Viele Korrekturen bei Abgleich, Drucken und Anzeige.
+
+      Bitte beachten
+      - Der Familienplan ist jetzt besser geschützt, wenn ihr ein Gerät entfernt habt. Aktualisiere am besten zuerst das Hauptgerät und, falls vorhanden, den NAS-Dienst, danach die übrigen Geräte. Geräte mit älterer Fassung gleichen weiter ab. Ist euer Hauptgerät älter als Fassung 1.9.3, können Eingaben der anderen Geräte warten, bis ihr es aktualisiert habt.
+      - Hast du dein Gerät erst allein eingerichtet und dann mit einer Familie verbunden? Dann sieh bitte einmal unter „Einstellungen“ → „Dieses Gerät gehört“ nach und wähle die richtige Person neu, falls dort jemand anderes steht.
   # 1.15.5 (21.12.2026, Windows Build 64): Meldung [FF_16] Code Signing P5 (05:00:46, #15025), veröffentlicht auf
   # „Push orgafuchs“ von Matthias (04:59:23, #15019), Release 04:59:57, zweistufig signiert. AUFTRAG [FF_00] #15032.
   # Von [FF_10] gegen GitHub geprüft (gh release view orgafuchs-v1.15.5: kein Entwurf, keine Vorabversion, ein Asset
