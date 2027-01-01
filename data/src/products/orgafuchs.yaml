@@ -116,7 +116,7 @@ releases:
   # zweistufig signiert. Meldung [FF_00] 01.01.2027. Von [FF_10] geprüft: öffentlich geladen 23:34:50, 18.500.240 B,
   # sha256 859d5d87…19d2e, kein Entwurf, keine Vorabversion, ein Asset. notes wortgleich aus 32_OrgaFuchs\09_Releases\
   # 1.15.6_RELEASE-NOTES.md (freigegeben #16995, #17024) und der Release-Seite, 1147 Zeichen (Grenze 1200).
-  # Android folgt, wenn [FF_13] meldet.
+  # Android 1.15.6 live 01.01.2027 23:50 (P5 [FF_13] #17167).
   - version: "1.15.6"
     date: "2027-01-01"
     channel: stable
