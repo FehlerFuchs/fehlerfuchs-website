@@ -1,7 +1,8 @@
 slug: orgafuchs
 name: OrgaFuchs
-stand: "2026-12-30"
+stand: "2026-12-31"
 geprueft_von: 32_OrgaFuchs
+# NACHTRAG 31.12.2026 21:13 ([32], Entscheidung Matthias #16955, Freigabe [FF_00], Wortlaut #16940): Übermittlung license.fehlerfuchs.eu – Betriebssystem „mit Versionsangabe“ und der Satz „Bei manchen Android-Geräten lässt die Versionsangabe das Gerätemodell erkennen.“ ergänzt. Dazu nach Entscheidung Matthias #16958: Ausweis am Relais (ab 1.15.6) und Takt der Update-Prüfung. Alles kommt mit 1.15.6 auf die Webseite, live erst nach Klick von Matthias. Sicherung: 32_OrgaFuchs\99_Logs\Sicherungen\orgafuchs.yaml.vor-Versionsangabe_2026-12-31
 # NACHTRAG 30.12.2026 09:22 ([32], Wort Matthias 30.12.2026, LogBuch #16640 Nr. 4; ENTSCHEIDUNG [FF_00] 09:19): zwei Textstellen wörtlich nach Freigabe eingetragen, KEINE geänderte Datenverarbeitung. (1) uebertragungen, ntfy-Server, was: Gerätename, Absenderkennung, IP-Adresse; bis einschließlich 1.15.5 zusätzlich Haushaltsname, Geräte-ID, Präsenzmeldung und Hinweis auf eine Familiennachricht auch bei ausgeschalteten Benachrichtigungen. Gegengelesen am Quelltext 1.15.5 (ce78ab9: lib/services/push_controller.dart 96-158, 207-223; lib/services/push_ntfy.dart 34-61, 114-134; lib/features/sync/gruppe_page.dart 144, 166-182) und master 600743e; Stand 1.15.6 (74) am 30.12. örtlich gemessen. (2) loeschung: Geräte-Kalender bleibt nach der Deinstallation; am Gerät gemessen 22.12.2026 (LogBuch #15369 Nr. 15), Abschalten entfernt ihn (KalenderSpiegel.kt 219-226, kalender_spiegel.dart 70-78, in 1.15.5 und master gleich). Sicherung: 32_OrgaFuchs\99_Logs\Sicherungen\orgafuchs.yaml.vor-ntfy-Kalender_2026-12-30
 # NACHTRAG 21.12.2026 07:50 ([32], Meldung [FF_13] nach P5 07:49:09; Livegang Android 1.15.5 (64) 21.12.2026 06:46, vollständiger Roll-out, öffentlicher Store 07:48:36 „1.15.5“): fassung auf Android 1.15.5 (versionCode 64) nachgezogen; ersetzt 1.15.0 (57). AAB 92.379.677 B, SHA-256 e07518a6…0c4c (gleich Freigabe #15019). Gleicher App-Code wie Windows 1.15.5 (Quell-Commit ce78ab9); Prüfung wie im Nachtrag 05:30 (android/ und pubspec.lock unverändert, keine neue Netzadresse, Berechtigungen APK 64 gleich APK 57, 16). Satz „Neu mit 1.15.5“ für beide Plattformen gefasst, Teilen als Bild ergänzt. KEIN neues Übertragungsziel, KEINE neue Datenart, KEIN neuer Empfänger, KEIN neuer Speicherort. Sicherung: 32_OrgaFuchs\99_Logs\Sicherungen\orgafuchs.yaml.vor-Android-1.15.5_2026-12-21
 # NACHTRAG 21.12.2026 05:30 ([32], Meldung [FF_16] nach P5 05:00:46, LogBuch #15025; Hinweis [FF_10] #15033; Download bei GitHub nachgesehen 05:01: 18.346.856 B, SHA-256 5198c0ac…4493): stand und fassung wortgleich aus dem Spiegel der Webseite (fehlerfuchs-website 6bcb9fc) übernommen; Windows 1.15.5 (Build 64, veröffentlicht 21.12.2026 04:59, Quell-Commit ce78ab9); Android bleibt 1.15.0 (57), bis [FF_13] 1.15.5 (64) meldet. Geprüft: Code ff8f4c8..ce78ab9 – geändert nur Druck, Druckdialog, Vorschau, Vorlagen und Startseite (16 Dateien in lib/); android/, windows/ und pubspec.lock unverändert, keine neue Netzadresse; Berechtigungen APK 64 gleich APK 57 (aapt2, 16). Vorlagen liegen in der lokalen Datenbank, Teilen als Bild nur über das Teilen-Menü des Geräts, PDFs wie bisher lokal. KEIN neues Übertragungsziel, KEINE neue Datenart, KEIN neuer Empfänger, KEIN neuer Speicherort. Sicherung: 32_OrgaFuchs\99_Logs\Sicherungen\orgafuchs.yaml.vor-Windows-1.15.5_2026-12-21
@@ -260,7 +261,7 @@ uebertragungen:
     freiwillig: false
     beleg: lib/services/schulferien.dart:29+85-96, lib/providers.dart:172-183, lib/features/home/home_shell.dart:32
   - wohin: orgafuchs.relais.fehlerfuchs.eu (fest eingestellt, von FehlerFuchs betrieben)
-    was: Ende-zu-Ende-verschlüsselte Sync-Nachrichten (Plan-, Personen- und Termindaten sowie kurze Klartext-Nachrichten an die Gruppe – „Nachricht an alle“ – im verschlüsselten Umschlag) samt Gruppen- und Gerätekennung zur Adressierung; das Relais kann die Inhalte nicht lesen
+    was: 'Ende-zu-Ende-verschlüsselte Sync-Nachrichten (Plan-, Personen- und Termindaten sowie kurze Klartext-Nachrichten an die Gruppe – „Nachricht an alle“ – im verschlüsselten Umschlag) samt Gruppen- und Gerätekennung zur Adressierung; das Relais kann die Inhalte nicht lesen. Ab Fassung 1.15.6: Damit ein fremdes Gerät nicht so leicht den Platz eines eurer Geräte einnehmen kann, kann dein Gerät dem Relais beim Verbinden außerdem einen Ausweis zeigen: seinen öffentlichen Prüfschlüssel mit einer Unterschrift eures Hauptgeräts. Das Relais prüft ihn und speichert ihn nicht dauerhaft'
     wann: nur wenn der Nutzer Geräte zu einem gemeinsamen Familienplan verbindet (ab Werk aus)
     freiwillig: true
     beleg: orgafuchs_kern/lib/sync/protocol/ofsp_transport.dart:28-31 (productionEndpoint), lib/providers.dart:42, lib/features/sync/ofsp_pairing_page.dart:75
@@ -270,7 +271,7 @@ uebertragungen:
     freiwillig: true
     beleg: 'lib/services/push_ntfy.dart, lib/core/server_dropdown.dart:110-116 (Vorschlagsliste), lib/features/settings/settings_page.dart:88 (Feld leer) und 781-795 (Erweitert: Fallback-Dienst), lib/services/push_controller.dart (abonniert nur bei eingetragener Adresse)'
   - wohin: license.fehlerfuchs.eu
-    was: Support-/Kontaktformular – eingegebene Nachricht, optional Name und E-Mail, dazu App-Name, Version und Betriebssystem. Nur wenn der Schalter „Technische Diagnose anhängen“ eingeschaltet ist (ab Werk aus), zusätzlich eine Diagnosedatei mit Gerätemodell, Android-Version, Prozessorarchitektur, Sprache, Zeitzone, Bildschirmgröße, Sync-Rolle, Push an/aus, Design und den letzten Einträgen des Fehlerprotokolls der App; keine Namen, keine Planinhalte, kein Standort
+    was: Support-/Kontaktformular – eingegebene Nachricht, optional Name und E-Mail, dazu App-Name, Version und Betriebssystem mit Versionsangabe. Bei manchen Android-Geräten lässt die Versionsangabe das Gerätemodell erkennen. Nur wenn der Schalter „Technische Diagnose anhängen“ eingeschaltet ist (ab Werk aus), zusätzlich eine Diagnosedatei mit Gerätemodell, Android-Version, Prozessorarchitektur, Sprache, Zeitzone, Bildschirmgröße, Sync-Rolle, Push an/aus, Design und den letzten Einträgen des Fehlerprotokolls der App; keine Namen, keine Planinhalte, kein Standort
     wann: nur wenn der Nutzer das Formular absendet
     freiwillig: true
     beleg: lib/services/kontakt_service.dart:20-58, lib/features/info/kontakt_page.dart
@@ -281,7 +282,7 @@ uebertragungen:
     beleg: lib/features/info/info_page.dart:13-17
   - wohin: github.com / api.github.com (nur Windows-Fassung)
     was: Abruf der öffentlichen Versionsliste der FehlerFuchs-Downloads und – auf Nutzerwunsch – Download der signierten Setup-Datei; gesendet wird nur die Anfrage, keine Nutzerinhalte (GitHub sieht technisch die IP-Adresse)
-    wann: nur in der Windows-Fassung; beim App-Start höchstens einmal täglich sowie manuell über „Nach Updates suchen“. Die Android-Fassung aktualisiert über den Play Store und baut dafür keine eigene Verbindung auf
+    wann: nur in der Windows-Fassung; höchstens einmal in 20 Stunden, auch während OrgaFuchs läuft, sowie wenn du selbst „Nach Updates suchen“ tippst. Die Android-Fassung aktualisiert über den Play Store und baut dafür keine eigene Verbindung auf
     freiwillig: false
     beleg: lib/services/update_service.dart, lib/services/update_ui.dart, lib/features/info/info_page.dart, lib/features/home/home_screen.dart
   - wohin: Firebase Cloud Messaging / Google (nur Android)
@@ -309,7 +310,7 @@ fremde_dienste:
     wann: nur bei eingeschalteten Benachrichtigungen und eingetragenem Server
   - name: GitHub (Microsoft) – Auslieferung der Windows-Aktualisierungen
     wofuer: stellt die öffentliche Versionsliste und die signierte Setup-Datei für die Selbst-Aktualisierung der Windows-Fassung bereit; kein Konto, keine Anmeldung, keine Nutzerinhalte
-    wann: nur bei der Windows-Update-Prüfung (automatisch höchstens täglich beim Start oder manuell)
+    wann: nur bei der Windows-Update-Prüfung (automatisch höchstens einmal in 20 Stunden, auch während OrgaFuchs läuft, oder manuell)
   - name: Firebase Cloud Messaging (Google) – zuverlässiger Weck-Push (nur Android)
     wofuer: weckt die App aus Doze/geschlossenem Zustand für den Empfang von Änderungen; das Gerät registriert sich mit einer Push-Kennung bei Google. In der Nachricht KEINE Termine/Namen/Planinhalte (nur Wecksignal) – der eigentliche Abgleich bleibt Ende-zu-Ende-verschlüsselt über das Relais
     wann: nur bei eingeschalteten Benachrichtigungen (Android); ab Version 1.9.6 gilt das auch für die Anmeldung bei Firebase (bis 1.9.5 einmalig beim ersten Start, siehe Übertragungen)

@@ -605,7 +605,7 @@ faq:
       geprüft. Auf Rechnung und Mahnung lässt sich ein GiroCode drucken.
   - question: Warum ein modularer Installer?
     answer: >-
-      Nicht jeder braucht OCR, E-Rechnungsvalidatoren, Paperless oder erweiterte
+      Nicht jeder braucht OCR, E-Rechnungsvalidatoren oder erweiterte
       PDF-Werkzeuge. Das Ziel ist ein Installer, der Grundgerüst und Erweiterungen trennt:
       alles verfügbar, aber nur das installiert, was du wirklich nutzen willst.
   - question: Synchronisiert der Kalender direkt mit Outlook oder Google?
