@@ -17,6 +17,8 @@ name: Website 2.0 bauen und deployen
 #      die fertigen Seiten in Chrome (Ueberlauf, Kontrast).
 #   4. Bauen und das Ergebnis zu GitHub Pages hochladen.
 #   5. Eigener Job 'deployen': liefert das hochgeladene Ergebnis aus, erst nach dem Bau-Job.
+#   6. Eigener Job 'melden': meldet die geänderten Seiten über IndexNow an Bing und andere
+#      (Entscheidung Matthias 01.01.2027, LogBuch #16971). Ein Fehler dort ändert am Deploy nichts.
 #
 # VORAUSSETZUNG: ein Geheimnis namens ASTRO_REPO_TOKEN.
 #   Das astro-Repository ist privat; der eingebaute GITHUB_TOKEN dieses
@@ -42,6 +44,8 @@ concurrency:
 jobs:
   bauen:
     runs-on: ubuntu-latest
+    outputs:
+      meldung: ${{ steps.indexnow.outputs.meldung }}
     steps:
       - name: Datenmodell auschecken (dieses Repository)
         uses: actions/checkout@v4
@@ -115,6 +119,12 @@ jobs:
         working-directory: astro
         run: CHROME="$(command -v google-chrome || command -v chromium)" npm run browser
 
+      - name: Geänderte Seiten für IndexNow ermitteln
+        # Muss VOR dem Deploy laufen: verglichen wird mit dem, was gerade noch online steht.
+        id: indexnow
+        continue-on-error: true
+        run: python website/tools/indexnow_melden.py --ermitteln astro/dist "--ausgabe=$GITHUB_OUTPUT"
+
       - name: Health-/Version-JSON stempeln
         run: |
           cat > astro/dist/health.json <<EOF
@@ -153,3 +163,20 @@ jobs:
       - name: Zu GitHub Pages deployen
         id: deployment
         uses: actions/deploy-pages@v4
+
+  # Übertragen werden nur öffentliche Adressen aus der Sitemap, der Hostname und der öffentliche Schlüssel.
+  melden:
+    needs: [bauen, deployen]
+    if: needs.bauen.outputs.meldung != ''
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    continue-on-error: true
+    steps:
+      - name: Meldewerkzeug auschecken
+        uses: actions/checkout@v4
+
+      - name: Geänderte Seiten melden (IndexNow)
+        env:
+          MELDUNG: ${{ needs.bauen.outputs.meldung }}
+        run: python3 tools/indexnow_melden.py --senden

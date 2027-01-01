@@ -1,6 +1,6 @@
 slug: checkin-vita
 name: CheckInVita
-stand: "2026-12-29"
+stand: "2027-01-01"
 geprueft_von: 23_CheckInVita
 fassung: "Ausgeliefert: Android 1.1.2 (versionCode 12) bei Google Play seit 29.12.2026, 02:45. Vorher 1.1.1 (versionCode 10) seit 23.12.2026, 13:06 (erste öffentliche Fassung 1.0.0 seit 11.10.2026, 05:22). Der Text unten gilt ab Version 1.1.0; 1.1.1 und 1.1.2 ändern daran nichts (keine neue Berechtigung, keine neue Verbindung; „Auf dem Gerät speichern“, seit 1.1.1 für die Sicherung und seit 1.1.2 auch für CSV und Excel, legt die Datei an einem vom Nutzer gewählten Speicherort ab). Windows wird nicht ausgeliefert."
 
@@ -150,8 +150,8 @@ besonderheiten: >-
   Entwicklerzugriff per ADB: Ein Schalter in den Einstellungen (anfangs aus, bleibt
   an bis zum Ausschalten, Hinweis auf der Startseite) macht den eigenen
   Austauschordner der App für ADB nutzbar; die Dateien sind unverschlüsselt,
-  andere Apps haben ab Android 11 keinen Zugriff, ausgeschaltet wird der Ordner
-  geleert. Die App lässt sich nicht von außen untersuchen und öffnet keine Schnittstelle für andere
+  andere Apps haben ab Android 11 keinen Zugriff. Beim Ausschalten des Schalters
+  wird der Ordner geleert. Die App lässt sich nicht von außen untersuchen und öffnet keine Schnittstelle für andere
   Apps. PZN und EAN stehen nur in der lokalen Datenbank und – nur bei gesetztem
   Haken, anfangs aus – im Text der Rezeptmail und der Rezept-Erinnerung.
   Spritzenrechner (ab Version 1.1.0): Er rechnet nur nach, was der Nutzer eingibt, gibt keine Dosis vor und prüft nichts. Die Packungsdaten und die Zuordnung der Gaben liegen ausschließlich lokal; der Rechner stellt keine Verbindung her. Vor der ersten Benutzung erscheint eine einmalige Ansage („Gelesen und verstanden“); gespeichert werden nur Fassung und Zeitpunkt der Bestätigung, gerätegebunden, nicht in der Sicherung. Ältere App-Fassungen lehnen eine Sicherung im Format 4 ab; Sicherungen der Formate 1 bis 3 lassen sich weiter einspielen.
