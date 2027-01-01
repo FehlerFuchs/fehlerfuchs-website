@@ -1,13 +1,13 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-30T20:58:32+01:00",
+  "generiert": "2027-01-01T08:41:48+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "aktionen": [
     {
       "id": "mobilereport-promo",
       "titel": "50× MobileReport Pro",
       "produkt": "mobilereport",
-      "laeuft": true,
+      "laeuft": false,
       "start": "2026-10-24",
       "ende": "2026-12-31",
       "zeigen_bis": "2027-04-30",

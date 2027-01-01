@@ -1,6 +1,6 @@
 {
   "_hinweis": "ERZEUGTE DATEI – nicht von Hand bearbeiten. Quelle: data/src/. Neu erzeugen mit: python tools/build_data.py",
-  "generiert": "2026-12-30T20:53:20+01:00",
+  "generiert": "2027-01-01T08:41:48+01:00",
   "schema": "https://fehlerfuchs.eu/data/schema/product.schema.json",
   "meldungen": [
     {
@@ -447,19 +447,6 @@
       "datumQuelle": "eigene Angabe",
       "wege": {
         "store": "https://play.google.com/store/apps/details?id=eu.fehlerfuchs.mobilereport"
-      }
-    },
-    {
-      "id": "aktion-mobilereport-promo",
-      "typ": "hinweis",
-      "produkt": "mobilereport",
-      "datum": "2026-10-24",
-      "datumQuelle": "Start der Aktion",
-      "titel": "Geschenkt – 50 Codes für MobileReport Pro",
-      "text": "Zum Start einer kleinen Aktion verschenke ich 50 Codes für MobileReport Pro. Eine Frage beantworten, Alias und E-Mail angeben, Code bekommen – mehr ist es nicht. Wer einlöst, behält Pro dauerhaft: kein Abo, keine Folgekosten. Solange der Vorrat reicht.",
-      "hervorgehoben": true,
-      "wege": {
-        "aktion": "/aktion/mobilereport-promo/"
       }
     },
     {

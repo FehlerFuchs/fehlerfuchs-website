@@ -43,7 +43,7 @@ aktionen:
     # Aufgebaut wie snapfuchs-promo (Auftrag Matthias 24.10.2026: Konzept komplett übernehmen,
     # eigener Text). NICHT veröffentlichen, bevor der Lizenzserver /v1/aktion/mobilereport
     # kennt und die Codes eingespielt sind (Antrag an [FF_11], Codes nur dort, nie hier).
-    laeuft: true
+    laeuft: false
     start: "2026-10-24"
     # Promo-Ende nach Matthias (24.10.2026 01:14): 31.12.2026, 23 Uhr. Vorbei ist es auch früher, wenn der letzte Code weg ist.
     ende: "2026-12-31"
